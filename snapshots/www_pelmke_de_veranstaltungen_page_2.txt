@@ -1,5 +1,5 @@
 QUELLE: https://www.pelmke.de/veranstaltungen/page/2/
-ABGERUFEN: 2026-11-27T13:46:50.453Z
+ABGERUFEN: 2026-11-28T12:55:32.584Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.pelmke.de/veranstaltungen/page/2/#content]
@@ -83,8 +83,6 @@ Pelmke bei Insta [https://www.instagram.com/kulturzentrumpelmke/]
 Kino Babylon bei Insta [https://www.instagram.com/kinobabylon/]
 Home [https://www.pelmke.de/] // Veranstaltungen [https://www.pelmke.de/veranstaltungen/] // Seite 2
 Veranstaltungen
-Sa. 19.12., 19:30 Uhr
-Soul Invaders / Tuffi Slippers / Putrid Cave / tba [https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
 So. 20.12., 18:00 Uhr
 Mit »Pelmke kulinarisch« um die Welt – Ägypten [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/]
 So. 27.12., 15:00 Uhr
@@ -119,15 +117,15 @@ Sa. 12.06.2027, 19:00 Uhr
 Do. 24.06.2027, 19:00 Uhr
 Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-15/]
+Do. 23.09.2027, 19:00 Uhr
+Sundowner Collective – After Work Party
+freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-16/]
 Zurück [https://www.pelmke.de/veranstaltungen/] 2 Vor [https://www.pelmke.de/veranstaltungen/page/3/]
 Nächstes Event
-Sa. 28.11., 11:00 Uhr
-Auflegen mit Vinyl für Anfänger – Workshop mit Scala Soundsystem [https://www.pelmke.de/veranstaltungen/auflegen-mit-vinyl-fuer-anfaenger-workshop-mit-scala-soundsystem-2/]
-[https://www.pelmke.de/veranstaltungen/auflegen-mit-vinyl-fuer-anfaenger-workshop-mit-scala-soundsystem-2/]
+Sa. 28.11., 20:00 Uhr
+Punkplattenabend: Der König macht, was er will [https://www.pelmke.de/veranstaltungen/punkplattenabend-der-koenig-macht-was-er-will/]
+[https://www.pelmke.de/veranstaltungen/punkplattenabend-der-koenig-macht-was-er-will/]
 weitere Highlights
-Sa. 12.12., 20:00 Uhr
-Kneipenkonzert Kasra & Jules [https://www.pelmke.de/veranstaltungen/kneipenkonzert-kasra-jules/]
-[https://www.pelmke.de/veranstaltungen/kneipenkonzert-kasra-jules/]
 Mi. 16.12., 20:00 Uhr
 Bleib auf dem Teppich – Rap-Open-Mic in der Kneipe [https://www.pelmke.de/veranstaltungen/bleib-auf-dem-teppich-rap-open-mic-in-der-kneipe-6/]
 [https://www.pelmke.de/veranstaltungen/bleib-auf-dem-teppich-rap-open-mic-in-der-kneipe-6/]
@@ -140,6 +138,9 @@ Erwin-Kostedde-Kickerturnier 2026 [https://www.pelmke.de/veranstaltungen/kickert
 Sa. 19.12., 19:30 Uhr
 Soul Invaders / Tuffi Slippers / Putrid Cave / tba [https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
 [https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
+So. 20.12., 18:00 Uhr
+Mit »Pelmke kulinarisch« um die Welt – Ägypten [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/]
+[https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/]
 Toggle Navigation Impressum [https://www.pelmke.de/impressum/]
 Datenschutzerklärung [https://www.pelmke.de/datenschutzerklaerung/]
 Kino-Programm [https://www.pelmke.de/kino/kino-programm/]

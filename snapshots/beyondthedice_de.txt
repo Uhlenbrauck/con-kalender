@@ -1,5 +1,5 @@
 QUELLE: https://beyondthedice.de/
-ABGERUFEN: 2026-11-27T13:48:17.759Z
+ABGERUFEN: 2026-11-28T12:56:54.360Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://beyondthedice.de/#content]
@@ -7,6 +7,8 @@ Zum Inhalt springen [https://beyondthedice.de/#content]
 Start [https://beyondthedice.de/]
 Das Event [https://beyondthedice.de/#Event]
 Programm [https://beyondthedice.de/#Programm]
+Speaker [https://beyondthedice.de/speaker/]
+Call for participation [https://beyondthedice.de/participation/]
 DE [https://beyondthedice.de/#]
 EN [https://beyondthedice.de/#]
 Newsletter
@@ -15,19 +17,21 @@ Newsletter
 Start [https://beyondthedice.de/]
 Das Event [https://beyondthedice.de/#Event]
 Programm [https://beyondthedice.de/#Programm]
+Speaker [https://beyondthedice.de/speaker/]
+Call for participation [https://beyondthedice.de/participation/]
 DE [https://beyondthedice.de/#]
 EN [https://beyondthedice.de/#]
 Newsletter
 [https://beyondthedice.de/#Anmeldung]Newsletter [https://beyondthedice.de/#Anmeldung]
-91
+90
 Tage
-20
+21
 Stunden
-32
+24
 Minuten
-39
+05
 Sekunden
-91 Tage, 20 Stunden, 32 Minuten und 39 Sekunden verbleibend.
+90 Tage, 21 Stunden, 24 Minuten und 5 Sekunden verbleibend.
 Der Countdown ist abgelaufen.
 Worum geht's?
 Würfel, Welt & Wirksamkeit
@@ -49,8 +53,7 @@ Design & Immersion
 Tiefe Einblicke in Mechanics-Translation, Game Design und empirische Wirkungsforschung.
 Interdisziplinärer Wissenstransfer
 Eine ergebnisorientierte Plattform für Methodenevaluation, Forschungsprojekte und echtes Community-Building.
-Das Programm
-Ein erster Überblick über die Themen. Das detaillierte Tagesprogramm mit allen Speakern wird fortlaufend ab Ende November veröffentlicht.
+Themen
 Keynotes & Academic Tracks
 Wissenschaftliche Vorträge, Forschungsergebnisse und interdisziplinäre Impulse.
 Interactive Workshops & Serious Games
@@ -61,13 +64,72 @@ Panel-Talks & Sessions
 Fachlicher Austausch zu Pacing, Konflikt-Steuerung, Immersion und Methodik.
 Networking & Community
 Raum für akademische und praktische Kooperationen, Synergien und neue Projekte.
+Das Programm
+Das detaillierte Tagesprogramm mit allen Speakern wird fortlaufend erweitert.
+Übersicht über die bisherigen Workshops, Vorträge und Keynotes
+Uhrzeit folgt | Workshop
+Epic Peers – Jugendliche gestalten Bildung mit Rollenspiel
+Dominik Rehermann +
+Epic Quest ist unser pädagogisches Pen-and-Paper-System: Spielende übernehmen fiktive Rollen und gestalten durch ihre Entscheidungen gemeinsam eine Geschichte, begleitet von einer Spielleitung. Epic Peers befähigt Jugendliche, solche Bildungsabenteuer für Gleichaltrige anzuleiten, gesellschaftliche Themen aufzugreifen und gemeinsam zu reflektieren. Wir stellen das pädagogische Rollenspielsystem Epic Quest vor, erklären, wie es funktioniert, und spielen gemeinsam eine Runde. Anschließend geben wir Einblicke in unsere Praxis mit Peer-Education.
+×
+Dominik Rehermann
+Epic Education gGmbH
+Dominik Rehermann ist Gründer und Geschäftsführer von Epic Education und seit 2012 in der politischen Bildung tätig. Der Politik- und Bildungswissenschaftler entwickelt und leitet seit 2018 pädagogische Rollenspielformate und hat das Rollenspielsystem Epic Quest mitentwickelt. Sein Schwerpunkt liegt auf der Verbindung von Pen & Paper, Liverollenspiel, Serious Games und gesellschaftlichem Lernen. Dabei schafft er Spielräume, in denen Menschen neue Perspektiven entdecken, gemeinsam Herausforderungen meistern und Selbstwirksamkeit erleben.
+Uhrzeit folgt | Keynote
+Future Fit mit Edularp (Educational Live Action Roleplay)
+Olivia Fischer +
+Wer möchte sich nicht einmal fühlen wie die Hauptfigur in einem Kinofilm? Mit dem ganzen Körper in eine Geschichte eintauchen und gemeinsam mit anderen Spielenden Erfahrungswelten erschaffen? In einem (Edu-)Larp ist das möglich! Ähnlich wie im Improvisationstheater schlüpfen Spielende mit ihrem ganzen Körper in die Rolle eines Charakters und erschaffen gemeinsam mit anderen Spielenden eine einzigartige Geschichte. Während bei einem table top Rollenspiel diese Geschichte rund um einen Tisch entsteht, entwickeln sich in einem Larp viele verschiedene Einzelnarrative parallel im ganzen Spielgebiet und tragen zu einem größeren Ganzen bei. Dies birgt andere Anforderungen an Designer:innen und Spielende als bei einem table top Rollenspiel. Mein Vortrag startet mit einer kurzen Einführung in Larp (live action roleplay) und Edularp (educational live action role-play) und diskutiert dann die Chancen, die Edularps für den Bildungsbereich darstellen. Dabei verknüpfe ich Ergebnisse aus der Forschung zu Edularp mit meinen praktischen Erfahrungen aus 25 Jahren als Larpdesignerin. Der Fokus meines Vortrages liegt auf dem Potential von Edularp als Methode um Future Skills wie Kreativität und Kooperation zu fördern, und auf der Chance, Edularps als Tool für Transformation und Empowerment zu nützen
+×
+Olivia Fischer
+PH Wien
+Dr. Olivia Fischer lehrt und forscht an der Pädagogischen Hochschule Wien mit einem Fokus auf Playful Learning, Empowerment in Bildungs- und Designprozessen, Future Skills, Interaction Design und Participatory Design. Sie ist seit 25 Jahren als Künstlerin und Designerin von Larps und Edularps tätig und möchte Larp als Methode für Bildungs- und Transofrmationsprozesse sowie als Kunstform promoten
+Uhrzeit folgt | Workshop
+Gespielt ist noch nicht verkauft. Wie Spiele ihre Kunden finden
+Markus Utomo +
+Viele gute Spiele scheitern nicht am Design, sondern am Vertrieb. In diesem Workshop wird zuerst gespielt: Die Teilnehmenden testen in Kleingruppen “Digitale Achtsamkeit” von BOSODO Games, ein Kartenspiel über den bewussten Umgang mit Smartphone und Social Media. Zu dem Spiel läuft aktuell eine Untersuchung gemeinsam mit einer Krankenkasse. Danach wechselt die Perspektive. Wer bezahlt eigentlich für so ein Spiel? Markus Utomo zeigt am konkreten Beispiel, wie ein Spiel abseits des Handels seinen Weg zu Schulen, Unternehmen und Gesundheitspartnern findet. Anschließend wenden die Teilnehmenden Werkzeuge aus seinem neuen Buch "Organisationen spielend gestaleten" direkt auf ihr eigenes Projekt an. Für alle, die ein Spiel entwickeln oder schon eins in der Schublade haben und wissen wollen, wer es kaufen könnte. Referent: Markus Utomo, Diplom Spiel- und Lerndesigner, Gründer von BOSODO Games, TEDx-Speaker und Kultur- und Kreativpilot der Bundesregierung.
+×
+Markus Utomo
+BOSODO Games
+Markus Utomo ist Diplom-Spielzeugdesigner und Spezialist für leuchtende (Kinder-) Augen. Er studierte in Halle an der Burg Giebichenstein und in Oslo an der AHO. Von der Bundesregierung als herausragende Unternehmerpersönlichkeit in der Kultur- und Kreativbranche ausgezeichnet, gestaltet er seit über 15 Jahren Spiele, die Menschen nachhaltig begeistern. Immer an der Schnittstelle von Kreativität, Bildung und Technologie nutzt er aktuell Künstliche Intelligenz, um Spiele und Produkte zu gestalten und zu evaluieren. Seine Spiele erreichen jährlich über 1,5 Millionen Menschen weltweit. Von Kindern in Schulen bis hin zu Führungskräften in Unternehmen. Man findet seine Werke in Airlines wie der Lufthansa, in Hotels, bei Consulting-Firmen und in Bildungseinrichtungen, die komplexe Themen spielerisch begreifbar machen wollen.
+Uhrzeit folgt | Workshop
+LIRA - Ein Pen & Paper Rollenspiel zum Lernen von Mathe
+Myriel Balzer +
+In dem Workshop spielen wir eine Sitzung des einsteigerfreundlichen Pen & Paper Rollenspiels LIRA von Ulisses Spiele. Anschließend schauen wir uns gemeinsam an, wie damit auch für Anfänger innerhalb von Minuten ein Einstieg in ein Pen & Paper Rollenspiel möglich ist und wie mit LIRA das Teambuilding und die Vermittlung von Soft Skills und Mathe funktioniert. Die Runde leitet Myriel Balzer Game Designerin und Creative Directorin von LIRA.
+×
+Myriel Balzer
+Myriel Balzer (geb. 1981) arbeitet seit 2009 als selbstständige Game Designerin, Creative Direktorin und Game Researcherin unter anderem für Unternehmen wie Bigpoint, EDURINO, den Carlsen Verlag, die Universität Siegen, Lufthansa und Ulisses Spiele. 2008 schloss sie ihr Studium der Soziologie, Psychologie und Friedens- und Konfliktforschung ab und veröffentlichte ihre Diplomarbeit unter dem Titel "Live Action Role Playing - die Entwicklung realer Kompetenzen in virtuellen Welten" beim Tectum Verlag. Einen Einblick in weitere Projekte, Publikationen, Lehraufträge und Vorträge gibt ihre Website https://myrielbalzer.de und ihr Blog
+Uhrzeit folgt | Workshop
+Rollenspiele als Prüfungsformat – Kompetenzen sichtbar machen im Zeitalter von KI
+Dominik Rehermann +
+Wie werden individuelle Kompetenzen sichtbar, wenn KI Texte und Lösungen liefert? Im Rollenspiel wenden Lernende Wissen an, begründen Entscheidungen und reagieren auf neue Herausforderungen. Wir zeigen, wie eigenständige Leistungen, Kommunikation und Transfer auch in Gruppensituationen transparent und fair bewertet werden können. Anhand eines praktischen Beispiels erarbeiten wir, wie Lehrkräfte - aber auch Recruiter - Rollenspiel in Prüfungs- und Bewerbungssituationen zielsicher einsetzen können.
+×
+Dominik Rehermann
+Epic Education gGmbH
+Dominik Rehermann ist Gründer und Geschäftsführer von Epic Education und seit 2012 in der politischen Bildung tätig. Der Politik- und Bildungswissenschaftler entwickelt und leitet seit 2018 pädagogische Rollenspielformate und hat das Rollenspielsystem Epic Quest mitentwickelt. Sein Schwerpunkt liegt auf der Verbindung von Pen & Paper, Liverollenspiel, Serious Games und gesellschaftlichem Lernen. Dabei schafft er Spielräume, in denen Menschen neue Perspektiven entdecken, gemeinsam Herausforderungen meistern und Selbstwirksamkeit erleben.
+Uhrzeit folgt | Workshop
+Tabletop-Rollenspiel in der Bildung
+Kathrin Fischer +
+Tabletop-Rollenspiele bieten vielfältige Möglichkeiten zum Einsatz in Bildung und Bildungsnahen Anwendungen. Die letzte Pisa-Studie hat wie zu erwarten die fortschreitenden Probleme in Grundlegenden Voraussetzungen für die aktive Teilhabe an einer demokratischen Gemeinschaft festgestellt: Beispielsweise fallen Lesen, und produktives, friedliches Arbeiten in Gruppen Lernenden zunehmend schwer. Ein Ansatz, der genau diese Fähigkeiten fördert, Lernende Erfolge in Gemeinschaft erlebbar macht und gleichzeitig Individualität und Kreativität als wertvolle Ressource anerkennt, kann als Baustein zu einer Möglichen Lösung angesehen werden. Das kürzlich erschienene Buch #eduRPG und das Interesse, das es erfährt, ist ein Hinweis darauf, dass Rollenspiel zunehmend in den Blick von Fachpersonen geraten. Wie aber kann der konkrete Einsatz von Rollenspiel in Bildung aussehen? Rollenspiel bietet hier nicht nur im Thema, sondern auch in der Form ein potential für große Vielfalt.
+Nach einem Input mit Diskussion gibt es die Möglichkeit, unterschiedliche Spiele und Prototypen auszuprobieren.
+×
+Kathrin Fischer
+Universität Bonn/ EduTale
+Kathrin Fischer ist Lehrerin und Lerntherapeutin. Sie arbeitet seit 2023 am Bonn Lab for Analog Games and Imaginative Play als wissenschaftliche Mitarbeiterin. Sie Inhaberin von EduTale, Gamedesignerin und Autorin von Fachliteratur zu Erzählen und Rollenspiel in Unterricht und Therapie.
+Uhrzeit folgt | Vortrag
+Vom Arbeitsalltag aufs Generationenraumschiff – Rollenspiel im Unternehmenskontext
+Dominik Rehermann +
+Für ein großes Unternehmen haben wir ein Liverollenspiel über generationenübergreifende Zusammenarbeit entwickelt. Auf einem Generationenraumschiff bewältigen die Spielenden Krisen und verhandeln Interessen, Hierarchien und Verantwortung. Wir erläutern, wie das Spiel Perspektivwechsel anregen und die Reflexion über Zusammenarbeit im Arbeitsalltag unterstützen soll.
+×
+Dominik Rehermann
+Epic Education gGmbH
+Dominik Rehermann ist Gründer und Geschäftsführer von Epic Education und seit 2012 in der politischen Bildung tätig. Der Politik- und Bildungswissenschaftler entwickelt und leitet seit 2018 pädagogische Rollenspielformate und hat das Rollenspielsystem Epic Quest mitentwickelt. Sein Schwerpunkt liegt auf der Verbindung von Pen & Paper, Liverollenspiel, Serious Games und gesellschaftlichem Lernen. Dabei schafft er Spielräume, in denen Menschen neue Perspektiven entdecken, gemeinsam Herausforderungen meistern und Selbstwirksamkeit erleben.
 Bleib auf dem Laufenden
 Neue Programmpunkte, spannende Speaker und Updates zum Ticketverkauf
 Subscription Form
-Updates
+Notify
 Newsletter abonnieren
 Ticket-Formular mit Zahlung
-Newsletter
+Notify
 Ticket - Beyond the Dice 2027
 1.00€
 99€
