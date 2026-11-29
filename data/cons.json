@@ -1276,7 +1276,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-24"
+    "checked_at": "2026-11-29"
   },
   {
     "slug": "saarcon-2027",
@@ -1298,7 +1298,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-24"
+    "checked_at": "2026-11-29"
   },
   {
     "slug": "unicon-kiel-2027",
@@ -1320,7 +1320,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-24"
+    "checked_at": "2026-11-29"
   },
   {
     "slug": "reu-con-2027",
@@ -1342,7 +1342,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-24"
+    "checked_at": "2026-11-29"
   },
   {
     "slug": "auryn-2027",
@@ -1476,7 +1476,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "bestätigt",
-    "checked_at": "2026-11-18",
+    "checked_at": "2026-11-29",
     "slug": "pen-paper-stadtbuecherei-hagen-2026-11-21",
     "name": "Pen & Paper-Rollenspielnachmittag (Stadtbücherei Hagen)",
     "start_date": "2026-11-21",
