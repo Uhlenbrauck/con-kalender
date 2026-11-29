@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/
-ABGERUFEN: 2026-11-28T12:53:55.943Z
+ABGERUFEN: 2026-11-29T13:14:15.719Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/#content]
@@ -301,15 +301,15 @@ Fragen & Antworten
 Was kostet eine Pen-&-Paper-Convention?
 [https://rollenspiel-kompass.de/conventions/#collapse-1-1001967]
 Das hängt vom Veranstalter ab. Neben kostenlosen Vereinstreffen gibt es auch mehrtägige Veranstaltungen mit Eintritt.
-Wie finde ich neue Conventions in diesem Bundesland?
-[https://rollenspiel-kompass.de/conventions/#collapse-1-1001969]
-Diese Übersichtsseite wird regelmäßig erweitert. Ein Blick lohnt sich daher auch vor der nächsten Rollenspiel-Saison.
-Wann finden Pen-&-Paper-Conventions in diesem Bundesland statt?
-[https://rollenspiel-kompass.de/conventions/#collapse-1-1001963]
-Die meisten Veranstaltungen verteilen sich über das gesamte Jahr. Viele größere Conventions finden an Wochenenden statt.
 Gibt es auch Conventions für Einsteiger?
 [https://rollenspiel-kompass.de/conventions/#collapse-1-1001965]
 Ja. Viele Veranstaltungen bieten offene Spielrunden und unterstützen Besucher ohne Vorkenntnisse.
+Wann finden Pen-&-Paper-Conventions in diesem Bundesland statt?
+[https://rollenspiel-kompass.de/conventions/#collapse-1-1001963]
+Die meisten Veranstaltungen verteilen sich über das gesamte Jahr. Viele größere Conventions finden an Wochenenden statt.
+Wie finde ich neue Conventions in diesem Bundesland?
+[https://rollenspiel-kompass.de/conventions/#collapse-1-1001969]
+Diese Übersichtsseite wird regelmäßig erweitert. Ein Blick lohnt sich daher auch vor der nächsten Rollenspiel-Saison.
 Mitmachen
 Mitmachen beim Rollenspiel-Kompass
 Rollenspiel-Kompass ist ein redaktionell gepflegtes Wiki rund um Pen-&-Paper-Rollenspiele: Regelwerke, Schnellstarter, Conventions und Verlage – strukturiert erfasst, eingeordnet und verständlich aufbereitet. Kein fertiges Produkt, sondern ein wachsendes Projekt, das von Menschen lebt, die das Hobby kennen und mögen.
@@ -339,6 +339,15 @@ Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung
 Impressum [https://rollenspiel-kompass.de/impressum/]
 Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
 Page load link [https://rollenspiel-kompass.de/conventions/#]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Deine E-Mail-Adresse
+Eintragen
+Website
+Du bekommst gleich eine Mail mit Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv. Schau notfalls im Spamordner nach.
+Kein Spam. Abmelden geht jederzeit mit einem Klick. Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Fast geschafft: Bestätigung nötig
 [javascript:void(0);]
 Einwilligung verwalten
 Um dir ein optimales Erlebnis zu bieten, verwenden wir Technologien wie Cookies, um Geräteinformationen zu speichern und/oder darauf zuzugreifen. Wenn du diesen Technologien zustimmst, können wir Daten wie das Surfverhalten oder eindeutige IDs auf dieser Website verarbeiten. Wenn du deine Einwilligung nicht erteilst oder zurückziehst, können bestimmte Merkmale und Funktionen beeinträchtigt werden.

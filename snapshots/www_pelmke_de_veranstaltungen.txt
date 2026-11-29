@@ -1,5 +1,5 @@
 QUELLE: https://www.pelmke.de/veranstaltungen/
-ABGERUFEN: 2026-11-28T12:55:30.380Z
+ABGERUFEN: 2026-11-29T13:15:45.827Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.pelmke.de/veranstaltungen/#content]
@@ -83,12 +83,6 @@ Pelmke bei Insta [https://www.instagram.com/kulturzentrumpelmke/]
 Kino Babylon bei Insta [https://www.instagram.com/kinobabylon/]
 Home [https://www.pelmke.de/] // Veranstaltungen
 Veranstaltungen
-Sa. 28.11., 11:00 Uhr
-Auflegen mit Vinyl für Anfänger – Workshop mit Scala Soundsystem [https://www.pelmke.de/veranstaltungen/auflegen-mit-vinyl-fuer-anfaenger-workshop-mit-scala-soundsystem-2/]
-Sa. 28.11., 20:00 Uhr
-Punkplattenabend: Der König macht, was er will [https://www.pelmke.de/veranstaltungen/punkplattenabend-der-koenig-macht-was-er-will/]
-So. 29.11., 11:00 Uhr
-Klangerzeugung durch analoge Synthese – Workshop mit Scala Soundsystem [https://www.pelmke.de/veranstaltungen/klangerzeugung-durch-analoge-synthese-workshop-mit-scala-soundsystem-2/]
 Mi. 02.12., 20:00 Uhr
 Mukke am Mittwoch w/ WHLKLNG
 DJ Set und Happy Hour [https://www.pelmke.de/veranstaltungen/mukke-am-mittwoch-w-whlklng-dj-set-und-happy-hour-20/]
@@ -114,28 +108,34 @@ Fr. 18.12., 19:30 Uhr
 Erwin-Kostedde-Kickerturnier 2026 [https://www.pelmke.de/veranstaltungen/kickerturnier-2026/]
 Sa. 19.12., 19:30 Uhr
 Soul Invaders / Tuffi Slippers / Putrid Cave / tba [https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
+So. 20.12., 18:00 Uhr
+Mit »Pelmke kulinarisch« um die Welt – Ägypten [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/]
+So. 27.12., 15:00 Uhr
+Leselounge im Kinocafé [https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6/]
+Mo. 28.12., 19:30 Uhr
+DRECKSACK – musikalische Lesung mit Damian Copp & Sven Söhnchen [https://www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-copp-sven-soehnchen/]
 1 Vor [https://www.pelmke.de/veranstaltungen/page/2/]
 Nächstes Event
-Sa. 28.11., 11:00 Uhr
-Auflegen mit Vinyl für Anfänger – Workshop mit Scala Soundsystem [https://www.pelmke.de/veranstaltungen/auflegen-mit-vinyl-fuer-anfaenger-workshop-mit-scala-soundsystem-2/]
-[https://www.pelmke.de/veranstaltungen/auflegen-mit-vinyl-fuer-anfaenger-workshop-mit-scala-soundsystem-2/]
-weitere Highlights
-Sa. 28.11., 20:00 Uhr
-Punkplattenabend: Der König macht, was er will [https://www.pelmke.de/veranstaltungen/punkplattenabend-der-koenig-macht-was-er-will/]
-[https://www.pelmke.de/veranstaltungen/punkplattenabend-der-koenig-macht-was-er-will/]
-So. 29.11., 11:00 Uhr
-Klangerzeugung durch analoge Synthese – Workshop mit Scala Soundsystem [https://www.pelmke.de/veranstaltungen/klangerzeugung-durch-analoge-synthese-workshop-mit-scala-soundsystem-2/]
-[https://www.pelmke.de/veranstaltungen/klangerzeugung-durch-analoge-synthese-workshop-mit-scala-soundsystem-2/]
 Mi. 02.12., 20:00 Uhr
 Mukke am Mittwoch w/ WHLKLNG
 DJ Set und Happy Hour [https://www.pelmke.de/veranstaltungen/mukke-am-mittwoch-w-whlklng-dj-set-und-happy-hour-20/]
 [https://www.pelmke.de/veranstaltungen/mukke-am-mittwoch-w-whlklng-dj-set-und-happy-hour-20/]
+weitere Highlights
 Fr. 04.12., 19:00 Uhr
 Wintergrillen [https://www.pelmke.de/veranstaltungen/wintergrillen/]
 [https://www.pelmke.de/veranstaltungen/wintergrillen/]
 Sa. 05.12., 18:30 Uhr
 Situationen der Demokratie – Situation 1: Demokratie & Digitalität. Podiumsgespräch mit Hannes Kreschel / Power Plush-Konzert [https://www.pelmke.de/veranstaltungen/situation-1-demokratie-digitalitaet/]
 [https://www.pelmke.de/veranstaltungen/situation-1-demokratie-digitalitaet/]
+So. 06.12., 18:00 Uhr
+Reset Pelmke [https://www.pelmke.de/veranstaltungen/reset-pelmke-22/]
+[https://www.pelmke.de/veranstaltungen/reset-pelmke-22/]
+Mi. 09.12., 19:00 Uhr
+Graz 2026 – eine andere Kommunalpolitik ist möglich | Vortrag von und mit attac Hagen [https://www.pelmke.de/veranstaltungen/graz-2026-eine-andere-kommunalpolitik-ist-moeglich-vortrag-von-und-mit-attac-hagen/]
+[https://www.pelmke.de/veranstaltungen/graz-2026-eine-andere-kommunalpolitik-ist-moeglich-vortrag-von-und-mit-attac-hagen/]
+Do. 10.12., 20:00 Uhr
+Der Klangteppich – Musik, live und improvisiert [https://www.pelmke.de/veranstaltungen/der-klangteppich-musik-live-und-improvisiert-10/]
+[https://www.pelmke.de/veranstaltungen/der-klangteppich-musik-live-und-improvisiert-10/]
 Toggle Navigation Impressum [https://www.pelmke.de/impressum/]
 Datenschutzerklärung [https://www.pelmke.de/datenschutzerklaerung/]
 Kino-Programm [https://www.pelmke.de/kino/kino-programm/]
