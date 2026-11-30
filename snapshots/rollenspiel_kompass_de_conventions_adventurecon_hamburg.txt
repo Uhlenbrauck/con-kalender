@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/adventurecon-hamburg/
-ABGERUFEN: 2026-11-29T13:14:19.589Z
+ABGERUFEN: 2026-11-30T15:14:25.088Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/adventurecon-hamburg/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 26
 Feb.
 26.–28. Februar 2027
-Fr–So · in 89 Tagen
+Fr–So · in 88 Tagen
 Bestätigt
 Anreise [https://rollenspiel-kompass.de/conventions/adventurecon-hamburg/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/adventurecon-hamburg/#einordnung]
@@ -56,6 +56,7 @@ Verpflegung
 Imbiss, Grill, Kiosk oder Automaten
 Essensstand mit veganen Optionen, Bezahlung per Essensmarke. Kaffee und Tee als Flatrate mit dem Con-Becher.
 Barrierefreiheit
+Ebenerdig / stufenloser Zugang
 Der Veranstalter bezeichnet das Haus als rollstuhlgerecht, nennt aber keine Einzelheiten zu Zugängen und WC.
 Programm
 Pen & Paper Runden
@@ -73,8 +74,6 @@ Kulturhaus Eidelstedt, Hamburg
 In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=53.60738&mlon=9.90322#map=14/53.60738/9.90322]
 Historie
 Getragen vom SDNV e.V., der seit 1995 Rollenspielrunden in Hamburg organisiert. Bereits 2017 als jährliche Veranstaltung belegt, damals 48 Stunden durchgehend im Eidelstedter Bürgerhaus, dem heutigen Kulturhaus Eidelstedt. Die bislang letzte Ausgabe lief vom 13. bis 15. Februar 2026.
-2026
-03.11.2026 · Kulturhaus Eidelstedt
 2026
 13.–15.02.2026 · Kulturhaus Eidelstedt, Hamburg
 2023
@@ -172,6 +171,8 @@ Wochenende
 10 € · Stand 2026: Tagesticket 5 €, Ticket für alle Tage 10 €. Angemeldete Helfende haben freien Eintritt.
 Orga
 Voranmeldung
+Barrierefrei
+Teilweise
 Verpflegung
 Imbiss
 Aktualisiert

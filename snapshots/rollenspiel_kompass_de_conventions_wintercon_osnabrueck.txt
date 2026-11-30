@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/wintercon-osnabrueck/
-ABGERUFEN: 2026-11-29T13:14:46.046Z
+ABGERUFEN: 2026-11-30T15:14:53.412Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/wintercon-osnabrueck/#content]
@@ -43,6 +43,7 @@ Angeboten werden Pen-&-Paper-Rollenspielrunden, offene Brettspiel-Tische und spo
 Gut zu wissen
 Eintritt
 Tagesticket 4 €
+Stand 2026: Eintritt 4 €. Im Haus der Jugend wird nicht übernachtet, nachts ist die Con geschlossen.
 Übernachtung
 Kein Schlafplatz am Veranstaltungsort
 Verpflegung
@@ -51,6 +52,9 @@ Grillangebot des Rubicon e. V. inklusive vegetarischer und veganer Option; am Ha
 Barrierefreiheit
 Nur bedingt barrierefrei
 Erste und zweite Etage des Hauses der Jugend sind laut Betreiber nicht barrierefrei.
+Safety & Verhaltenskodex
+Safety-Tools im Einsatz
+Kein allgemeiner Verhaltenskodex veröffentlicht. Viele Runden der WinterCon 2026 nennen X-Karte und Open-Door-Regel.
 Programm
 Pen & Paper Runden
 Workshops
@@ -71,7 +75,20 @@ Historie
 Wiederkehrende Winter-Ausgabe innerhalb der Rubicon-Con-Reihe; keine offizielle Nummerierung der Ausgaben angegeben.
 2026
 14.–15.11.2026 · Haus der Jugend Osnabrück
+2024
+16.–17.11.2024 · Haus der Jugend Osnabrück, Osnabrück
+2023
+25.–26.11.2023 · Haus der Jugend Osnabrück, Osnabrück
 Impressionen
+Passend dazu
+Regelwerke
+Daggerheart [https://rollenspiel-kompass.de/regelwerk/daggerheart/]
+Mausritter [https://rollenspiel-kompass.de/regelwerk/mausritter/]
+Pirate Borg [https://rollenspiel-kompass.de/regelwerk/pirate-borg/]
+Star Trek Adventures [https://rollenspiel-kompass.de/regelwerk/star-trek-adventures/]
+Dragonbane [https://rollenspiel-kompass.de/regelwerk/dragonbane/]
+Call of Cthulhu [https://rollenspiel-kompass.de/regelwerk/call-of-cthulhu/]
+Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
 Bewertungen
 Noch nicht bewertet
 Warst du schon bei WinterCon Osnabrück? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
@@ -155,7 +172,7 @@ Jährlich im November, Samstag und Sonntag
 Ort
 Osnabrück, Niedersachsen
 Tagesticket
-4 €
+4 € · Stand 2026: Eintritt 4 €. Im Haus der Jugend wird nicht übernachtet, nachts ist die Con geschlossen.
 Orga
 Voranmeldung
 Barrierefrei
@@ -169,6 +186,7 @@ Aktualisiert
 Webseite ↗ [https://rubicon-osnabrueck.de/event/wintercon-2026/]
 Discord ↗ [https://discord.gg/nkqY5DdRyt]
 Instagram ↗ [https://www.instagram.com/rubiconos/]
+E-Mail [mailto:hallo@rubicon-osnabrueck.de]
 Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
 Von euch mitgebaut
 Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.

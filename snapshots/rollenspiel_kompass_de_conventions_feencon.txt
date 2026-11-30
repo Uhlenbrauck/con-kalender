@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/feencon/
-ABGERUFEN: 2026-11-29T13:14:36.808Z
+ABGERUFEN: 2026-11-30T15:14:43.864Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/feencon/#content]
@@ -46,6 +46,7 @@ Vorab-Anmeldung zu Spielrunden über Conservices; während der Veranstaltung zus
 Zur Anmeldung ↗ [https://conservices.de/event/64a33344-3604-4e8b-abda-5269c880ca7d]
 Eintritt
 Tagesticket 12,50 €
+Kinder unter 12 Jahren, Mitglieder der Gilde und vorangemeldete Spielleitungen haben freien Eintritt.
 Übernachtung
 Camping / Zeltplatz · Kein Schlafplatz am Veranstaltungsort
 Keine offiziellen Übernachtungsmöglichkeiten. Zelten auf dem Gelände hinter den Turnhallen wurde bisher von der Stadt geduldet – keine Zusage.
@@ -61,16 +62,20 @@ Tabletop / Miniaturen
 Spielrunden-Organisation: gemischt
 Organisator: Gilde der Fantasy-Rollenspieler e. V.
 Anreise & Karte
-IGS Bonn-Beuel, Bonn (Bad Godesberg)
+IGS Bonn-Beuel, Bonn (Beuel)
 In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.75013&mlon=7.148603#map=14/50.75013/7.148603]
 Historie
 Die FeenCon geht auf die frühen 1990er zurück – bereits 1994 fand sie in der Stadthalle Bonn-Bad Godesberg statt, die bis 2019 Gastgeberin blieb. 2020 lief die Con pandemiebedingt nur online als FeenConline, 2021 gemeinsam mit der KrähenCon unter dem Namen KrähenFee. Seit 2022 wird sie unter neuer Vereinsführung der Gilde der Fantasy-Rollenspieler e. V. an der IGS Bonn-Beuel ausgerichtet.
 2026
-14.08.2026 · IGS Bonn-Beuel
-2026
 11.–12.07.2026 · IGS Bonn-Beuel, Bonn
 2025
 05.–07.07.2025 · IGS Bonn-Beuel, Bonn
+2024
+29.–30.06.2024 · IGS Bonn-Beuel, Bonn
+2023
+17.–18.06.2023 · IGS Bonn-Beuel, Bonn
+2022
+25.–26.06.2022 · IGS Bonn-Beuel, Bonn
 Impressionen
 Bewertungen
 Noch nicht bewertet
@@ -153,9 +158,9 @@ Jährlich
 Rhythmus
 Jährlich im Juni oder Juli, Samstag und Sonntag
 Ort
-Bonn (Bad Godesberg), Nordrhein-Westfalen
+Bonn (Beuel), Nordrhein-Westfalen
 Tagesticket
-12,50 €
+12,50 € · Kinder unter 12 Jahren, Mitglieder der Gilde und vorangemeldete Spielleitungen haben freien Eintritt.
 Orga
 gemischt
 Übernachtung

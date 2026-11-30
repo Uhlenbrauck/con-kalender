@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/fantasy-con-wien/
-ABGERUFEN: 2026-11-29T13:14:21.790Z
+ABGERUFEN: 2026-11-30T15:14:27.629Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/fantasy-con-wien/#content]
@@ -30,8 +30,8 @@ Nächster Termin
 3
 Apr.
 3.–4. April 2027
-Sa–So · in 125 Tagen
-Angekündigt · Datum ohne Gewähr
+Sa–So · in 124 Tagen
+Bestätigt
 Anreise [https://rollenspiel-kompass.de/conventions/fantasy-con-wien/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/fantasy-con-wien/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/fantasy-con-wien/#gut-zu-wissen]
@@ -144,7 +144,7 @@ Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-ko
 Abbrechen
 Bewertung senden
 Diese Convention bewerten
-Auf einen Blick Angekündigt · Datum ohne Gewähr
+Auf einen Blick Bestätigt
 Nächster Termin
 03.–04.04.2027
 Typ / Fokus

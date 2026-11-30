@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/octocon-rheine/
-ABGERUFEN: 2026-11-29T13:14:40.193Z
+ABGERUFEN: 2026-11-30T15:14:47.516Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/octocon-rheine/#content]
@@ -28,6 +28,7 @@ Von Janosch · Zuletzt aktualisiert am 7. Juli 2026 · 1 Min. Lesezeit
 Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/octocon-rheine/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/octocon-rheine/#mitgebaut]
 Nächster Termin
 Termin noch offen
+Meist Eintägig an einem Samstag im Juli.
 Ticket-Shop ↗ [https://www.octocon.wuerfelwaechter.de/tickets]
 Anreise [https://rollenspiel-kompass.de/conventions/octocon-rheine/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/octocon-rheine/#einordnung]
@@ -59,13 +60,13 @@ Artist Alley
 Turniere
 Cosplay
 Spielrunden-Organisation: unbekannt
-Organisator: Dice Guardians GbR
+Organisator: Dice Guardians GbR (Würfelwächter), in Kooperation mit Stadtkultur Rheine
 Anreise & Karte
 Die Stadthalle Rheine liegt fußläufig vom Bahnhof entfernt und kann sowohl mit öffentlichen Verkehrsmitteln als auch mit dem Auto gut erreicht werden. Parkmöglichkeiten befinden sich in der Umgebung der Stadthalle.
 Anreise
 Die Stadthalle Rheine liegt fußläufig vom Bahnhof entfernt und kann sowohl mit öffentlichen Verkehrsmitteln als auch mit dem Auto gut erreicht werden. Parkmöglichkeiten befinden sich in der Umgebung der Stadthalle.
 Stadthalle Rheine, Rheine
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=52.2769&mlon=7.4375#map=14/52.2769/7.4375]
+In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=52.280804&mlon=7.44099#map=14/52.280804/7.44099]
 Historie
 Die Octo'Con entstand als gemeinsames Projekt der Dice Guardians GbR und der Stadtkultur Rheine. Ziel der Veranstaltung bildet eine Convention, die verschiedene Bereiche der Nerdkultur zusammenführt und dabei sowohl lokale Communities als auch neue Besucher anspricht.
 2026
@@ -149,6 +150,8 @@ Zielgruppe
 Einsteiger · Familien
 Häufigkeit
 Jährlich
+Rhythmus
+Eintägig an einem Samstag im Juli.
 Ort
 Rheine, Nordrhein-Westfalen
 Tagesticket

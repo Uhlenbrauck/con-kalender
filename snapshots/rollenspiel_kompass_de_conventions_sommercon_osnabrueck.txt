@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/
-ABGERUFEN: 2026-11-29T13:14:43.760Z
+ABGERUFEN: 2026-11-30T15:14:51.174Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#content]
@@ -43,6 +43,7 @@ Im Gegensatz zur großen Rubicon-Hauptveranstaltung ist die SommerCon bewusst ü
 Gut zu wissen
 Eintritt
 Tagesticket 4 €
+Stand 2026: Eintritt 4 €.
 Übernachtung
 Kein Schlafplatz am Veranstaltungsort
 Verpflegung
@@ -71,6 +72,8 @@ Historie
 Wiederkehrende Sommer-Ausgabe innerhalb der Rubicon-Con-Reihe; keine offizielle Nummerierung der Ausgaben angegeben.
 2026
 25.–26.07.2026 · Haus der Jugend Osnabrück, Osnabrück
+2024
+17.–18.08.2024 · Haus der Jugend Osnabrück, Osnabrück
 Impressionen
 Bewertungen
 Noch nicht bewertet
@@ -155,7 +158,7 @@ Jährlich im Juli oder August, Samstag und Sonntag
 Ort
 Osnabrück, Niedersachsen
 Tagesticket
-4 €
+4 € · Stand 2026: Eintritt 4 €.
 Orga
 Voranmeldung
 Barrierefrei
@@ -169,6 +172,7 @@ Aktualisiert
 Webseite ↗ [https://rubicon-osnabrueck.de/event/sommercon-2026/]
 Discord ↗ [https://discord.gg/nkqY5DdRyt]
 Instagram ↗ [https://www.instagram.com/rubiconos/]
+E-Mail [mailto:hallo@rubicon-osnabrueck.de]
 Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
 Von euch mitgebaut
 Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.

@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/
-ABGERUFEN: 2026-11-29T13:14:41.381Z
+ABGERUFEN: 2026-11-30T15:14:48.783Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/#content]
@@ -29,6 +29,7 @@ Von Janosch · Zuletzt aktualisiert am 14. Mai 2026 · 1 Min. Lesezeit
 Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/#mitgebaut]
 Nächster Termin
 Termin noch offen
+Meist Jährlich im Frühjahr (April oder Mai), eintägig samstags von 12 Uhr bis etwa 1 Uhr nachts.
 Anreise [https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/#gut-zu-wissen]
@@ -45,6 +46,7 @@ Rundenanmeldung
 Keine Anmeldung · Gäste können ohne Anmeldung kommen; Eintragen in Runden über Listen vor Ort. Spielleitungen melden ihre Runden per E-Mail an und erhalten freien Eintritt.
 Eintritt
 Tagesticket 3 €
+Stand 2025: Eintritt 3 €. Vorangemeldete Spielleitungen haben freien Eintritt und bekommen ein Freigetränk. Teilnahme ab 12 Jahren.
 Verpflegung
 Imbiss, Grill, Kiosk oder Automaten · Umgebung fußläufig · Selbstversorgung nötig
 Getränke im Haus erhältlich. Bei gutem Wetter steht ein Grill bereit – Grillgut bitte selbst mitbringen. Supermärkte, Pizzerien und Lieferdienste in der Nähe.
@@ -62,11 +64,15 @@ Mit der S6 bis Groß-Karben, dann ca. 300 Meter Fußweg.
 Anreise
 Mit der S6 bis Groß-Karben, dann ca. 300 Meter Fußweg.
 Jukuz Karben, Karben
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.2317&mlon=8.7705#map=14/50.2317/8.7705]
+In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.23824&mlon=8.755275#map=14/50.23824/8.755275]
 Historie
 Die Karbener Rollenspiel-Con läuft seit 2001 und jährte sich 2026 zum 25. Mal – zwischenzeitlich fiel eine Ausgabe aus. Veranstalter ist der Fachbereich Soziales, Senioren, Jugend, Kultur und Sport der Stadt Karben, Austragungsort durchgehend das Jugendkulturzentrum Jukuz.
 2026
 25.–26.04.2026 · Jukuz Karben, Karben
+2025
+10.05.2025 · Jukuz Karben, Karben
+2024
+20.04.2024 · Jukuz Karben, Karben
 2023
 22.04.2023 · Jukuz Karben, Karben
 2018
@@ -150,17 +156,19 @@ Zielgruppe
 Einsteiger · Familien · Veteranen · Kinderfreundlich
 Häufigkeit
 Jährlich
+Rhythmus
+Jährlich im Frühjahr (April oder Mai), eintägig samstags von 12 Uhr bis etwa 1 Uhr nachts.
 Ort
 Karben, Hessen
 Tagesticket
-3 €
+3 € · Stand 2025: Eintritt 3 €. Vorangemeldete Spielleitungen haben freien Eintritt und bekommen ein Freigetränk. Teilnahme ab 12 Jahren.
 Orga
 gemischt
 Verpflegung
 Imbiss · Umgebung · Selbstversorgung
 Aktualisiert
 14.05.2026
-Webseite ↗ [https://www.jukuz-karben.de/veranstaltungen/pen-paper-con-karben/]
+Webseite ↗ [https://www.jukuz-karben.de/veranstaltungen/veranstaltungs-chronik-2026/]
 E-Mail [mailto:mehmel@jukuz-karben.de]
 Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
 Von euch mitgebaut

@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/eulencon/
-ABGERUFEN: 2026-11-29T13:14:25.179Z
+ABGERUFEN: 2026-11-30T15:14:31.436Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/eulencon/#content]
@@ -30,8 +30,8 @@ Nächster Termin
 29
 Mai
 29.–30. Mai 2027
-Sa–So · in 181 Tagen
-Angekündigt · Datum ohne Gewähr
+Sa–So · in 180 Tagen
+Bestätigt
 Ticket-Shop ↗ [https://pretix.eu/Eulencon/Eulencon2026/]
 Anreise [https://rollenspiel-kompass.de/conventions/eulencon/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/eulencon/#einordnung]
@@ -50,6 +50,8 @@ Angeschlossenes Café des Bürgerzentrums sowie Biergarten auf dem Gutshofgelän
 Barrierefreiheit
 Ebenerdig / stufenloser Zugang · Barrierefreies WC · Nur bedingt barrierefrei
 Veranstaltungsräume im Erdgeschoss laut Betreiber grundsätzlich barrierefrei; Eingangsbereich und Toiletten für Rollstuhlfahrende voll zugänglich. Hörschleifen für Hörbehinderte vorhanden. Obergeschosse nicht abgedeckt.
+Safety & Verhaltenskodex
+Verhaltenskodex öffentlich einsehbar · Safety-Tools im Einsatz · Awareness-Team vor Ort · ansehen ↗ [https://eulencon.de/anti-harassment-policy-verhaltensrichtlinie/]
 Programm
 Pen & Paper Runden
 Workshops
@@ -148,7 +150,7 @@ Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-ko
 Abbrechen
 Bewertung senden
 Diese Convention bewerten
-Auf einen Blick Angekündigt · Datum ohne Gewähr
+Auf einen Blick Bestätigt
 Nächster Termin
 29.–30.05.2027
 Typ / Fokus
@@ -159,6 +161,8 @@ Zielgruppe
 Einsteiger · Familien · Veteranen
 Häufigkeit
 Jährlich
+Rhythmus
+Jährlich im Mai, Samstag und Sonntag
 Ort
 Köln, Nordrhein-Westfalen
 Orga

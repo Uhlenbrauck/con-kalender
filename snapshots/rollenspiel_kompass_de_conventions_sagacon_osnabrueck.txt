@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/sagacon-osnabrueck/
-ABGERUFEN: 2026-11-29T13:14:42.569Z
+ABGERUFEN: 2026-11-30T15:14:50.050Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/sagacon-osnabrueck/#content]
@@ -43,6 +43,7 @@ Rein von der Positionierung fügt sie sich ein zwischen klassischen kleinen Comm
 Gut zu wissen
 Eintritt
 Tagesticket 4 €
+Stand 2026: Eintritt 4 €.
 Übernachtung
 Kein Schlafplatz am Veranstaltungsort
 Verpflegung
@@ -71,6 +72,8 @@ Historie
 Wiederkehrende Veranstaltung des Rubicon e. V. Osnabrück; eine offizielle Gründungszahl oder Nummerierung von Ausgaben wird auf der Event-Detailseite nicht genannt.
 2026
 21.–22.03.2026 · Haus der Jugend Osnabrück, Osnabrück
+2024
+09.–10.03.2024 · Haus der Jugend Osnabrück, Osnabrück
 Impressionen
 Bewertungen
 Noch nicht bewertet
@@ -155,7 +158,7 @@ Jährlich im März, Samstag und Sonntag
 Ort
 Osnabrück, Niedersachsen
 Tagesticket
-4 €
+4 € · Stand 2026: Eintritt 4 €.
 Orga
 Voranmeldung
 Barrierefrei
@@ -169,6 +172,7 @@ Aktualisiert
 Webseite ↗ [https://rubicon-osnabrueck.de/event/sagacon-2026/]
 Discord ↗ [https://discord.gg/nkqY5DdRyt]
 Instagram ↗ [https://www.instagram.com/rubiconos/]
+E-Mail [mailto:hallo@rubicon-osnabrueck.de]
 Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
 Von euch mitgebaut
 Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.

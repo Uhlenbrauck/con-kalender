@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/council-of-dragons/
-ABGERUFEN: 2026-11-29T13:14:35.709Z
+ABGERUFEN: 2026-11-30T15:14:42.599Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/council-of-dragons/#content]
@@ -28,6 +28,7 @@ Von Janosch · Zuletzt aktualisiert am 7. September 2026 · 1 Min. Lesezeit
 Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/council-of-dragons/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/council-of-dragons/#mitgebaut]
 Nächster Termin
 Termin noch offen
+Meist Erstmals im September 2026, Freitag bis Sonntag; Rhythmus noch offen
 Ticket-Shop ↗ [https://councilofdragons.online/p/about-tickets]
 Anreise [https://rollenspiel-kompass.de/conventions/council-of-dragons/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/council-of-dragons/#einordnung]
@@ -144,6 +145,8 @@ Größe
 <200
 Häufigkeit
 Jährlich
+Rhythmus
+Erstmals im September 2026, Freitag bis Sonntag; Rhythmus noch offen
 Ort
 Göttingen, Niedersachsen
 Tagesticket

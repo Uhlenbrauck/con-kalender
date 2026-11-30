@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/lindencon/
-ABGERUFEN: 2026-11-29T13:14:27.561Z
+ABGERUFEN: 2026-11-30T15:14:33.973Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/lindencon/#content]
@@ -31,7 +31,7 @@ Nächster Termin
 18
 Juni
 18.–20. Juni 2027
-Fr–So · in 201 Tagen
+Fr–So · in 200 Tagen
 Angekündigt · Datum ohne Gewähr
 Ticket-Shop ↗ [https://lindencon.de/]
 Anreise [https://rollenspiel-kompass.de/conventions/lindencon/#anreise]
@@ -50,12 +50,16 @@ Gut zu wissen
 Rundenanmeldung
 Noch nicht offen · Voranmeldung über Easy-Con. Das Eintragen in Spielrunden ist erst nach Überweisung des Teilnahmebeitrags möglich.
 Eintritt
-Tagesticket 9 €
+Tagesticket 9 € · Wochenende 12 €
+Stand 2025: Wochenendticket im Vorverkauf 12 €. Seit 2025 gibt es im Vorverkauf auch Tagestickets.
 Übernachtung
 Kein Schlafplatz am Veranstaltungsort
 2026 keine Übernachtung und deshalb auch kein Frühstücksbuffet. In früheren Jahren wurde beides angeboten.
 Verpflegung
 Imbiss, Grill, Kiosk oder Automaten
+Barrierefreiheit
+Nur bedingt barrierefrei
+Stand 2026: Gelände größtenteils barrierefrei erreichbar; an schwierigen Stellen helfen Helfende.
 Programm
 Pen & Paper Runden
 Brettspiele
@@ -69,7 +73,7 @@ Die Rosa-Parks-Schule ist gut mit öffentlichen Verkehrsmitteln erreichbar.
 Anreise
 Die Rosa-Parks-Schule ist gut mit öffentlichen Verkehrsmitteln erreichbar.
 Rosa-Parks-Schule, Leipzig
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=51.3657&mlon=12.4276#map=14/51.3657/12.4276]
+In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=51.354856&mlon=12.426136#map=14/51.354856/12.426136]
 Historie
 Organisiert vom Spielraum LE e.V. als ehrenamtliche Leipziger Rollenspiel-Convention. 2026 zog die Con in die Rosa-Parks-Oberschule in Leipzig-Schönefeld um und verzichtete in diesem Jahr erstmals auf das sonst übliche Übernachtungsangebot samt Frühstücksbuffet.
 2026
@@ -161,8 +165,12 @@ Ort
 Leipzig, Sachsen
 Tagesticket
 9 €
+Wochenende
+12 € · Stand 2025: Wochenendticket im Vorverkauf 12 €. Seit 2025 gibt es im Vorverkauf auch Tagestickets.
 Orga
 Voranmeldung
+Barrierefrei
+Bedingt
 Übernachtung
 Keine
 Verpflegung

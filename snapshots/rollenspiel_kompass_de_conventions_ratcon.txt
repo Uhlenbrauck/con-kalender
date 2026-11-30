@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/ratcon/
-ABGERUFEN: 2026-11-29T13:14:29.941Z
+ABGERUFEN: 2026-11-30T15:14:36.508Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/ratcon/#content]
@@ -24,13 +24,13 @@ Start [https://rollenspiel-kompass.de/]
 › RatCon
 RatCon
 RatCon zählt zu traditionsreichen deutschen Pen-&-Paper-Conventions und verbindet Ulisses-Schwerpunkt mit Spielrunden, Bühnenprogramm und weiteren Akteuren aus der Rollenspielszene.
-Von Janosch · Zuletzt aktualisiert am 10. November 2026 · 1 Min. Lesezeit
+Von Janosch · Zuletzt aktualisiert am 10. November 2026 · 2 Min. Lesezeit
 Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/ratcon/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/ratcon/#mitgebaut]
 Nächster Termin
 6
 Aug.
 6.–8. August 2027
-Fr–So · in 250 Tagen
+Fr–So · in 249 Tagen
 Bestätigt
 Ticket-Shop ↗ [https://www.f-shop.de/conventions/ratcon-2026/]
 Anreise [https://rollenspiel-kompass.de/conventions/ratcon/#anreise]
@@ -50,7 +50,8 @@ Rundenanmeldung
 Keine Anmeldung · Rundenanmeldung über das Conservices-Portal der DreieichCon, vor Ort auch an der Info möglich.
 Zur Anmeldung ↗ [https://conservices.de/]
 Eintritt
-Tagesticket 27,50 €
+Tagesticket 27,50 € · Wochenende 30 €
+Tageskasse 2026: Wochenende 30 €, Freitag 10 €, Samstag 20 €, Sonntag 10 €. Kinder bis 3 Jahre frei, bis 12 Jahre ermäßigt. Auch Spielleitungen brauchen ein Ticket.
 Übernachtung
 Hotel-Kontingent / Rabattcode · Kein Schlafplatz am Veranstaltungsort
 Übernachtung in der Stadthalle aus Brandschutzgründen nicht möglich. Rabattcode für die ACHAT-Hotels Frankfurt Airport und Egelsbach.
@@ -82,6 +83,8 @@ Passend dazu
 Verlage vor Ort
 Uhrwerk Verlag [https://rollenspiel-kompass.de/verlage/uhrwerk/]
 Ulisses Spiele [https://rollenspiel-kompass.de/verlage/ulisses-spiele/]
+Regelwerke
+Antzeit [https://rollenspiel-kompass.de/regelwerk/antzeit/]
 Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
 Bewertungen
 Noch nicht bewertet
@@ -169,6 +172,8 @@ Ort
 Langen, Hessen
 Tagesticket
 27,50 €
+Wochenende
+30 € · Tageskasse 2026: Wochenende 30 €, Freitag 10 €, Samstag 20 €, Sonntag 10 €. Kinder bis 3 Jahre frei, bis 12 Jahre ermäßigt. Auch Spielleitungen brauchen ein Ticket.
 Orga
 spontan vor Ort
 Übernachtung

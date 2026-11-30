@@ -1,5 +1,5 @@
 QUELLE: https://beyondthedice.de/
-ABGERUFEN: 2026-11-29T13:17:11.874Z
+ABGERUFEN: 2026-11-30T15:17:42.771Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://beyondthedice.de/#content]
@@ -23,15 +23,15 @@ DE [https://beyondthedice.de/#]
 EN [https://beyondthedice.de/#]
 Newsletter
 [https://beyondthedice.de/#Anmeldung]Newsletter [https://beyondthedice.de/#Anmeldung]
-89
+88
 Tage
-21
+19
 Stunden
 03
 Minuten
-47
+17
 Sekunden
-89 Tage, 21 Stunden, 3 Minuten und 47 Sekunden verbleibend.
+88 Tage, 19 Stunden, 3 Minuten und 17 Sekunden verbleibend.
 Der Countdown ist abgelaufen.
 Worum geht's?
 Würfel, Welt & Wirksamkeit
@@ -126,10 +126,10 @@ Dominik Rehermann ist Gründer und Geschäftsführer von Epic Education und seit
 Bleib auf dem Laufenden
 Neue Programmpunkte, spannende Speaker und Updates zum Ticketverkauf
 Subscription Form
-Newsletter
+Contact
 Newsletter abonnieren
 Ticket-Formular mit Zahlung
-Contact
+Subscribe
 Ticket - Beyond the Dice 2027
 1.00€
 99€
@@ -155,6 +155,7 @@ GEMEINSAM MÖGLICH GEMACHT
 &copy; 2026 Beyond the Dice
 Kontakt [https://beyondthedice.de/kontakt/]
 Impressum [https://beyondthedice.de/impressum/]
+Allgemeine Geschäftsbedingungen (AGB) [https://beyondthedice.de/agb/]
 Datenschutz [https://beyondthedice.de/datenschutz/]
 Cookie-Richtlinie (EU) [https://beyondthedice.de/cookie-richtlinie-eu/]
 Einwilligung verwalten

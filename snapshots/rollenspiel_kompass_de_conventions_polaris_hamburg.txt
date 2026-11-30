@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/polaris-hamburg/
-ABGERUFEN: 2026-11-29T13:14:32.228Z
+ABGERUFEN: 2026-11-30T15:14:38.897Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 8
 Okt.
 8.–10. Oktober 2027
-Fr–So · in 313 Tagen
+Fr–So · in 312 Tagen
 Bestätigt
 Ticket-Shop ↗ [https://tickets.hamburg-messe.de/pc26]
 Anreise [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#anreise]
@@ -49,7 +49,8 @@ Gut zu wissen
 Rundenanmeldung
 Noch nicht offen
 Eintritt
-Tagesticket 42 €
+Tagesticket 42 € · Wochenende 82 €
+Stand 2026: Drei-Tages-Ticket 82 €. Tagesticket Freitag 39 €, Samstag 45 €, Sonntag 42 €. Das Ticket „Bring your Kids“ für Sonntag kostet 89 €.
 Programm
 Pen & Paper Runden
 Workshops
@@ -60,7 +61,7 @@ Turniere
 Cosplay
 Tabletop / Miniaturen
 Spielrunden-Organisation: gemischt
-Organisator: Super Crowd Entertainment
+Organisator: Hamburg Messe und Congress GmbH und Super Crowd Entertainment GmbH
 Anreise & Karte
 Zentrale Lage nahe Bahnhof Dammtor; direkte Anbindung an S-Bahn, U-Bahn und Fernverkehr
 Anreise
@@ -160,6 +161,8 @@ Ort
 Hamburg, Hamburg
 Tagesticket
 42 €
+Wochenende
+82 € · Stand 2026: Drei-Tages-Ticket 82 €. Tagesticket Freitag 39 €, Samstag 45 €, Sonntag 42 €. Das Ticket „Bring your Kids“ für Sonntag kostet 89 €.
 Orga
 gemischt
 Aktualisiert

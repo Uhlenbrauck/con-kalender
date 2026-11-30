@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/kroenchen-con/
-ABGERUFEN: 2026-11-29T13:14:28.751Z
+ABGERUFEN: 2026-11-30T15:14:35.239Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/kroenchen-con/#content]
@@ -31,8 +31,8 @@ Nächster Termin
 24
 Juli
 24.–25. Juli 2027
-Sa–So · in 237 Tagen
-Angekündigt · Datum ohne Gewähr
+Sa–So · in 236 Tagen
+Bestätigt
 Ticket-Shop ↗ [https://kroenchen-con.de/ticketshop/]
 Anreise [https://rollenspiel-kompass.de/conventions/kroenchen-con/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/kroenchen-con/#einordnung]
@@ -71,7 +71,7 @@ Siegerlandhalle liegt zentral in Siegen und per Bahn sowie Auto erreichbar.
 Anreise
 Siegerlandhalle liegt zentral in Siegen und per Bahn sowie Auto erreichbar.
 Siegerlandhalle, Siegen
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.8686&mlon=8.0247#map=14/50.8686/8.0247]
+In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.868113&mlon=8.010275#map=14/50.868113/8.010275]
 Historie
 Premiere am 2. und 3. August 2025 in der Siegerlandhalle als erste große Spiele- und Popkulturmesse Siegens. Initiiert von Ralf Siedek (Spieleladen Fischkrieg) und Samir Ben Hassine (Spielkultur Siegen e.V.). Die zweite Ausgabe 2026 zählte nach Veranstalterangaben über 5.500 Besucher; die Con ist vollständig gemeinnützig organisiert.
 2026
@@ -204,7 +204,7 @@ E-Mail (nicht öffentlich)
 Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Abbrechen
 Bewertung senden
-Auf einen Blick Angekündigt · Datum ohne Gewähr
+Auf einen Blick Bestätigt
 Nächster Termin
 24.–25.07.2027
 Typ / Fokus
@@ -215,6 +215,8 @@ Zielgruppe
 Einsteiger · Familien · Kinderfreundlich
 Häufigkeit
 Jährlich
+Rhythmus
+Jährlich im Juli, Samstag und Sonntag
 Ort
 Siegen, Nordrhein-Westfalen
 Orga
