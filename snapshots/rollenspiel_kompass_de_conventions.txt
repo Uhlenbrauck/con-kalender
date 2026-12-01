@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/
-ABGERUFEN: 2026-11-30T15:14:20.514Z
+ABGERUFEN: 2026-12-01T22:29:38.632Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/#content]
@@ -32,7 +32,7 @@ Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-co
 Freiburg · Baden-Württemberg · 9.–10. Januar 2027
 Kleine, community-getriebene Pen-&-Paper-Convention mit Fokus auf Spielrunden und Austausch
 Mehr erfahren → [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/]
-26
+32
 Conventions gelistet
 8
 Bundesländer
@@ -54,7 +54,7 @@ Bring & Buy
 Cosplay
 Tabletop / Miniaturen
 Filter
-26 Conventions
+32 Conventions
 Suche
 In deiner Nähe Wieder da
 25 km 50 km 100 km 150 km
@@ -104,7 +104,7 @@ Cosplay
 Tabletop / Miniaturen
 Zurücksetzen [https://rollenspiel-kompass.de/conventions/]
 Ergebnisse anzeigen
-26 Conventions · 15 mit Termin
+32 Conventions · 21 mit Termin
 Liste Liste + Karte
 Januar 2027 1 Convention
 9
@@ -154,7 +154,27 @@ Bring & Buy
 Pen-&-Paper-Rollenspiel-Convention mit Spielrunden, Bring-&-Buy und Community-Austausch in Hannover.
 Niedersachsen
 Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-April 2027 2 Conventions
+April 2027 7 Conventions
+2
+Apr.
+CrossCon Tulln [https://rollenspiel-kompass.de/conventions/crosscon-tulln/]
+Tulln an der Donau · 2.–4. April 2027
+<200
+Pen & Paper
+Brettspiele
+LARP
++6
+Die CrossCon ist eine Popkultur-Messe in Tulln; neben Cosplay, Gaming, LARP und Sammelkarten sind offene Pen-&-Paper-Runden angekündigt.
+Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+3
+Apr.
+CO
+ConTeck [https://rollenspiel-kompass.de/conventions/conteck/]
+Kirchheim unter Teck · 3. April 2027
+<200
+Die ConTeck ist ein Brett- und Rollenspieltag des RSCT im Kirchheimer Mehrgenerationenhaus Linde.
+Baden-Württemberg
+V Von euch mitgebaut · 1
 3
 Apr.
 Fantasy-Con Wien [https://rollenspiel-kompass.de/conventions/fantasy-con-wien/]
@@ -179,7 +199,52 @@ Händler
 Eintägige Convention im Bürgerhaus Unterföhring mit Pen-&-Paper-Runden, Magic-Commander-Tischen, Händlerständen und Abendprogramm.
 Bayern
 Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-Mai 2027 2 Conventions
+9
+Apr.
+Prinz Brin Konvent [https://rollenspiel-kompass.de/conventions/prinz-brin-konvent/]
+Staufenberg · 9.–11. April 2027
+<200
+Pen & Paper
+Der Prinz Brin Konvent ist eine Pauschal-Convention für Das Schwarze Auge im Burghotel Staufenberg.
+Hessen
+V Von euch mitgebaut · 1
+23
+Apr.
+CA
+CATCon [https://rollenspiel-kompass.de/conventions/catcon/]
+Ulm · 23.–25. April 2027
+200-500
+Pen & Paper
+Brettspiele
+Artist Alley
++1
+Die CATCon ist eine Spiele-Convention im CAT, einem Bau der ehemaligen Bundesfestung Ulm.
+Baden-Württemberg
+V Von euch mitgebaut · 1
+30
+Apr.
+PG
+Poly-Games [https://rollenspiel-kompass.de/conventions/poly-games/]
+Sierre · 30. April – 2. Mai 2027
+<200
+Pen & Paper
+Brettspiele
+Turniere
+Poly-Games ist eine kostenlose Spiele-Convention des Clubs Le Génie de la Lampe in den Räumen der ASLEC in Sierre.
+V Von euch mitgebaut · 1
+Mai 2027 3 Conventions
+8
+Mai
+MC
+Marburg-Con [https://rollenspiel-kompass.de/conventions/marburg-con/]
+Weimar (Lahn) · 8. Mai 2027
+<200
+Pen & Paper
+Vorträge
+Händler
+Die Marburg-Con ist ein Treffen für phantastische Literatur im Bürgerhaus Niederweimar mit einigen Rollenspielrunden.
+Hessen
+V Von euch mitgebaut · 1
 22
 Mai
 NiederrheinCon [https://rollenspiel-kompass.de/conventions/niederrheincon/]
@@ -301,12 +366,12 @@ Fragen & Antworten
 Was kostet eine Pen-&-Paper-Convention?
 [https://rollenspiel-kompass.de/conventions/#collapse-1-1001967]
 Das hängt vom Veranstalter ab. Neben kostenlosen Vereinstreffen gibt es auch mehrtägige Veranstaltungen mit Eintritt.
-Gibt es auch Conventions für Einsteiger?
-[https://rollenspiel-kompass.de/conventions/#collapse-1-1001965]
-Ja. Viele Veranstaltungen bieten offene Spielrunden und unterstützen Besucher ohne Vorkenntnisse.
 Wann finden Pen-&-Paper-Conventions in diesem Bundesland statt?
 [https://rollenspiel-kompass.de/conventions/#collapse-1-1001963]
 Die meisten Veranstaltungen verteilen sich über das gesamte Jahr. Viele größere Conventions finden an Wochenenden statt.
+Gibt es auch Conventions für Einsteiger?
+[https://rollenspiel-kompass.de/conventions/#collapse-1-1001965]
+Ja. Viele Veranstaltungen bieten offene Spielrunden und unterstützen Besucher ohne Vorkenntnisse.
 Wie finde ich neue Conventions in diesem Bundesland?
 [https://rollenspiel-kompass.de/conventions/#collapse-1-1001969]
 Diese Übersichtsseite wird regelmäßig erweitert. Ein Blick lohnt sich daher auch vor der nächsten Rollenspiel-Saison.
