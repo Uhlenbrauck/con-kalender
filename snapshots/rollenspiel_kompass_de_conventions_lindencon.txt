@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/lindencon/
-ABGERUFEN: 2026-12-01T22:29:57.908Z
+ABGERUFEN: 2026-12-03T03:42:34.945Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/lindencon/#content]
@@ -25,14 +25,14 @@ Start [https://rollenspiel-kompass.de/]
 ✓ Verifiziert
 LindenCon
 Etablierte Pen-&-Paper-Convention in Leipzig mit Fokus [https://rollenspiel-kompass.de/glossar/spotlight/] auf offene Spielrunden.
-Von Janosch · Zuletzt aktualisiert am 9. November 2026 · 1 Min. Lesezeit
+Von Janosch · Zuletzt aktualisiert am 2. Dezember 2026 · 1 Min. Lesezeit
 Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/lindencon/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/lindencon/#mitgebaut]
 Nächster Termin
 18
 Juni
 18.–20. Juni 2027
-Fr–So · in 199 Tagen
-Angekündigt · Datum ohne Gewähr
+Fr–So · in 198 Tagen
+Bestätigt
 Ticket-Shop ↗ [https://lindencon.de/]
 Anreise [https://rollenspiel-kompass.de/conventions/lindencon/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/lindencon/#einordnung]
@@ -148,7 +148,7 @@ Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-ko
 Abbrechen
 Bewertung senden
 Diese Convention bewerten
-Auf einen Blick Angekündigt · Datum ohne Gewähr
+Auf einen Blick Bestätigt
 Nächster Termin
 18.–20.06.2027
 Typ / Fokus
@@ -176,7 +176,7 @@ Keine
 Verpflegung
 Imbiss
 Aktualisiert
-09.11.2026
+02.12.2026
 Ticket-Shop [https://lindencon.de/]
 Webseite ↗ [https://lindencon.de/]
 E-Mail [mailto:orga@lindencon.de]

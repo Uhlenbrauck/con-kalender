@@ -1,5 +1,5 @@
 QUELLE: https://www.pelmke.de/veranstaltungen/page/2/
-ABGERUFEN: 2026-12-01T22:31:18.833Z
+ABGERUFEN: 2026-12-03T03:43:57.034Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.pelmke.de/veranstaltungen/page/2/#content]
@@ -83,8 +83,6 @@ Pelmke bei Insta [https://www.instagram.com/kulturzentrumpelmke/]
 Kino Babylon bei Insta [https://www.instagram.com/kinobabylon/]
 Home [https://www.pelmke.de/] // Veranstaltungen [https://www.pelmke.de/veranstaltungen/] // Seite 2
 Veranstaltungen
-Do. 31.12., 22:00 Uhr
-Nevermind 2026 – here’s 2027 [https://www.pelmke.de/veranstaltungen/nevermind-2026-heres-2027/]
 Do. 28.01.2027, 19:00 Uhr
 Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-6/]
@@ -120,15 +118,15 @@ Fr. 24.09.2027, 20:00 Uhr
 Jan Philipp Zymny – „VILLAIN ERA“ [https://www.pelmke.de/veranstaltungen/jan-philipp-zymny-villain-era/]
 Sa. 25.09.2027, 20:00 Uhr
 Jan Philipp Zymny – „VILLAIN ERA“ [https://www.pelmke.de/veranstaltungen/jan-philipp-zymny-villain-era-2/]
+Do. 28.10.2027, 19:00 Uhr
+Sundowner Collective – After Work Party
+freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-17/]
 Zurück [https://www.pelmke.de/veranstaltungen/] 2 Vor [https://www.pelmke.de/veranstaltungen/page/3/]
 Nächstes Event
-Fr. 04.12., 19:00 Uhr
-Wintergrillen [https://www.pelmke.de/veranstaltungen/wintergrillen/]
-[https://www.pelmke.de/veranstaltungen/wintergrillen/]
+Sa. 05.12., 18:30 Uhr
+Situationen der Demokratie – Situation 1: Demokratie & Digitalität. Podiumsgespräch mit Hannes Kreschel / Power Plush-Konzert [https://www.pelmke.de/veranstaltungen/situation-1-demokratie-digitalitaet/]
+[https://www.pelmke.de/veranstaltungen/situation-1-demokratie-digitalitaet/]
 weitere Highlights
-Sa. 19.12., 19:30 Uhr
-Soul Invaders / Tuffi Slippers / Putrid Cave / Elon Merz [https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
-[https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
 So. 20.12., 18:00 Uhr
 Mit »Pelmke kulinarisch« um die Welt – Ägypten [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/]
 [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/]
@@ -141,6 +139,10 @@ DRECKSACK – musikalische Lesung mit Damian Copp & Sven Söhnchen [https://www.
 Do. 31.12., 22:00 Uhr
 Nevermind 2026 – here’s 2027 [https://www.pelmke.de/veranstaltungen/nevermind-2026-heres-2027/]
 [https://www.pelmke.de/veranstaltungen/nevermind-2026-heres-2027/]
+Do. 28.01.2027, 19:00 Uhr
+Sundowner Collective – After Work Party
+freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-6/]
+[https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-6/]
 Toggle Navigation Impressum [https://www.pelmke.de/impressum/]
 Datenschutzerklärung [https://www.pelmke.de/datenschutzerklaerung/]
 Kino-Programm [https://www.pelmke.de/kino/kino-programm/]

@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/
-ABGERUFEN: 2026-12-01T22:29:38.632Z
+ABGERUFEN: 2026-12-03T03:42:07.012Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/#content]
@@ -32,7 +32,7 @@ Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-co
 Freiburg · Baden-Württemberg · 9.–10. Januar 2027
 Kleine, community-getriebene Pen-&-Paper-Convention mit Fokus auf Spielrunden und Austausch
 Mehr erfahren → [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/]
-32
+39
 Conventions gelistet
 8
 Bundesländer
@@ -54,7 +54,7 @@ Bring & Buy
 Cosplay
 Tabletop / Miniaturen
 Filter
-32 Conventions
+39 Conventions
 Suche
 In deiner Nähe Wieder da
 25 km 50 km 100 km 150 km
@@ -104,7 +104,7 @@ Cosplay
 Tabletop / Miniaturen
 Zurücksetzen [https://rollenspiel-kompass.de/conventions/]
 Ergebnisse anzeigen
-32 Conventions · 21 mit Termin
+39 Conventions · 28 mit Termin
 Liste Liste + Karte
 Januar 2027 1 Convention
 9
@@ -119,7 +119,7 @@ Workshops
 Kleine, community-getriebene Pen-&-Paper-Convention mit Fokus auf Spielrunden und Austausch
 Baden-Württemberg
 Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-Februar 2027 2 Conventions
+Februar 2027 3 Conventions
 6
 Feb.
 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/]
@@ -132,6 +132,17 @@ Workshops
 Zweitägige Rollenspiel-Convention bei München mit Pen-&-Paper-Runden, Brettspielen, Tabletop sowie Marktplatz mit Händler:innen und Künstler:innen.
 Bayern
 C Von euch mitgebaut · 1
+12
+Feb.
+Cave-Con [https://rollenspiel-kompass.de/conventions/cave-con/]
+Aschaffenburg · 12.–14. Februar 2027
+<200
+Pen & Paper
+Brettspiele
+Tabletop
+Die Cave-Con ist eine Rollenspiel-Convention des Cave-Con e.V. im Aschaffenburger Jugendkulturzentrum.
+Bayern
+V Von euch mitgebaut · 1
 26
 Feb.
 AdventureCon Hamburg [https://rollenspiel-kompass.de/conventions/adventurecon-hamburg/]
@@ -142,7 +153,40 @@ Händler
 Rollenspiel-Convention des SDNV e.V. im Kulturhaus Eidelstedt, von Freitagabend bis Sonntagabend mit Pen-&-Paper-Runden im Mittelpunkt.
 Hamburg
 Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-März 2027 1 Convention
+März 2027 4 Conventions
+6
+März
+LI
+LinzSpielt! [https://rollenspiel-kompass.de/conventions/linzspielt/]
+Linz · 6.–7. März 2027
+<200
+Pen & Paper
+Brettspiele
+Vorträge
++2
+LinzSpielt! sind die Spieletage des Vereins Spieleversum im Neuen Rathaus Linz.
+V Von euch mitgebaut · 1
+13
+März
+KI
+KinzigTALE [https://rollenspiel-kompass.de/conventions/kinzigtale/]
+Schlüchtern · 13. März 2027
+<200
+Pen & Paper
+KinzigTALE ist ein kostenloser Rollenspieltag der Würfelinitiative in der Stadthalle Schlüchtern.
+Hessen
+V Von euch mitgebaut · 1
+19
+März
+V-Con [https://rollenspiel-kompass.de/conventions/v-con/]
+Villingen-Schwenningen · 19.–21. März 2027
+<200
+Pen & Paper
+Turniere
+Tabletop
+Die V-Con ist ein Rollenspieltreffen des Vereins Fallende Würfel im Kulturzentrum Klosterhof in Villingen-Schwenningen.
+Baden-Württemberg
+V Von euch mitgebaut · 1
 20
 März
 KeksCon Hannover [https://rollenspiel-kompass.de/conventions/kekscon-hannover/]
@@ -154,7 +198,7 @@ Bring & Buy
 Pen-&-Paper-Rollenspiel-Convention mit Spielrunden, Bring-&-Buy und Community-Austausch in Hannover.
 Niedersachsen
 Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-April 2027 7 Conventions
+April 2027 10 Conventions
 2
 Apr.
 CrossCon Tulln [https://rollenspiel-kompass.de/conventions/crosscon-tulln/]
@@ -208,6 +252,27 @@ Pen & Paper
 Der Prinz Brin Konvent ist eine Pauschal-Convention für Das Schwarze Auge im Burghotel Staufenberg.
 Hessen
 V Von euch mitgebaut · 1
+10
+Apr.
+Altdorfer Brett- & Rollenspiel-Con [https://rollenspiel-kompass.de/conventions/altdorfer-brett-rollenspiel-con/]
+Altdorf (Pfalz) · 10.–11. April 2027
+<200
+Die Altdorfer Brett- & Rollenspiel-Con ist ein zweitägiges Spieletreffen in der Gäuhalle von Altdorf in der Pfalz.
+Rheinland-Pfalz
+V Von euch mitgebaut · 1
+21
+Apr.
+CD
+Con der langen Schatten [https://rollenspiel-kompass.de/conventions/con-der-langen-schatten/]
+Weiltingen · 21.–25. April 2027
+<200
+Pen & Paper
+Brettspiele
+Turniere
++1
+Der Con der langen Schatten ist eine mehrtägige Spiele-Convention der SpieleSchmiede in Veitsweiler.
+Bayern
+V Von euch mitgebaut · 1
 23
 Apr.
 CA
@@ -220,6 +285,18 @@ Artist Alley
 +1
 Die CATCon ist eine Spiele-Convention im CAT, einem Bau der ehemaligen Bundesfestung Ulm.
 Baden-Württemberg
+V Von euch mitgebaut · 1
+24
+Apr.
+IN
+InnCon [https://rollenspiel-kompass.de/conventions/inncon/]
+Innsbruck · 24. April 2027
+<200
+Pen & Paper
+Brettspiele
+Workshops
++3
+Die InnCon ist die Rollenspiel-Convention des Vereins RIuT im novum Innsbruck Ost.
 V Von euch mitgebaut · 1
 30
 Apr.
@@ -363,6 +440,9 @@ Termin folgt 11 Conventions
 Kennst du den nächsten Termin? Trag ihn ein [https://rollenspiel-kompass.de/mitmachen/] und hilf allen bei der Planung.
 Aschentage Ludwigshafen am Rhein Mitbauen [https://rollenspiel-kompass.de/conventions/aschentage/] Council of Dragons Göttingen Mitbauen [https://rollenspiel-kompass.de/conventions/council-of-dragons/] FeenCon Bonn (Beuel) Mitbauen [https://rollenspiel-kompass.de/conventions/feencon/] HamsterCon Mörfelden-Walldorf Mitbauen [https://rollenspiel-kompass.de/conventions/hamstercon/] Kamin-CON Münster Mitbauen [https://rollenspiel-kompass.de/conventions/kamin-con/] OctoCon Rheine Rheine Mitbauen [https://rollenspiel-kompass.de/conventions/octocon-rheine/] Pen & Paper Con Karben Karben Mitbauen [https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/] SagaCon Osnabrück Osnabrück Mitbauen [https://rollenspiel-kompass.de/conventions/sagacon-osnabrueck/] SommerCon Osnabrück Osnabrück Mitbauen [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/] Vienna Fantasy Gaming & Roleplay Convention Wien Mitbauen [https://rollenspiel-kompass.de/conventions/vienna-fantasy-gaming-roleplay-convention/] WinterCon Osnabrück Osnabrück Mitbauen [https://rollenspiel-kompass.de/conventions/wintercon-osnabrueck/]
 Fragen & Antworten
+Wie finde ich neue Conventions in diesem Bundesland?
+[https://rollenspiel-kompass.de/conventions/#collapse-1-1001969]
+Diese Übersichtsseite wird regelmäßig erweitert. Ein Blick lohnt sich daher auch vor der nächsten Rollenspiel-Saison.
 Was kostet eine Pen-&-Paper-Convention?
 [https://rollenspiel-kompass.de/conventions/#collapse-1-1001967]
 Das hängt vom Veranstalter ab. Neben kostenlosen Vereinstreffen gibt es auch mehrtägige Veranstaltungen mit Eintritt.
@@ -372,9 +452,6 @@ Die meisten Veranstaltungen verteilen sich über das gesamte Jahr. Viele größe
 Gibt es auch Conventions für Einsteiger?
 [https://rollenspiel-kompass.de/conventions/#collapse-1-1001965]
 Ja. Viele Veranstaltungen bieten offene Spielrunden und unterstützen Besucher ohne Vorkenntnisse.
-Wie finde ich neue Conventions in diesem Bundesland?
-[https://rollenspiel-kompass.de/conventions/#collapse-1-1001969]
-Diese Übersichtsseite wird regelmäßig erweitert. Ein Blick lohnt sich daher auch vor der nächsten Rollenspiel-Saison.
 Mitmachen
 Mitmachen beim Rollenspiel-Kompass
 Rollenspiel-Kompass ist ein redaktionell gepflegtes Wiki rund um Pen-&-Paper-Rollenspiele: Regelwerke, Schnellstarter, Conventions und Verlage – strukturiert erfasst, eingeordnet und verständlich aufbereitet. Kein fertiges Produkt, sondern ein wachsendes Projekt, das von Menschen lebt, die das Hobby kennen und mögen.

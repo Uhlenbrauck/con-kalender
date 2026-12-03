@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/niederrheincon/
-ABGERUFEN: 2026-12-01T22:29:54.324Z
+ABGERUFEN: 2026-12-03T03:42:31.314Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/niederrheincon/#content]
@@ -24,14 +24,14 @@ Start [https://rollenspiel-kompass.de/]
 › NiederrheinCon
 NiederrheinCon
 Kleine, kostenlose Rollenspiel-Convention am Niederrhein mit klarem Fokus [https://rollenspiel-kompass.de/glossar/spotlight/] auf Spielrunden und niedrigschwelligem Einstieg.
-Von Janosch · Zuletzt aktualisiert am 15. Januar 2026 · 1 Min. Lesezeit
+Von Janosch · Zuletzt aktualisiert am 2. Dezember 2026 · 1 Min. Lesezeit
 Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/niederrheincon/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/niederrheincon/#mitgebaut]
 Nächster Termin
 22
 Mai
 22.–23. Mai 2027
-Sa–So · in 172 Tagen
-Angekündigt · Datum ohne Gewähr
+Sa–So · in 171 Tagen
+Bestätigt
 Ticket-Shop ↗ [https://niederrhein-con.de/eintrittskarten-nrc-limited-2025/]
 Anreise [https://rollenspiel-kompass.de/conventions/niederrheincon/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/niederrheincon/#einordnung]
@@ -159,7 +159,7 @@ Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-ko
 Abbrechen
 Bewertung senden
 Diese Convention bewerten
-Auf einen Blick Angekündigt · Datum ohne Gewähr
+Auf einen Blick Bestätigt
 Nächster Termin
 22.–23.05.2027
 Typ / Fokus
@@ -183,7 +183,7 @@ spontan vor Ort
 Verpflegung
 Imbiss
 Aktualisiert
-15.01.2026
+02.12.2026
 Ticket-Shop [https://niederrhein-con.de/eintrittskarten-nrc-limited-2025/]
 Webseite ↗ [https://niederrhein-con.de/]
 Instagram ↗ [https://www.instagram.com/niederrheincon/]
