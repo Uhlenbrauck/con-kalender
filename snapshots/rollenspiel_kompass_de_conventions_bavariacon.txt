@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/bavariacon/
-ABGERUFEN: 2026-12-03T03:42:10.156Z
+ABGERUFEN: 2026-12-04T05:10:58.494Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/bavariacon/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 6
 Feb.
 6.–7. Februar 2027
-Sa–So · in 66 Tagen
+Sa–So · in 64 Tagen
 Bestätigt
 Ticket-Shop ↗ [https://pretix.eu/bavariacon/2027/]
 Anreise [https://rollenspiel-kompass.de/conventions/bavariacon/#anreise]
@@ -81,6 +81,10 @@ Getragen vom Nerds United e.V. aus München in Kooperation mit Würfel und Schwe
 2026
 14.–15.02.2026 · Stadthalle Germering, Germering
 Impressionen
+Passend dazu
+Regelwerke
+Das Schwarze Auge [https://rollenspiel-kompass.de/regelwerk/das-schwarze-auge/]
+Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
 Bewertungen
 C
 Cookie

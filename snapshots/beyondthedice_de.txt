@@ -1,5 +1,5 @@
 QUELLE: https://beyondthedice.de/
-ABGERUFEN: 2026-12-03T03:45:23.298Z
+ABGERUFEN: 2026-12-04T05:14:20.024Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://beyondthedice.de/#content]
@@ -23,15 +23,15 @@ DE [https://beyondthedice.de/#]
 EN [https://beyondthedice.de/#]
 Tickets
 [https://beyondthedice.de/tickets/]Tickets [https://beyondthedice.de/tickets/]
-86
+85
 Tage
-06
+05
 Stunden
-35
+06
 Minuten
-33
+36
 Sekunden
-86 Tage, 6 Stunden, 35 Minuten und 33 Sekunden verbleibend.
+85 Tage, 5 Stunden, 6 Minuten und 36 Sekunden verbleibend.
 Der Countdown ist abgelaufen.
 Worum geht's?
 Würfel, Welt & Wirksamkeit

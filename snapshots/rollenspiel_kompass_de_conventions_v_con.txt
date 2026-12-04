@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/v-con/
-ABGERUFEN: 2026-12-03T03:42:15.831Z
+ABGERUFEN: 2026-12-04T05:11:04.318Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/v-con/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 19
 März
 19.–21. März 2027
-Fr–So · in 107 Tagen
+Fr–So · in 105 Tagen
 Angekündigt · Datum ohne Gewähr
 Anreise [https://rollenspiel-kompass.de/conventions/v-con/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/v-con/#einordnung]

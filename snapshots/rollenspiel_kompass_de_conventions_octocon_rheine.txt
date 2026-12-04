@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/octocon-rheine/
-ABGERUFEN: 2026-12-03T03:42:47.877Z
+ABGERUFEN: 2026-12-04T05:11:31.198Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/octocon-rheine/#content]
@@ -24,11 +24,14 @@ Start [https://rollenspiel-kompass.de/]
 › OctoCon Rheine
 OctoCon Rheine
 Regionale Nerd-Convention mit Pen-&-Paper-Schwerpunkt und vielfältigem Programm für unterschiedliche Hobbybereiche.
-Von Janosch · Zuletzt aktualisiert am 7. Juli 2026 · 1 Min. Lesezeit
+Von Janosch · Zuletzt aktualisiert am 3. Dezember 2026 · 1 Min. Lesezeit
 Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/octocon-rheine/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/octocon-rheine/#mitgebaut]
 Nächster Termin
-Termin noch offen
-Meist Eintägig an einem Samstag im Juli.
+21
+Aug.
+21. August 2027
+Sa · in 261 Tagen
+Bestätigt
 Ticket-Shop ↗ [https://www.octocon.wuerfelwaechter.de/tickets]
 Anreise [https://rollenspiel-kompass.de/conventions/octocon-rheine/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/octocon-rheine/#einordnung]
@@ -141,7 +144,9 @@ Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-ko
 Abbrechen
 Bewertung senden
 Diese Convention bewerten
-Auf einen Blick Termin offen
+Auf einen Blick Bestätigt
+Nächster Termin
+21.08.2027
 Typ / Fokus
 Gemischt
 Größe
@@ -163,7 +168,7 @@ Keine
 Verpflegung
 Vor Ort · Imbiss
 Aktualisiert
-07.07.2026
+03.12.2026
 Ticket-Shop [https://www.octocon.wuerfelwaechter.de/tickets]
 Webseite ↗ [https://www.octocon.wuerfelwaechter.de/]
 Instagram ↗ [https://www.instagram.com/octocongermany/]

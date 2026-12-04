@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/prinz-brin-konvent/
-ABGERUFEN: 2026-12-03T03:42:22.970Z
+ABGERUFEN: 2026-12-04T05:11:12.428Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/prinz-brin-konvent/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 9
 Apr.
 9.–11. April 2027
-Fr–So · in 128 Tagen
+Fr–So · in 126 Tagen
 Bestätigt
 Anreise [https://rollenspiel-kompass.de/conventions/prinz-brin-konvent/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/prinz-brin-konvent/#einordnung]
@@ -68,6 +68,10 @@ Die erste Ausgabe fand vom 28. bis 30. März 2025 statt. Seitdem gibt es eine Fr
 2025
 28.–30.03.2025 · Burghotel Staufenberg, Staufenberg
 Impressionen
+Passend dazu
+Regelwerke
+Das Schwarze Auge [https://rollenspiel-kompass.de/regelwerk/das-schwarze-auge/]
+Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
 Bewertungen
 Noch nicht bewertet
 Warst du schon bei Prinz Brin Konvent? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
