@@ -1,5 +1,5 @@
 QUELLE: https://beyondthedice.de/
-ABGERUFEN: 2026-12-04T05:14:20.024Z
+ABGERUFEN: 2026-12-05T13:16:55.000Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://beyondthedice.de/#content]
@@ -23,15 +23,15 @@ DE [https://beyondthedice.de/#]
 EN [https://beyondthedice.de/#]
 Tickets
 [https://beyondthedice.de/tickets/]Tickets [https://beyondthedice.de/tickets/]
-85
+83
 Tage
-05
+21
 Stunden
-06
+04
 Minuten
-36
+01
 Sekunden
-85 Tage, 5 Stunden, 6 Minuten und 36 Sekunden verbleibend.
+83 Tage, 21 Stunden, 4 Minuten und 1 Sekunden verbleibend.
 Der Countdown ist abgelaufen.
 Worum geht's?
 Würfel, Welt & Wirksamkeit
@@ -128,7 +128,7 @@ Dominik Rehermann ist Gründer und Geschäftsführer von Epic Education und seit
 Bleib auf dem Laufenden
 Neue Programmpunkte, spannende Speaker und Updates zum Ticketverkauf
 Subscription Form
-Subscribe
+Contact
 Newsletter abonnieren
 GEMEINSAM MÖGLICH GEMACHT
 [https://transitraeume.org/] [https://mastersofthedice.de/] [https://www.workhub-potsdam.com/]

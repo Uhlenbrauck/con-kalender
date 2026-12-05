@@ -1,5 +1,5 @@
 QUELLE: https://www.pelmke.de/veranstaltungen/page/2/
-ABGERUFEN: 2026-12-04T05:12:49.810Z
+ABGERUFEN: 2026-12-05T13:15:10.925Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.pelmke.de/veranstaltungen/page/2/#content]
@@ -83,9 +83,6 @@ Pelmke bei Insta [https://www.instagram.com/kulturzentrumpelmke/]
 Kino Babylon bei Insta [https://www.instagram.com/kinobabylon/]
 Home [https://www.pelmke.de/] // Veranstaltungen [https://www.pelmke.de/veranstaltungen/] // Seite 2
 Veranstaltungen
-Do. 28.01.2027, 19:00 Uhr
-Sundowner Collective – After Work Party
-freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-6/]
 Fr. 29.01.2027, 20:00 Uhr
 FRANK’S WHITE CANVAS // Support: Neue Paranoia [https://www.pelmke.de/veranstaltungen/franks-white-canvas-support-neue-paranoia/]
 Sa. 20.02.2027, 20:00 Uhr
@@ -121,15 +118,15 @@ Jan Philipp Zymny – „VILLAIN ERA“ [https://www.pelmke.de/veranstaltungen/j
 Do. 28.10.2027, 19:00 Uhr
 Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-17/]
-Zurück [https://www.pelmke.de/veranstaltungen/] 2 Vor [https://www.pelmke.de/veranstaltungen/page/3/]
+Do. 25.11.2027, 19:00 Uhr
+Sundowner Collective – After Work Party
+freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-12/]
+Zurück [https://www.pelmke.de/veranstaltungen/] 2
 Nächstes Event
-Sa. 05.12., 18:30 Uhr
-Situationen der Demokratie – Situation 1: Demokratie & Digitalität. Podiumsgespräch mit Hannes Kreschel / Power Plush-Konzert [https://www.pelmke.de/veranstaltungen/situation-1-demokratie-digitalitaet/]
-[https://www.pelmke.de/veranstaltungen/situation-1-demokratie-digitalitaet/]
+So. 06.12., 18:00 Uhr
+Reset Pelmke [https://www.pelmke.de/veranstaltungen/reset-pelmke-22/]
+[https://www.pelmke.de/veranstaltungen/reset-pelmke-22/]
 weitere Highlights
-So. 20.12., 18:00 Uhr
-Mit »Pelmke kulinarisch« um die Welt – Ägypten [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/]
-[https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/]
 So. 27.12., 15:00 Uhr
 Leselounge im Kinocafé [https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6/]
 [https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6/]
@@ -143,6 +140,9 @@ Do. 28.01.2027, 19:00 Uhr
 Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-6/]
 [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-6/]
+Fr. 29.01.2027, 20:00 Uhr
+FRANK’S WHITE CANVAS // Support: Neue Paranoia [https://www.pelmke.de/veranstaltungen/franks-white-canvas-support-neue-paranoia/]
+[https://www.pelmke.de/veranstaltungen/franks-white-canvas-support-neue-paranoia/]
 Toggle Navigation Impressum [https://www.pelmke.de/impressum/]
 Datenschutzerklärung [https://www.pelmke.de/datenschutzerklaerung/]
 Kino-Programm [https://www.pelmke.de/kino/kino-programm/]
