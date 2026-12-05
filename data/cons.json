@@ -844,7 +844,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-05"
   },
   {
     "slug": "niederrheincon-2027",
@@ -871,24 +871,25 @@
   {
     "slug": "octocon-rheine-2027",
     "name": "OctoCon Rheine 2027",
-    "start_date": null,
-    "end_date": null,
-    "date_note": "Termin 2027 offen",
+    "start_date": "2027-08-21",
+    "end_date": "2027-08-21",
+    "date_note": "laut Con-Verzeichnis (Rollenspiel-Kompass) am 21.08.2027, 11–19 Uhr",
     "city": "Rheine",
-    "address": null,
+    "address": "Stadthalle Rheine",
     "country": "DE",
-    "lat": 52.28,
-    "lon": 7.44,
-    "url": "https://rollenspiel-kompass.de/conventions/",
-    "description": "Kleinere Pen-&-Paper-Con; Details folgen.",
+    "lat": 52.2808,
+    "lon": 7.441,
+    "url": "https://rollenspiel-kompass.de/conventions/octocon-rheine/",
+    "description": "Eintägige Nerd-Convention in der Stadthalle Rheine, bei der Pen-&-Paper-Runden neben Kartenspielturnieren, Cosplay und einem Händler- und Künstlerbereich stehen. Gut geeignet für Einsteiger und Familien.",
     "tags": [
-      "Rollenspiel"
+      "Rollenspiel",
+      "Rheine"
     ],
-    "price": null,
-    "lodging": null,
+    "price": "Tagesticket 5 €",
+    "lodging": "keine Übernachtung vor Ort",
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-05"
   },
   {
     "slug": "sagacon-osnabrueck-2027",
@@ -910,7 +911,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-05"
   },
   {
     "slug": "sommercon-osnabrueck-2027",
@@ -1137,7 +1138,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-05"
   },
   {
     "slug": "traumcon-2027",
@@ -1501,7 +1502,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-05",
     "slug": "pelmke-rollenspielabend-naechster",
     "name": "Der Rollenspielabend (Pelmke)",
     "start_date": null,
