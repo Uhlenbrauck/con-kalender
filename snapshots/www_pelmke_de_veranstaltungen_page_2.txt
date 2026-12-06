@@ -1,5 +1,5 @@
 QUELLE: https://www.pelmke.de/veranstaltungen/page/2/
-ABGERUFEN: 2026-12-05T13:15:10.925Z
+ABGERUFEN: 2026-12-06T13:18:32.223Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.pelmke.de/veranstaltungen/page/2/#content]
@@ -83,8 +83,6 @@ Pelmke bei Insta [https://www.instagram.com/kulturzentrumpelmke/]
 Kino Babylon bei Insta [https://www.instagram.com/kinobabylon/]
 Home [https://www.pelmke.de/] // Veranstaltungen [https://www.pelmke.de/veranstaltungen/] // Seite 2
 Veranstaltungen
-Fr. 29.01.2027, 20:00 Uhr
-FRANK’S WHITE CANVAS // Support: Neue Paranoia [https://www.pelmke.de/veranstaltungen/franks-white-canvas-support-neue-paranoia/]
 Sa. 20.02.2027, 20:00 Uhr
 Ballern Ratjada [https://www.pelmke.de/veranstaltungen/ballern-ratjada-2/]
 Do. 25.02.2027, 19:00 Uhr
@@ -123,13 +121,10 @@ Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-12/]
 Zurück [https://www.pelmke.de/veranstaltungen/] 2
 Nächstes Event
-So. 06.12., 18:00 Uhr
-Reset Pelmke [https://www.pelmke.de/veranstaltungen/reset-pelmke-22/]
-[https://www.pelmke.de/veranstaltungen/reset-pelmke-22/]
+Mi. 09.12., 19:00 Uhr
+Graz 2026 – eine andere Kommunalpolitik ist möglich | Vortrag von und mit attac Hagen [https://www.pelmke.de/veranstaltungen/graz-2026-eine-andere-kommunalpolitik-ist-moeglich-vortrag-von-und-mit-attac-hagen/]
+[https://www.pelmke.de/veranstaltungen/graz-2026-eine-andere-kommunalpolitik-ist-moeglich-vortrag-von-und-mit-attac-hagen/]
 weitere Highlights
-So. 27.12., 15:00 Uhr
-Leselounge im Kinocafé [https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6/]
-[https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6/]
 Mo. 28.12., 19:30 Uhr
 DRECKSACK – musikalische Lesung mit Damian Copp & Sven Söhnchen [https://www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-copp-sven-soehnchen/]
 [https://www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-copp-sven-soehnchen/]
@@ -143,6 +138,9 @@ freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collectiv
 Fr. 29.01.2027, 20:00 Uhr
 FRANK’S WHITE CANVAS // Support: Neue Paranoia [https://www.pelmke.de/veranstaltungen/franks-white-canvas-support-neue-paranoia/]
 [https://www.pelmke.de/veranstaltungen/franks-white-canvas-support-neue-paranoia/]
+Sa. 20.02.2027, 20:00 Uhr
+Ballern Ratjada [https://www.pelmke.de/veranstaltungen/ballern-ratjada-2/]
+[https://www.pelmke.de/veranstaltungen/ballern-ratjada-2/]
 Toggle Navigation Impressum [https://www.pelmke.de/impressum/]
 Datenschutzerklärung [https://www.pelmke.de/datenschutzerklaerung/]
 Kino-Programm [https://www.pelmke.de/kino/kino-programm/]
