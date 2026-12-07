@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/dreieichcon/
-ABGERUFEN: 2026-12-06T13:17:16.168Z
+ABGERUFEN: 2026-12-07T15:04:47.226Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/dreieichcon/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 13
 Nov.
 13.–14. November 2027
-Sa–So · in 342 Tagen
+Sa–So · in 341 Tagen
 Bestätigt · Team vor Ort
 Ticket-Shop ↗ [https://pretix.eu/wiric-online/dreieichcon26/]
 Anreise [https://rollenspiel-kompass.de/conventions/dreieichcon/#anreise]
@@ -118,6 +118,7 @@ Shadowdark RPG [https://rollenspiel-kompass.de/regelwerk/shadowdark-rpg/]
 Brindlewood Bay [https://rollenspiel-kompass.de/regelwerk/brindlewood-bay/]
 Mausritter [https://rollenspiel-kompass.de/regelwerk/mausritter/]
 Nephilion [https://rollenspiel-kompass.de/regelwerk/nephilion/]
+Fallout: Das Rollenspiel [https://rollenspiel-kompass.de/regelwerk/fallout-das-rollenspiel/]
 Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
 Bewertungen
 Noch nicht bewertet

@@ -1,5 +1,5 @@
 QUELLE: https://www.pelmke.de/veranstaltungen/page/2/
-ABGERUFEN: 2026-12-06T13:18:32.223Z
+ABGERUFEN: 2026-12-07T15:06:23.451Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.pelmke.de/veranstaltungen/page/2/#content]
@@ -83,8 +83,6 @@ Pelmke bei Insta [https://www.instagram.com/kulturzentrumpelmke/]
 Kino Babylon bei Insta [https://www.instagram.com/kinobabylon/]
 Home [https://www.pelmke.de/] // Veranstaltungen [https://www.pelmke.de/veranstaltungen/] // Seite 2
 Veranstaltungen
-Sa. 20.02.2027, 20:00 Uhr
-Ballern Ratjada [https://www.pelmke.de/veranstaltungen/ballern-ratjada-2/]
 Do. 25.02.2027, 19:00 Uhr
 Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-10/]
@@ -121,13 +119,10 @@ Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-12/]
 Zurück [https://www.pelmke.de/veranstaltungen/] 2
 Nächstes Event
-Mi. 09.12., 19:00 Uhr
-Graz 2026 – eine andere Kommunalpolitik ist möglich | Vortrag von und mit attac Hagen [https://www.pelmke.de/veranstaltungen/graz-2026-eine-andere-kommunalpolitik-ist-moeglich-vortrag-von-und-mit-attac-hagen/]
-[https://www.pelmke.de/veranstaltungen/graz-2026-eine-andere-kommunalpolitik-ist-moeglich-vortrag-von-und-mit-attac-hagen/]
+Do. 10.12., 20:00 Uhr
+Der Klangteppich – Musik, live und improvisiert [https://www.pelmke.de/veranstaltungen/der-klangteppich-musik-live-und-improvisiert-10/]
+[https://www.pelmke.de/veranstaltungen/der-klangteppich-musik-live-und-improvisiert-10/]
 weitere Highlights
-Mo. 28.12., 19:30 Uhr
-DRECKSACK – musikalische Lesung mit Damian Copp & Sven Söhnchen [https://www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-copp-sven-soehnchen/]
-[https://www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-copp-sven-soehnchen/]
 Do. 31.12., 22:00 Uhr
 Nevermind 2026 – here’s 2027 [https://www.pelmke.de/veranstaltungen/nevermind-2026-heres-2027/]
 [https://www.pelmke.de/veranstaltungen/nevermind-2026-heres-2027/]
@@ -141,6 +136,10 @@ FRANK’S WHITE CANVAS // Support: Neue Paranoia [https://www.pelmke.de/veransta
 Sa. 20.02.2027, 20:00 Uhr
 Ballern Ratjada [https://www.pelmke.de/veranstaltungen/ballern-ratjada-2/]
 [https://www.pelmke.de/veranstaltungen/ballern-ratjada-2/]
+Do. 25.02.2027, 19:00 Uhr
+Sundowner Collective – After Work Party
+freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-10/]
+[https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-10/]
 Toggle Navigation Impressum [https://www.pelmke.de/impressum/]
 Datenschutzerklärung [https://www.pelmke.de/datenschutzerklaerung/]
 Kino-Programm [https://www.pelmke.de/kino/kino-programm/]
