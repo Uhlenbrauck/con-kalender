@@ -325,7 +325,7 @@
     "name": "WinterCon Osnabrück",
     "start_date": null,
     "end_date": null,
-    "date_note": "Termin offen – im Rollenspiel-Kompass „Termin folgt“",
+    "date_note": "Termin offen – laut Rollenspiel-Kompass meist im November (Sa/So)",
     "city": "Osnabrück",
     "address": null,
     "country": "DE",
@@ -341,7 +341,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-08"
   },
   {
     "slug": "heinzcon-2027",
@@ -844,7 +844,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-08"
   },
   {
     "slug": "niederrheincon-2027",
@@ -1006,7 +1006,7 @@
     "name": "Pen & Paper Con Karben 2027",
     "start_date": null,
     "end_date": null,
-    "date_note": "Termin 2027 offen – 2026 am 25.–26. April",
+    "date_note": "Termin 2027 offen – üblicherweise im Frühjahr (April/Mai), samstags; 2026 am 25. April",
     "city": "Karben",
     "address": null,
     "country": "DE",
@@ -1021,7 +1021,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-08"
   },
   {
     "slug": "aschentage-2027",
@@ -1343,7 +1343,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-08"
   },
   {
     "slug": "auryn-2027",
@@ -1365,7 +1365,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-08"
   },
   {
     "slug": "bergisch-brandschatzen-2027",
