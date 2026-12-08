@@ -1,8 +1,8 @@
-QUELLE: https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/
-ABGERUFEN: 2026-12-07T15:05:12.955Z
+QUELLE: https://rollenspiel-kompass.de/conventions/wolpercon/
+ABGERUFEN: 2026-12-08T15:25:28.156Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
-Skip to content [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#content]
+Skip to content [https://rollenspiel-kompass.de/conventions/wolpercon/#content]
 [https://rollenspiel-kompass.de/]
 Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
@@ -21,65 +21,54 @@ Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Start [https://rollenspiel-kompass.de/]
 › Conventions [https://rollenspiel-kompass.de/conventions/]
-› SommerCon Osnabrück
-SommerCon Osnabrück
-Vereins-Convention des Rubicon e. V. mit Sommer-Schwerpunkt und klassischem Spiele-Wochenende.
-Von Janosch · Zuletzt aktualisiert am 7. Juli 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#mitgebaut]
+› WolperCon
+WolperCon
+Die Con bündelt ein Rollenspielwochenende mit Unterkunft und Verpflegung zu einem Paketpreis.
+Von Janosch mit Verdammnis · Zuletzt aktualisiert am 1. Dezember 2026 · 1 Min. Lesezeit
+Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/wolpercon/#bewertungen] V Von euch mitgebaut · 1 Beitrag [https://rollenspiel-kompass.de/conventions/wolpercon/#mitgebaut]
 Nächster Termin
-Termin noch offen
-Meist Jährlich im Juli oder August, Samstag und Sonntag
-Anreise [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#anreise]
-Einordnung [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#einordnung]
-Gut zu wissen [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#gut-zu-wissen]
-Programm [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#programm]
-Anreise & Karte [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#anreise]
-Historie [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#historie]
-Passend dazu [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#passend-dazu]
-Bewertungen [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#bewertungen]
+4
+Juni
+4.–6. Juni 2027
+Fr–So · in 178 Tagen
+Bestätigt
+Anreise [https://rollenspiel-kompass.de/conventions/wolpercon/#anreise]
+Einordnung [https://rollenspiel-kompass.de/conventions/wolpercon/#einordnung]
+Gut zu wissen [https://rollenspiel-kompass.de/conventions/wolpercon/#gut-zu-wissen]
+Programm [https://rollenspiel-kompass.de/conventions/wolpercon/#programm]
+Anreise & Karte [https://rollenspiel-kompass.de/conventions/wolpercon/#anreise]
+Historie [https://rollenspiel-kompass.de/conventions/wolpercon/#historie]
+Passend dazu [https://rollenspiel-kompass.de/conventions/wolpercon/#passend-dazu]
+Bewertungen [https://rollenspiel-kompass.de/conventions/wolpercon/#bewertungen]
 Einordnung
-Die SommerCon ist Teil der regelmäßig stattfindenden Con-Reihe des Rubicon e. V. Osnabrück und ergänzt Veranstaltungen wie SagaCon und WinterCon . Inhaltlich steht das gemeinsame Spielen im Vordergrund: Pen-&-Paper-Rollenspielrunden, offene Brettspiel-Tische und spontane Spielangebote prägen den Ablauf.
-Im Gegensatz zur großen Rubicon-Hauptveranstaltung ist die SommerCon bewusst überschaubar , vereinsnah organisiert und stark community-getrieben.
+Veranstalter ist der K.E.K.S. e.V. Die Rundenplanung läuft über conservices.de, wo sich Spielleitungen und Spielende vorab registrieren.
+Übernachtungsgäste buchen zwei Nächte mit Vollpension und Getränkepauschale. Tagesgäste sind ebenfalls willkommen und erhalten Mittag- und Abendessen.
+Zudem unterstützt der Verein über einen Community-Fonds Gäste, denen der Beitrag schwerfällt. Alternativ sind Ratenzahlung oder ein späterer Zahlungstermin möglich.
 Gut zu wissen
+Rundenanmeldung
+Noch nicht offen · Runden laufen über conservices.de nach Registrierung; der Link folgt auf der Con-Seite. Zuschuss aus dem Community-Fonds, Ratenzahlung oder späterer Zahlungstermin auf Anfrage.
 Eintritt
-Tagesticket 4 €
-Stand 2026: Eintritt 4 €.
+Tagesticket 50 €
+Stand 2027: Einbettzimmer 195 €, Mehrbettzimmer 155 € pro Person für zwei Nächte mit Vollpension und Getränkepauschale. Tagesticket 50 € für das ganze Wochenende inklusive Mittag- und Abendessen.
 Übernachtung
-Kein Schlafplatz am Veranstaltungsort
+Zimmer am Veranstaltungsort buchbar
+Ein- und Mehrbettzimmer in der Jugendherberge; Zweibettzimmer waren im November 2026 ausgebucht.
 Verpflegung
-Imbiss, Grill, Kiosk oder Automaten · Umgebung fußläufig
-Grillangebot des Rubicon e. V. inklusive vegetarischer und veganer Option; am Haus der Jugend zusätzlich Getränke, Kuchen und belegte Brötchen.
-Barrierefreiheit
-Nur bedingt barrierefrei
-Erste und zweite Etage des Hauses der Jugend sind laut Betreiber nicht barrierefrei.
+Gastronomie / Catering vor Ort
+Vollpension mit Getränkepauschale für Übernachtungsgäste, Mittag- und Abendessen für Tagesgäste.
 Programm
 Pen & Paper Runden
-Workshops
-Vorträge
-Händlerbereich
 Spielrunden-Organisation: Voranmeldung
-Organisator: Rubicon e. V. Osnabrück
+Organisator: K.E.K.S. e.V.
 Anreise & Karte
-ÖPNV: Haus der Jugend Osnabrück liegt innenstadtnah und ist fußläufig vom Neumarkt erreichbar.
-Auto: Parkmöglichkeiten im Innenstadtbereich Osnabrück; keine eigenen Con-Parkflächen ausgewiesen.
-ÖPNV
-Haus der Jugend Osnabrück liegt innenstadtnah und ist fußläufig vom Neumarkt erreichbar.
-Auto
-Parkmöglichkeiten im Innenstadtbereich Osnabrück; keine eigenen Con-Parkflächen ausgewiesen.
-Haus der Jugend Osnabrück, Osnabrück
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=52.277865&mlon=8.039426#map=14/52.277865/8.039426]
-Historie
-Wiederkehrende Sommer-Ausgabe innerhalb der Rubicon-Con-Reihe; keine offizielle Nummerierung der Ausgaben angegeben.
-2026
-25.–26.07.2026 · Haus der Jugend Osnabrück, Osnabrück
-2024
-17.–18.08.2024 · Haus der Jugend Osnabrück, Osnabrück
+Jugendherberge Freusburg, Kirchen (Sieg)
+In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.826543&mlon=7.881234#map=14/50.826543/7.881234]
 Impressionen
 Bewertungen
 Noch nicht bewertet
-Warst du schon bei SommerCon Osnabrück? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Warst du schon bei WolperCon? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
 Als Erste:r bewerten
-SommerCon Osnabrück bewerten
+WolperCon bewerten
 Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
 Organisation
 1,0 Würfel
@@ -144,43 +133,38 @@ Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-ko
 Abbrechen
 Bewertung senden
 Diese Convention bewerten
-Auf einen Blick Termin offen
+Auf einen Blick Bestätigt
+Nächster Termin
+04.–06.06.2027
 Typ / Fokus
-Gemischt
+Pen & Paper
 Größe
 <200
-Zielgruppe
-Einsteiger · Familien · Veteranen · Aussteller-Freundlich
 Häufigkeit
 Jährlich
-Rhythmus
-Jährlich im Juli oder August, Samstag und Sonntag
 Ort
-Osnabrück, Niedersachsen
+Kirchen (Sieg), Rheinland-Pfalz
 Tagesticket
-4 € · Stand 2026: Eintritt 4 €.
+50 € · Stand 2027: Einbettzimmer 195 €, Mehrbettzimmer 155 € pro Person für zwei Nächte mit Vollpension und Getränkepauschale. Tagesticket 50 € für das ganze Wochenende inklusive Mittag- und Abendessen.
 Orga
 Voranmeldung
-Barrierefrei
-Bedingt
 Übernachtung
-Keine
+Zimmer
 Verpflegung
-Imbiss · Umgebung
+Vor Ort
 Aktualisiert
-07.07.2026
-Webseite ↗ [https://rubicon-osnabrueck.de/event/sommercon-2026/]
-Discord ↗ [https://discord.gg/nkqY5DdRyt]
-Instagram ↗ [https://www.instagram.com/rubiconos/]
-E-Mail [mailto:hallo@rubicon-osnabrueck.de]
-Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
+01.12.2026
+Webseite ↗ [https://keks.social/wolpercon/]
+Discord ↗ [https://donnerhaus.eu/discord]
+V 1 mitgebaut · Wer? [https://rollenspiel-kompass.de/conventions/wolpercon/#mitgebaut] · mithelfen → [https://rollenspiel-kompass.de/mitmachen/]
 Von euch mitgebaut
-Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
+V 1 Beitrag
+Ergänzt von Verdammnis · geprüft vom Team
 Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
 Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
-Erfahrung teilen [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#bewertungen]
-Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Erfahrung teilen [https://rollenspiel-kompass.de/conventions/wolpercon/#bewertungen]
+Mitbauen [https://rollenspiel-kompass.de/mitmachen/]
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
 [https://www.instagram.com/rollenspiel.kompass/]
 Datenbank
@@ -196,7 +180,7 @@ Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
 Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
 Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
-Page load link [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#]
+Page load link [https://rollenspiel-kompass.de/conventions/wolpercon/#]
 Newsletter
 Kompass-Newsletter
 Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
@@ -223,18 +207,18 @@ Die technische Speicherung oder der Zugriff, der ausschließlich zu anonymen sta
 Marketing
 Marketing
 Die technische Speicherung oder der Zugriff ist erforderlich, um Nutzerprofile zu erstellen, um Werbung zu versenden oder um den Nutzer auf einer Website oder über mehrere Websites hinweg zu ähnlichen Marketingzwecken zu verfolgen.
-Optionen verwalten [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#]
-Dienste verwalten [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#]
-Verwalten von {vendor_count}-Lieferanten [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#]
+Optionen verwalten [https://rollenspiel-kompass.de/conventions/wolpercon/#]
+Dienste verwalten [https://rollenspiel-kompass.de/conventions/wolpercon/#]
+Verwalten von {vendor_count}-Lieferanten [https://rollenspiel-kompass.de/conventions/wolpercon/#]
 Lese mehr über diese Zwecke [https://cookiedatabase.org/tcf/purposes/]
 Akzeptieren
 Ablehnen
 Einstellungen ansehen
 Einstellungen speichern
-Einstellungen ansehen [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#]
-{title} [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#]
-{title} [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#]
-{title} [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#]
+Einstellungen ansehen [https://rollenspiel-kompass.de/conventions/wolpercon/#]
+{title} [https://rollenspiel-kompass.de/conventions/wolpercon/#]
+{title} [https://rollenspiel-kompass.de/conventions/wolpercon/#]
+{title} [https://rollenspiel-kompass.de/conventions/wolpercon/#]
 Einwilligung verwalten
 Go to Top
-[https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/#]
+[https://rollenspiel-kompass.de/conventions/wolpercon/#]
