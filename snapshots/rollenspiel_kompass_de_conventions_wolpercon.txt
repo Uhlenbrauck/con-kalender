@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/wolpercon/
-ABGERUFEN: 2026-12-08T15:25:28.156Z
+ABGERUFEN: 2026-12-09T17:50:17.243Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/wolpercon/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 4
 Juni
 4.–6. Juni 2027
-Fr–So · in 178 Tagen
+Fr–So · in 177 Tagen
 Bestätigt
 Anreise [https://rollenspiel-kompass.de/conventions/wolpercon/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/wolpercon/#einordnung]

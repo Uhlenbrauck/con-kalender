@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events
-ABGERUFEN: 2026-12-08T15:24:53.624Z
+ABGERUFEN: 2026-12-09T17:49:45.389Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events#we20-main-content] [https://www.we20.de/] Spielrunden [https://www.we20.de/gruppe-finden]
@@ -26,7 +26,7 @@ Lesestoff
 Blog Watcher [https://www.we20.de/blog-watch]
 WE20
 [https://www.we20.de/events#] Usersuche [https://www.we20.de/usersuche]
-WE20 Stammtisch [https://www.we20.de/pen-and-paper-stammtisch]
+Sprechstunde [https://www.we20.de/pen-and-paper-sprechstunde]
 Über das Projekt [https://www.we20.de/ueber-uns]
 Login [https://www.we20.de/login]
 Startseite [https://www.we20.de/]
@@ -259,7 +259,7 @@ Mitmachen
 Registrieren [https://www.we20.de/anmelden]
 Login [https://www.we20.de/login]
 Termin eintragen [https://www.we20.de/intern/neuer-termin]
-WE20 Stammtisch [https://www.we20.de/pen-and-paper-stammtisch]
+Sprechstunde [https://www.we20.de/pen-and-paper-sprechstunde]
 Über WE20 [https://www.we20.de/ueber-uns]
 [https://discord.gg/we21] [https://bsky.app/profile/we20community.bsky.social] [https://www.facebook.com/people/WE20/61573737657126/] [https://www.instagram.com/we20_official/] [https://www.youtube.com/@WE20_official]
 &copy; WE20 Impressum [https://www.we20.de/impressum] Datenschutz [https://www.we20.de/datenschutz] Datenschutzeinstellungen [https://www.we20.de/datenschutz#matomo] Nutzungsbedingungen [https://www.we20.de/nutzungsbedingungen]
