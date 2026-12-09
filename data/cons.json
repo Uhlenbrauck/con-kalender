@@ -911,7 +911,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-09"
   },
   {
     "slug": "sommercon-osnabrueck-2027",
@@ -933,7 +933,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-06"
+    "checked_at": "2026-12-09"
   },
   {
     "slug": "keks-con-hannover-2027",
@@ -977,7 +977,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-06"
+    "checked_at": "2026-12-09"
   },
   {
     "slug": "hamstercon-2027",
@@ -1138,7 +1138,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-09"
   },
   {
     "slug": "traumcon-2027",
@@ -1495,14 +1495,14 @@
   },
   {
     "end_date": null,
-    "date_note": "nächster Termin offen – zuletzt 24.10.2026; im Pelmke-Programm bis Mai 2027 noch nicht angekündigt",
+    "date_note": "nächster Termin offen – zuletzt 24.10.2026; im aktuellen Pelmke-Programm noch nicht angekündigt",
     "address": "Kulturzentrum Pelmke, Pelmkestr. 14, 58089 Hagen",
     "country": "DE",
     "price": "3 € p. P.",
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-05",
+    "checked_at": "2026-12-09",
     "slug": "pelmke-rollenspielabend-naechster",
     "name": "Der Rollenspielabend (Pelmke)",
     "start_date": null,
