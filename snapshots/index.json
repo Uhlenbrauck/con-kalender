@@ -4,7 +4,7 @@
     "from": null,
     "file": "www_we20_de_events.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:49:45.389Z",
+    "fetched_at": "2026-12-10T19:30:09.835Z",
     "via": "fetch"
   },
   {
@@ -12,7 +12,7 @@
     "from": null,
     "file": "rollenspiel_kompass_de_conventions.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:49:47.201Z",
+    "fetched_at": "2026-12-10T19:30:11.577Z",
     "via": "fetch"
   },
   {
@@ -20,7 +20,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_weltenwanderer_con.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:49:49.033Z",
+    "fetched_at": "2026-12-10T19:30:13.357Z",
     "via": "fetch"
   },
   {
@@ -28,7 +28,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_bavariacon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:49:50.219Z",
+    "fetched_at": "2026-12-10T19:30:14.552Z",
     "via": "fetch"
   },
   {
@@ -36,7 +36,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_cave_con.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:49:51.409Z",
+    "fetched_at": "2026-12-10T19:30:15.743Z",
     "via": "fetch"
   },
   {
@@ -44,7 +44,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_adventurecon_hamburg.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:49:52.507Z",
+    "fetched_at": "2026-12-10T19:30:16.873Z",
     "via": "fetch"
   },
   {
@@ -52,7 +52,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_linzspielt.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:49:53.693Z",
+    "fetched_at": "2026-12-10T19:30:18.067Z",
     "via": "fetch"
   },
   {
@@ -60,7 +60,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_kinzigtale.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:49:54.827Z",
+    "fetched_at": "2026-12-10T19:30:19.263Z",
     "via": "fetch"
   },
   {
@@ -68,7 +68,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_v_con.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:49:56.015Z",
+    "fetched_at": "2026-12-10T19:30:20.453Z",
     "via": "fetch"
   },
   {
@@ -76,7 +76,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_kekscon_hannover.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:49:57.206Z",
+    "fetched_at": "2026-12-10T19:30:21.647Z",
     "via": "fetch"
   },
   {
@@ -84,7 +84,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_crosscon_tulln.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:49:58.398Z",
+    "fetched_at": "2026-12-10T19:30:22.838Z",
     "via": "fetch"
   },
   {
@@ -92,7 +92,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_conteck.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:49:59.587Z",
+    "fetched_at": "2026-12-10T19:30:24.027Z",
     "via": "fetch"
   },
   {
@@ -100,7 +100,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_fantasy_con_wien.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:00.776Z",
+    "fetched_at": "2026-12-10T19:30:25.219Z",
     "via": "fetch"
   },
   {
@@ -108,7 +108,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_dungeon_decks_und_drachenblut.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:01.966Z",
+    "fetched_at": "2026-12-10T19:30:26.409Z",
     "via": "fetch"
   },
   {
@@ -116,7 +116,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_prinz_brin_konvent.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:03.152Z",
+    "fetched_at": "2026-12-10T19:30:27.602Z",
     "via": "fetch"
   },
   {
@@ -124,7 +124,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_altdorfer_brett_rollenspiel_con.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:04.343Z",
+    "fetched_at": "2026-12-10T19:30:28.791Z",
     "via": "fetch"
   },
   {
@@ -132,7 +132,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_con_der_langen_schatten.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:05.530Z",
+    "fetched_at": "2026-12-10T19:30:29.980Z",
     "via": "fetch"
   },
   {
@@ -140,7 +140,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_catcon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:06.656Z",
+    "fetched_at": "2026-12-10T19:30:31.169Z",
     "via": "fetch"
   },
   {
@@ -148,7 +148,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_inncon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:07.843Z",
+    "fetched_at": "2026-12-10T19:30:32.358Z",
     "via": "fetch"
   },
   {
@@ -156,7 +156,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_poly_games.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:09.029Z",
+    "fetched_at": "2026-12-10T19:30:33.548Z",
     "via": "fetch"
   },
   {
@@ -164,7 +164,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_marburg_con.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:10.216Z",
+    "fetched_at": "2026-12-10T19:30:34.740Z",
     "via": "fetch"
   },
   {
@@ -172,7 +172,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_huegelcon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:11.403Z",
+    "fetched_at": "2026-12-10T19:30:35.931Z",
     "via": "fetch"
   },
   {
@@ -180,7 +180,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_eternal_convention.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:12.590Z",
+    "fetched_at": "2026-12-10T19:30:37.119Z",
     "via": "fetch"
   },
   {
@@ -188,7 +188,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_niederrheincon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:13.777Z",
+    "fetched_at": "2026-12-10T19:30:38.308Z",
     "via": "fetch"
   },
   {
@@ -196,7 +196,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_zeltcon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:14.963Z",
+    "fetched_at": "2026-12-10T19:30:39.506Z",
     "via": "fetch"
   },
   {
@@ -204,7 +204,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_eulencon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:16.055Z",
+    "fetched_at": "2026-12-10T19:30:40.700Z",
     "via": "fetch"
   },
   {
@@ -212,7 +212,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_wolpercon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:17.243Z",
+    "fetched_at": "2026-12-10T19:30:41.895Z",
     "via": "fetch"
   },
   {
@@ -220,7 +220,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_nordcon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:18.430Z",
+    "fetched_at": "2026-12-10T19:30:43.086Z",
     "via": "fetch"
   },
   {
@@ -228,7 +228,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_zollerncon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:19.618Z",
+    "fetched_at": "2026-12-10T19:30:44.277Z",
     "via": "fetch"
   },
   {
@@ -236,7 +236,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_lindencon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:20.714Z",
+    "fetched_at": "2026-12-10T19:30:45.468Z",
     "via": "fetch"
   },
   {
@@ -244,7 +244,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_kroenchen_con.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:21.901Z",
+    "fetched_at": "2026-12-10T19:30:46.662Z",
     "via": "fetch"
   },
   {
@@ -252,7 +252,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_ratcon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:23.087Z",
+    "fetched_at": "2026-12-10T19:30:47.855Z",
     "via": "fetch"
   },
   {
@@ -260,7 +260,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_kraehenfee.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:24.277Z",
+    "fetched_at": "2026-12-10T19:30:49.047Z",
     "via": "fetch"
   },
   {
@@ -268,7 +268,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_octocon_rheine.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:25.373Z",
+    "fetched_at": "2026-12-10T19:30:50.237Z",
     "via": "fetch"
   },
   {
@@ -276,7 +276,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_polaris_hamburg.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:26.561Z",
+    "fetched_at": "2026-12-10T19:30:51.429Z",
     "via": "fetch"
   },
   {
@@ -284,7 +284,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_dreieichcon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:27.749Z",
+    "fetched_at": "2026-12-10T19:30:52.623Z",
     "via": "fetch"
   },
   {
@@ -292,7 +292,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_aschentage.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:28.935Z",
+    "fetched_at": "2026-12-10T19:30:53.876Z",
     "via": "fetch"
   },
   {
@@ -300,7 +300,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_council_of_dragons.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:30.032Z",
+    "fetched_at": "2026-12-10T19:30:54.991Z",
     "via": "fetch"
   },
   {
@@ -308,7 +308,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_feencon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:31.123Z",
+    "fetched_at": "2026-12-10T19:30:56.185Z",
     "via": "fetch"
   },
   {
@@ -316,7 +316,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_hamstercon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:32.311Z",
+    "fetched_at": "2026-12-10T19:30:57.374Z",
     "via": "fetch"
   },
   {
@@ -324,7 +324,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_kamin_con.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:33.498Z",
+    "fetched_at": "2026-12-10T19:30:58.567Z",
     "via": "fetch"
   },
   {
@@ -332,7 +332,7 @@
     "from": "https://rollenspiel-kompass.de/conventions/",
     "file": "rollenspiel_kompass_de_conventions_pen_paper_con_karben.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:34.686Z",
+    "fetched_at": "2026-12-10T19:30:59.757Z",
     "via": "fetch"
   },
   {
@@ -340,7 +340,7 @@
     "from": null,
     "file": "www_tanelorn_net_index_php_board_40_0.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:35.874Z",
+    "fetched_at": "2026-12-10T19:31:00.949Z",
     "via": "fetch"
   },
   {
@@ -348,7 +348,7 @@
     "from": null,
     "file": "www_tanelorn_net_index_php_board_40_20.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:37.675Z",
+    "fetched_at": "2026-12-10T19:31:02.420Z",
     "via": "fetch"
   },
   {
@@ -356,7 +356,7 @@
     "from": null,
     "file": "www_tanelorn_net_index_php_board_40_40.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:38.656Z",
+    "fetched_at": "2026-12-10T19:31:03.387Z",
     "via": "fetch"
   },
   {
@@ -364,14 +364,14 @@
     "from": null,
     "file": null,
     "status": "Fehler: ENOTFOUND / curl: Command failed: curl -sSL --compressed --max-time 40 -A Mozilla/5.0 (compatible; con-kalender-snapshot; +https://github.com/Uhlenbrauck/con-kalender) -H Accept-Language: de -o snapshots/.tmp.body -w %{http_code}\t%{content_type}\t%{url_effective} https://www.easy-con.de/",
-    "fetched_at": "2026-12-09T17:50:39.642Z"
+    "fetched_at": "2026-12-10T19:31:04.352Z"
   },
   {
     "url": "https://conservices.de/",
     "from": null,
     "file": "conservices_de.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:50:40.686Z",
+    "fetched_at": "2026-12-10T19:31:05.385Z",
     "via": "fetch"
   },
   {
@@ -379,7 +379,7 @@
     "from": null,
     "file": null,
     "status": 403,
-    "fetched_at": "2026-12-09T17:50:42.074Z",
+    "fetched_at": "2026-12-10T19:31:06.751Z",
     "via": "fetch"
   },
   {
@@ -387,7 +387,7 @@
     "from": null,
     "file": null,
     "status": 403,
-    "fetched_at": "2026-12-09T17:50:43.308Z",
+    "fetched_at": "2026-12-10T19:31:07.801Z",
     "via": "fetch"
   },
   {
@@ -395,14 +395,14 @@
     "from": null,
     "file": null,
     "status": "Fehler: UND_ERR_CONNECT_TIMEOUT / curl: Command failed: curl -sSL --compressed --max-time 40 -A Mozilla/5.0 (compatible; con-kalender-snapshot; +https://github.com/Uhlenbrauck/con-kalender) -H Accept-Language: de -o snapshots/.tmp.body -w %{http_code}\t%{content_type}\t%{url_effective} https://www.hagen.de",
-    "fetched_at": "2026-12-09T17:50:44.210Z"
+    "fetched_at": "2026-12-10T19:31:08.621Z"
   },
   {
     "url": "https://www.pelmke.de/veranstaltungen/",
     "from": null,
     "file": "www_pelmke_de_veranstaltungen.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:51:35.517Z",
+    "fetched_at": "2026-12-10T19:31:59.924Z",
     "via": "fetch"
   },
   {
@@ -410,7 +410,7 @@
     "from": "https://www.pelmke.de/veranstaltungen/",
     "file": "www_pelmke_de_veranstaltungen_page_2.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:51:37.209Z",
+    "fetched_at": "2026-12-10T19:32:01.395Z",
     "via": "fetch"
   },
   {
@@ -418,7 +418,7 @@
     "from": null,
     "file": "www_the_kraken_de.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:51:38.387Z",
+    "fetched_at": "2026-12-10T19:32:03.182Z",
     "via": "fetch"
   },
   {
@@ -426,7 +426,7 @@
     "from": null,
     "file": "neu_easy_con_org_convention_convention_ST26.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:51:39.604Z",
+    "fetched_at": "2026-12-10T19:32:04.351Z",
     "via": "fetch"
   },
   {
@@ -434,7 +434,7 @@
     "from": null,
     "file": "www_messe_dortmund_de_en_trade_fair_calendar_trade_fair_calendar_trade_fair_details_spiel_doch_in_dortmund_2027.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:51:41.135Z",
+    "fetched_at": "2026-12-10T19:32:06.040Z",
     "via": "fetch"
   },
   {
@@ -442,7 +442,7 @@
     "from": null,
     "file": "fark_messe_de.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:51:44.248Z",
+    "fetched_at": "2026-12-10T19:32:09.217Z",
     "via": "fetch"
   },
   {
@@ -450,7 +450,7 @@
     "from": null,
     "file": "www_nordcon_wizard_de.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:51:46.663Z",
+    "fetched_at": "2026-12-10T19:32:12.112Z",
     "via": "fetch"
   },
   {
@@ -458,7 +458,7 @@
     "from": null,
     "file": "www_feencon_de.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:51:48.103Z",
+    "fetched_at": "2026-12-10T19:32:13.459Z",
     "via": "fetch"
   },
   {
@@ -466,7 +466,7 @@
     "from": null,
     "file": "lindencon_rollenspielraum_de.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:51:49.599Z",
+    "fetched_at": "2026-12-10T19:32:14.819Z",
     "via": "fetch"
   },
   {
@@ -474,7 +474,7 @@
     "from": null,
     "file": "nerds_united_ev_de_bavariacon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:51:57.704Z",
+    "fetched_at": "2026-12-10T19:32:16.739Z",
     "via": "fetch"
   },
   {
@@ -482,7 +482,7 @@
     "from": null,
     "file": "www_spiel_essen_de.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:51:59.427Z",
+    "fetched_at": "2026-12-10T19:32:18.201Z",
     "via": "fetch"
   },
   {
@@ -490,14 +490,14 @@
     "from": null,
     "file": null,
     "status": "Fehler: ERR_TLS_CERT_ALTNAME_INVALID / curl: Command failed: curl -sSL --compressed --max-time 40 -A Mozilla/5.0 (compatible; con-kalender-snapshot; +https://github.com/Uhlenbrauck/con-kalender) -H Accept-Language: de -o snapshots/.tmp.body -w %{http_code}\t%{content_type}\t%{url_effective} https://www.dreieichcon.de/",
-    "fetched_at": "2026-12-09T17:52:01.968Z"
+    "fetched_at": "2026-12-10T19:32:20.359Z"
   },
   {
     "url": "https://rollenspiel-kompass.de/conventions/wintercon-osnabrueck/",
     "from": null,
     "file": "rollenspiel_kompass_de_conventions_wintercon_osnabrueck.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:52:03.441Z",
+    "fetched_at": "2026-12-10T19:32:21.756Z",
     "via": "fetch"
   },
   {
@@ -505,7 +505,7 @@
     "from": null,
     "file": "huegelcon_de_rollenspiele.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:52:05.011Z",
+    "fetched_at": "2026-12-10T19:32:23.174Z",
     "via": "fetch"
   },
   {
@@ -513,15 +513,15 @@
     "from": null,
     "file": "keks_social.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:52:06.509Z",
-    "via": "curl"
+    "fetched_at": "2026-12-10T19:32:25.009Z",
+    "via": "fetch"
   },
   {
     "url": "https://kroenchen-con.de/",
     "from": null,
     "file": "kroenchen_con_de.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:52:20.183Z",
+    "fetched_at": "2026-12-10T19:32:27.001Z",
     "via": "fetch"
   },
   {
@@ -529,7 +529,7 @@
     "from": null,
     "file": "kraehenfee_com.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:52:21.747Z",
+    "fetched_at": "2026-12-10T19:32:28.655Z",
     "via": "fetch"
   },
   {
@@ -537,7 +537,7 @@
     "from": null,
     "file": "templecon_de_tcod.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:52:23.165Z",
+    "fetched_at": "2026-12-10T19:32:30.017Z",
     "via": "fetch"
   },
   {
@@ -545,7 +545,7 @@
     "from": null,
     "file": "www_midgard_cons_info_klostercon.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:52:25.482Z",
+    "fetched_at": "2026-12-10T19:32:32.172Z",
     "via": "fetch"
   },
   {
@@ -553,7 +553,7 @@
     "from": null,
     "file": "www_bergisch_brandschatzen_de.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:52:27.269Z",
+    "fetched_at": "2026-12-10T19:32:33.714Z",
     "via": "fetch"
   },
   {
@@ -561,14 +561,14 @@
     "from": null,
     "file": null,
     "status": "Fehler: UND_ERR_CONNECT_TIMEOUT / curl: Command failed: curl -sSL --compressed --max-time 40 -A Mozilla/5.0 (compatible; con-kalender-snapshot; +https://github.com/Uhlenbrauck/con-kalender) -H Accept-Language: de -o snapshots/.tmp.body -w %{http_code}\t%{content_type}\t%{url_effective} https://www.hagen.de/hagen-aktuell/aktuelle-meldungen/pen-and-paper-rollenspielnachmittag-in-der-stadtbuecherei-auf-der-springe-50176.html",
-    "fetched_at": "2026-12-09T17:52:29.280Z"
+    "fetched_at": "2026-12-10T19:32:35.573Z"
   },
   {
     "url": "https://beyondthedice.de/",
     "from": null,
     "file": "beyondthedice_de.txt",
     "status": 200,
-    "fetched_at": "2026-12-09T17:53:20.583Z",
+    "fetched_at": "2026-12-10T19:33:26.877Z",
     "via": "fetch"
   }
 ]

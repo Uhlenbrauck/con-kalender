@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/marburg-con/
-ABGERUFEN: 2026-12-09T17:50:10.216Z
+ABGERUFEN: 2026-12-10T19:30:34.740Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/marburg-con/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 8
 Mai
 8. Mai 2027
-Sa · in 150 Tagen
+Sa · in 149 Tagen
 Bestätigt
 Anreise [https://rollenspiel-kompass.de/conventions/marburg-con/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/marburg-con/#einordnung]
