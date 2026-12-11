@@ -325,7 +325,7 @@
     "name": "WinterCon Osnabrück",
     "start_date": null,
     "end_date": null,
-    "date_note": "Termin offen – laut Rollenspiel-Kompass meist im November (Sa/So)",
+    "date_note": "Termin offen – meist im November (Sa/So); zuletzt 14.–15.11.2026",
     "city": "Osnabrück",
     "address": null,
     "country": "DE",
@@ -341,7 +341,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-11"
   },
   {
     "slug": "heinzcon-2027",
@@ -844,7 +844,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-11"
   },
   {
     "slug": "niederrheincon-2027",
@@ -1277,7 +1277,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-07"
+    "checked_at": "2026-12-11"
   },
   {
     "slug": "saarcon-2027",
@@ -1299,7 +1299,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-07"
+    "checked_at": "2026-12-11"
   },
   {
     "slug": "unicon-kiel-2027",
@@ -1321,7 +1321,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-07"
+    "checked_at": "2026-12-11"
   },
   {
     "slug": "reu-con-2027",
