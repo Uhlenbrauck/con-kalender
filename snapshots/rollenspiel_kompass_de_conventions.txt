@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/
-ABGERUFEN: 2026-12-11T20:43:58.403Z
+ABGERUFEN: 2026-12-12T19:29:35.569Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/#content]
@@ -25,14 +25,14 @@ Der Con-Kalender
 Pen-&-Paper-Conventions 2027
 Alle Rollenspiel-Conventions im deutschsprachigen Raum – mit Termin, Ort, Größe und Fokus. Filtere nach Monat, Region und Programm und plane deinen nächsten Con-Besuch.
 Als Nächstes
-9
+8
 Jan.
 2027
-Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/]
-Freiburg · Baden-Württemberg · 9.–10. Januar 2027
-Kleine, community-getriebene Pen-&-Paper-Convention mit Fokus auf Spielrunden und Austausch
-Mehr erfahren → [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/]
-44
+Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/]
+Hackenheim · Rheinland-Pfalz · 8.–10. Januar 2027
+Tabletop- und Wargaming-Convention im Bonnheimer Hof in Hackenheim bei Bad Kreuznach, mit Präsentationstischen, Workshops und Händlern.
+Mehr erfahren → [https://rollenspiel-kompass.de/conventions/szenario-con/]
+46
 Conventions gelistet
 8
 Bundesländer
@@ -54,7 +54,7 @@ Bring & Buy
 Cosplay
 Tabletop / Miniaturen
 Filter
-44 Conventions
+46 Conventions
 Suche
 In deiner Nähe Wieder da
 25 km 50 km 100 km 150 km
@@ -104,9 +104,20 @@ Cosplay
 Tabletop / Miniaturen
 Zurücksetzen [https://rollenspiel-kompass.de/conventions/]
 Ergebnisse anzeigen
-44 Conventions · 34 mit Termin
+46 Conventions · 36 mit Termin
 Liste Liste + Karte
-Januar 2027 1 Convention
+Januar 2027 2 Conventions
+8
+Jan.
+Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/]
+Hackenheim · 8.–10. Januar 2027
+<200
+Tabletop
+Workshops
+Händler
+Tabletop- und Wargaming-Convention im Bonnheimer Hof in Hackenheim bei Bad Kreuznach, mit Präsentationstischen, Workshops und Händlern.
+Rheinland-Pfalz
+Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
 9
 Jan.
 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/]
@@ -118,8 +129,8 @@ Workshops
 +2
 Kleine, community-getriebene Pen-&-Paper-Convention mit Fokus auf Spielrunden und Austausch
 Baden-Württemberg
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-Februar 2027 3 Conventions
+WO Von euch mitgebaut · 1
+Februar 2027 4 Conventions
 6
 Feb.
 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/]
@@ -143,6 +154,15 @@ Tabletop
 Die Cave-Con ist eine Rollenspiel-Convention des Cave-Con e.V. im Aschaffenburger Jugendkulturzentrum.
 Bayern
 V Von euch mitgebaut · 1
+20
+Feb.
+TempleCon of Darkness [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/]
+Gießen · 20. Februar 2027
+<200
+Pen & Paper
+Die TempleCon of Darkness ist eine kleine, atmosphärische Pen-&-Paper-Convention mit dem Schwerpunkt auf der World of Darkness und verwandten düsteren Rollenspielwelten.
+Hessen
+Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
 26
 Feb.
 AdventureCon Hamburg [https://rollenspiel-kompass.de/conventions/adventurecon-hamburg/]
@@ -505,18 +525,18 @@ Termin folgt 10 Conventions
 Kennst du den nächsten Termin? Trag ihn ein [https://rollenspiel-kompass.de/mitmachen/] und hilf allen bei der Planung.
 Aschentage Ludwigshafen am Rhein Mitbauen [https://rollenspiel-kompass.de/conventions/aschentage/] Council of Dragons Göttingen Mitbauen [https://rollenspiel-kompass.de/conventions/council-of-dragons/] FeenCon Bonn (Beuel) Mitbauen [https://rollenspiel-kompass.de/conventions/feencon/] HamsterCon Mörfelden-Walldorf Mitbauen [https://rollenspiel-kompass.de/conventions/hamstercon/] Kamin-CON Münster Mitbauen [https://rollenspiel-kompass.de/conventions/kamin-con/] Pen & Paper Con Karben Karben Mitbauen [https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/] SagaCon Osnabrück Osnabrück Mitbauen [https://rollenspiel-kompass.de/conventions/sagacon-osnabrueck/] SommerCon Osnabrück Osnabrück Mitbauen [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/] Vienna Fantasy Gaming & Roleplay Convention Wien Mitbauen [https://rollenspiel-kompass.de/conventions/vienna-fantasy-gaming-roleplay-convention/] WinterCon Osnabrück Osnabrück Mitbauen [https://rollenspiel-kompass.de/conventions/wintercon-osnabrueck/]
 Fragen & Antworten
+Wie finde ich neue Conventions in diesem Bundesland?
+[https://rollenspiel-kompass.de/conventions/#collapse-1-1001969]
+Diese Übersichtsseite wird regelmäßig erweitert. Ein Blick lohnt sich daher auch vor der nächsten Rollenspiel-Saison.
+Gibt es auch Conventions für Einsteiger?
+[https://rollenspiel-kompass.de/conventions/#collapse-1-1001965]
+Ja. Viele Veranstaltungen bieten offene Spielrunden und unterstützen Besucher ohne Vorkenntnisse.
 Wann finden Pen-&-Paper-Conventions in diesem Bundesland statt?
 [https://rollenspiel-kompass.de/conventions/#collapse-1-1001963]
 Die meisten Veranstaltungen verteilen sich über das gesamte Jahr. Viele größere Conventions finden an Wochenenden statt.
 Was kostet eine Pen-&-Paper-Convention?
 [https://rollenspiel-kompass.de/conventions/#collapse-1-1001967]
 Das hängt vom Veranstalter ab. Neben kostenlosen Vereinstreffen gibt es auch mehrtägige Veranstaltungen mit Eintritt.
-Gibt es auch Conventions für Einsteiger?
-[https://rollenspiel-kompass.de/conventions/#collapse-1-1001965]
-Ja. Viele Veranstaltungen bieten offene Spielrunden und unterstützen Besucher ohne Vorkenntnisse.
-Wie finde ich neue Conventions in diesem Bundesland?
-[https://rollenspiel-kompass.de/conventions/#collapse-1-1001969]
-Diese Übersichtsseite wird regelmäßig erweitert. Ein Blick lohnt sich daher auch vor der nächsten Rollenspiel-Saison.
 Mitmachen
 Mitmachen beim Rollenspiel-Kompass
 Rollenspiel-Kompass ist ein redaktionell gepflegtes Wiki rund um Pen-&-Paper-Rollenspiele: Regelwerke, Schnellstarter, Conventions und Verlage – strukturiert erfasst, eingeordnet und verständlich aufbereitet. Kein fertiges Produkt, sondern ein wachsendes Projekt, das von Menschen lebt, die das Hobby kennen und mögen.

@@ -1,9 +1,9 @@
 QUELLE: https://www.we20.de/events
-ABGERUFEN: 2026-12-11T20:43:56.574Z
+ABGERUFEN: 2026-12-12T19:29:33.995Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
-Zum Inhalt springen [https://www.we20.de/events#we20-main-content] [https://www.we20.de/] Spielrunden [https://www.we20.de/gruppe-finden]
-Mitspielersuche [https://www.we20.de/pen-and-paper-mitspieler-finden]
+Zum Inhalt springen [https://www.we20.de/events#we20-main-content] [https://www.we20.de/] i Hilfe Melden
+Spielrunden [https://www.we20.de/gruppe-finden]
 Pen and Paper
 [https://www.we20.de/events#] Orientierung
 Einstieg in Pen and Paper [https://www.we20.de/pen-and-paper-einstieg]
@@ -18,9 +18,10 @@ Szene & Kaufen
 Crowdfunding-Liste [https://www.we20.de/pen-and-paper-crowdfunding]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Treffpunkte
-[https://www.we20.de/events#] Discord-Server [https://www.we20.de/pen-and-paper-discord-server]
-Foren [https://www.we20.de/foren]
+[https://www.we20.de/events#] Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
 Conventions [https://www.we20.de/events]
+Discord-Server [https://www.we20.de/pen-and-paper-discord-server]
+Foren [https://www.we20.de/foren]
 Lesestoff
 [https://www.we20.de/events#] WE20 Blog [https://www.we20.de/blog]
 Blog Watcher [https://www.we20.de/blog-watch]
@@ -30,206 +31,102 @@ Sprechstunde [https://www.we20.de/pen-and-paper-sprechstunde]
 Über das Projekt [https://www.we20.de/ueber-uns]
 Login [https://www.we20.de/login]
 Startseite [https://www.we20.de/]
-Communities
 Conventions
-Pen and Paper Events / Cons
-Der WE20 Convention Kalender: Pen and Paper Events, Cons, Vereine und Larps. Klicke auf ein Event um mehr zu erfahren.
-Event anmelden / erstellen [https://www.we20.de/events/event-melden] &raquo; Filter Umkreissuche
-25km 50 km 75 km 100 km 150 km Umkreis wählen
-Ort eingeben
-Umkreissuche starten
-Online-Angebote
-LARP
-Pen and Paper Runden
-Workshops
-Lesungen
-Vor Ort Event
-37 Conventions
-06.01.2027 bis 10.01.2027
-ForumsCon 2027
-Neustadt an der Weinstraße
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/forumscon-2027-191]
-09.01.2027 bis 10.01.2027
-Weltenwanderer Convention 2027
-79104 Freiburg im Breisgau
-Pen and Paper Spielrunden Workshops Vor Ort Event
-[https://www.we20.de/events/weltenwanderer-convention-2027-130]
-06.02.2027 bis 07.02.2027
-BavariaCon 2027
-82110 Germering
-Pen and Paper Spielrunden Workshops Vor Ort Event
-[https://www.we20.de/events/bavariacon-2027-129]
-06.03.2027 bis 07.03.2027
-LinzSpielt! 2027
-4041 Linz
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/linzspielt-2027-192]
-12.03.2027 bis 14.03.2027
-HeinzCon 2027
-Waldmannshausen
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/heinzcon-2027-193]
-12.03.2027 bis 14.03.2027
-Ludesco 2027
-La Chaux-de-Fonds
-LARP Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/ludesco-2027-194]
-13.03.2027 bis 14.03.2027
-Luzerner Spieltage 2027
-6006 Luzern
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/luzerner-spieltage-2027-195]
-19.03.2027 bis 21.03.2027
-Namenlose Tage 38 2027
-Syke
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/namenlose-tage-38-2027-196]
-02.04.2027 bis 04.04.2027
-CrossCon 2027
-3430 Tulln an der Donau
-LARP Pen and Paper Spielrunden Workshops Vor Ort Event
-[https://www.we20.de/events/crosscon-2027-197]
-03.04.2027 bis 04.04.2027
-Fantasy-Con 2027
-1170 Wien
-LARP Pen and Paper Spielrunden Lesungen Vor Ort Event
-[https://www.we20.de/events/fantasy-con-2027-198]
-03.04.2027
-Second ConTeck 2027
-73230 Kirchheim unter Teck
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/second-conteck-2027-199]
-09.04.2027 bis 11.04.2027
-Prinz Brin Konvent Frühjahr 2027
-35460 Staufenberg
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/prinz-brin-konvent-fruehjahr-2027-219]
-21.04.2027 bis 25.04.2027
-Con der langen Schatten 2027
-Veitsweiler
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/con-der-langen-schatten-2027-200]
-24.04.2027
-InnCon 2027
-Innsbruck
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/inncon-2027-220]
-30.04.2027 bis 02.05.2027
-Poly-Games 2027
-3960 Sierre
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/poly-games-2027-201]
-07.05.2027 bis 08.05.2027
-MarburgCon 2027
-35096 Weimar (Lahn)-Niederweimar
-Pen and Paper Spielrunden Lesungen Vor Ort Event
-[https://www.we20.de/events/marburgcon-2027-202]
-08.05.2027 bis 09.05.2027
-HügelCon 2027
-72070 Tübingen
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/huegelcon-2027-203]
-14.05.2027 bis 17.05.2027
-Eternal Convention 2027 – Forgotten Cults
-Bacharach
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/eternal-convention-2027-forgotten-cults-204]
-22.05.2027 bis 30.05.2027
-ZeltCON 2027
-36358 Herbstein
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/zeltcon-2027-205]
-29.05.2027 bis 30.05.2027
-EulenCon 2027
-51149 Köln
-Pen and Paper Spielrunden Workshops Vor Ort Event
-[https://www.we20.de/events/eulencon-2027-131]
-04.06.2027 bis 06.06.2027
-NordCon 2027
-22119 Hamburg
-LARP Pen and Paper Spielrunden Workshops Lesungen Vor Ort Event
-[https://www.we20.de/events/nordcon-2027-132]
-04.06.2027 bis 06.06.2027
-WolperCon 2027
-57548 Kirchen (Sieg)
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/wolpercon-2027-206]
-17.06.2027 bis 20.06.2027
-ZollernCon IV
-72393 Burladingen- Gauselfingen
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/zollerncon-iv-119]
-18.06.2027 bis 20.06.2027
-Lindencon XXIV – Back to school! 2027
-Leipzig
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/lindencon-xxiv-back-to-school-2027-207]
-03.07.2027 bis 04.07.2027
-Vegan Fantasy Fair 2027
-Völklingen-Geislautern
-Pen and Paper Spielrunden Workshops Lesungen Vor Ort Event
-[https://www.we20.de/events/vegan-fantasy-fair-2027-208]
-10.07.2027 bis 11.07.2027
-Sonnencon 2027
-Berlin
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/sonnencon-2027-221]
-24.07.2027 bis 25.07.2027
-Krönchen Con 2027
-57072 Siegen
-Pen and Paper Spielrunden Workshops Vor Ort Event
-[https://www.we20.de/events/kroenchen-con-2027-133]
-28.07.2027 bis 01.08.2027
-25. MIDGARD Breuberg-Con 2027 – Jubiläums-Con
-Breuberg
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/25-midgard-breuberg-con-2027-jubilaeums-con-222]
-21.08.2027 bis 22.08.2027
-Luzerner Rollenspieltage 2027
-6006 Luzern
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/luzerner-rollenspieltage-2027-209]
-17.09.2027 bis 19.09.2027
-Gamesvention 2027
-87439 Kempten (Allgäu)
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/gamesvention-2027-210]
-24.09.2027 bis 26.09.2027
-CatCon LV
-89075 Ulm
-Pen and Paper Spielrunden Workshops Vor Ort Event
-[https://www.we20.de/events/catcon-lv-121]
-01.04.2028 bis 02.04.2028
-LinzSpielt! 2028
-4041 Linz
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/linzspielt-2028-211]
-10.06.2028 bis 18.06.2028
-ZeltCON 2028
-36358 Herbstein
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/zeltcon-2028-212]
-09.08.2028 bis 13.08.2028
-26. MIDGARD Breuberg-Con 2028
-Breuberg
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/26-midgard-breuberg-con-2028-223]
-26.05.2029 bis 03.06.2029
-ZeltCON 2029
-36358 Herbstein
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/zeltcon-2029-213]
-15.06.2030 bis 23.06.2030
-ZeltCON 2030
-36358 Herbstein
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/zeltcon-2030-214]
-07.06.2031 bis 15.06.2031
-ZeltCON 2031
-36358 Herbstein
-Pen and Paper Spielrunden Vor Ort Event
-[https://www.we20.de/events/zeltcon-2031-215]
+Pen & Paper Conventions 2027
+Finde Rollenspiel-Conventions in Deutschland, Österreich und der Schweiz. Wähle einen Monat oder suche nach Terminen in deiner Nähe.
+Alle 50 [https://www.we20.de/events] Deutschland 40 [https://www.we20.de/events/deutschland] Österreich 6 [https://www.we20.de/events/oesterreich] Schweiz 4 [https://www.we20.de/events/schweiz] Termine 2027 Bundesländer, Suche und Filter Bayern [https://www.we20.de/events/bayern] Nordrhein-Westfalen [https://www.we20.de/events/nordrhein-westfalen] Baden-Württemberg [https://www.we20.de/events/baden-wuerttemberg] Hessen [https://www.we20.de/events/hessen] Niedersachsen [https://www.we20.de/events/niedersachsen] Rheinland-Pfalz [https://www.we20.de/events/rheinland-pfalz] Kalender durchsuchen
+Umkreissuche
+Umkreis 25 km 50 km 75 km 100 km 150 km Suchen Pen & Paper Vor Ort Online LARP Workshops Lesungen Filter löschen
+50 Termine 2027 · 56 insgesamt + Convention melden [https://www.we20.de/events/event-melden]
+2027 (50) [https://www.we20.de/events#jahr-2027] 2028 (3) [https://www.we20.de/events#jahr-2028] 2029 (1) [https://www.we20.de/events#jahr-2029] 2030 (1) [https://www.we20.de/events#jahr-2030] 2031 (1) [https://www.we20.de/events#jahr-2031] Keine passenden Termine gefunden. Versuch es mit weniger Filtern oder im gesamten Kalender [https://www.we20.de/events].
+2027 Januar [https://www.we20.de/events#monat-2027-01] Februar [https://www.we20.de/events#monat-2027-02] März [https://www.we20.de/events#monat-2027-03] April [https://www.we20.de/events#monat-2027-04] Mai [https://www.we20.de/events#monat-2027-05] Juni [https://www.we20.de/events#monat-2027-06] Juli [https://www.we20.de/events#monat-2027-07] August [https://www.we20.de/events#monat-2027-08] September [https://www.we20.de/events#monat-2027-09] Oktober [https://www.we20.de/events#monat-2027-10] November [https://www.we20.de/events#monat-2027-11] Januar 2027
+6.–10. Januar ForumsCon 2027 DE · Neustadt an der Weinstraße Pen & Paper → [https://www.we20.de/events/forumscon-2027-191]
+9.–10. Januar Weltenwanderer Convention 2027 DE · 79104 Freiburg im Breisgau Pen & Paper Workshops → [https://www.we20.de/events/weltenwanderer-convention-2027-130]
+Februar 2027
+6.–7. Februar BavariaCon 2027 DE · 82110 Germering Pen & Paper Workshops → [https://www.we20.de/events/bavariacon-2027-129]
+12.–14. Februar Cave-Con 2027 DE · 63739 Aschaffenburg Pen & Paper → [https://www.we20.de/events/cave-con-2027-227]
+19.–21. Februar 21. MIDGARD WestCon 2027 DE · 53945 Blankenheim Pen & Paper Nur mit Einladung → [https://www.we20.de/events/midgard-westcon-2027-228]
+26.–28. Februar Adventure Convention 2027 DE · 22523 Hamburg Pen & Paper → [https://www.we20.de/events/adventure-convention-2027-229]
+27. Februar Würzburger Rollenspiel Tag 2027 DE · 97072 Würzburg Pen & Paper → [https://www.we20.de/events/wuerzburger-rollenspiel-tag-2027-230]
+März 2027
+6.–7. März LinzSpielt! 2027 AT · 4041 Linz Pen & Paper → [https://www.we20.de/events/linzspielt-2027-192]
+12.–14. März HeinzCon 2027 DE · 65627 Elbtal-Waldmannshausen Pen & Paper → [https://www.we20.de/events/heinzcon-2027-193]
+12.–14. März Ludesco 2027 CH · La Chaux-de-Fonds Pen & Paper LARP → [https://www.we20.de/events/ludesco-2027-194]
+13.–14. März Luzerner Spieltage 2027 CH · 6006 Luzern Pen & Paper → [https://www.we20.de/events/luzerner-spieltage-2027-195]
+13. März KinzigTALE 2027 DE · 36381 Schlüchtern Pen & Paper → [https://www.we20.de/events/kinzigtale-2027-231]
+13. März Mini-Gamesvention 2027 DE · 87439 Kempten (Allgäu) Pen & Paper → [https://www.we20.de/events/mini-gamesvention-2027-232]
+19.–21. März MIDGARD Odercon 2027 DE · 15890 Schlaubetal OT Bremsdorf Pen & Paper → [https://www.we20.de/events/midgard-odercon-2027-233]
+19.–21. März Namenlose Tage 38 2027 DE · Syke Pen & Paper → [https://www.we20.de/events/namenlose-tage-38-2027-196]
+20.–21. März Keks-Con X 2027 DE · 30165 Hannover Pen & Paper → [https://www.we20.de/events/keks-con-x-2027-234]
+April 2027
+2.–4. April CrossCon 2027 AT · 3430 Tulln an der Donau Pen & Paper Workshops LARP → [https://www.we20.de/events/crosscon-2027-197]
+3.–4. April Fantasy-Con 2027 AT · 1170 Wien Pen & Paper LARP Lesungen → [https://www.we20.de/events/fantasy-con-2027-198]
+3. April Second ConTeck 2027 DE · 73230 Kirchheim unter Teck Pen & Paper → [https://www.we20.de/events/second-conteck-2027-199]
+9.–11. April Prinz Brin Konvent Frühjahr 2027 DE · 35460 Staufenberg Pen & Paper → [https://www.we20.de/events/prinz-brin-konvent-fruehjahr-2027-219]
+21.–25. April Con der langen Schatten 2027 DE · Veitsweiler Pen & Paper → [https://www.we20.de/events/con-der-langen-schatten-2027-200]
+24. April InnCon 2027 AT · Innsbruck Pen & Paper → [https://www.we20.de/events/inncon-2027-220]
+30.4.–2.5. 2027 Poly-Games 2027 CH · 3960 Sierre Pen & Paper → [https://www.we20.de/events/poly-games-2027-201]
+Mai 2027
+1.–2. Mai LA-Play! 2027 DE · 84030 Ergolding Pen & Paper → [https://www.we20.de/events/la-play-2027-235]
+7.–8. Mai MarburgCon 2027 DE · 35096 Weimar (Lahn)-Niederweimar Pen & Paper Lesungen → [https://www.we20.de/events/marburgcon-2027-202]
+8.–9. Mai HügelCon 2027 DE · 72070 Tübingen Pen & Paper → [https://www.we20.de/events/huegelcon-2027-203]
+14.–17. Mai Eternal Convention 2027 – Forgotten Cults DE · Bacharach Pen & Paper → [https://www.we20.de/events/eternal-convention-2027-forgotten-cults-204]
+22.–30. Mai ZeltCON 2027 DE · 36358 Herbstein Pen & Paper → [https://www.we20.de/events/zeltcon-2027-205]
+28.–30. Mai SPÜ MA 2027 AT · 6330 Kufstein Pen & Paper → [https://www.we20.de/events/spue-ma-2027-236]
+29.–30. Mai EulenCon 2027 DE · 51149 Köln Pen & Paper Workshops → [https://www.we20.de/events/eulencon-2027-131]
+Juni 2027
+4.–6. Juni NordCon 2027 DE · 22119 Hamburg Pen & Paper Workshops LARP Lesungen → [https://www.we20.de/events/nordcon-2027-132]
+4.–6. Juni WolperCon 2027 DE · 57548 Kirchen (Sieg) Pen & Paper → [https://www.we20.de/events/wolpercon-2027-206]
+5.–6. Juni OdenwaldCon 2027 DE · 64395 Brensbach Pen & Paper → [https://www.we20.de/events/odenwaldcon-2027-237]
+17.–20. Juni ZollernCon IV 2027 DE · 72393 Burladingen-Gauselfingen Pen & Paper → [https://www.we20.de/events/zollerncon-iv-119]
+18.–20. Juni Lindencon XXIV – Back to school! 2027 DE · Leipzig Pen & Paper → [https://www.we20.de/events/lindencon-xxiv-back-to-school-2027-207]
+Juli 2027
+3.–4. Juli Vegan Fantasy Fair 2027 DE · Völklingen-Geislautern Pen & Paper Workshops Lesungen → [https://www.we20.de/events/vegan-fantasy-fair-2027-208]
+3.–4. Juli Spielefest Wien 2027 AT · 1220 Wien Pen & Paper → [https://www.we20.de/events/spielefest-wien-2027-238]
+10.–11. Juli Sonnencon 2027 DE · Berlin Pen & Paper → [https://www.we20.de/events/sonnencon-2027-221]
+24.–25. Juli Krönchen Con 2027 DE · 57072 Siegen Pen & Paper Workshops → [https://www.we20.de/events/kroenchen-con-2027-133]
+28.7.–1.8. 2027 25. MIDGARD Breuberg-Con 2027 – Jubiläums-Con DE · Breuberg Pen & Paper → [https://www.we20.de/events/25-midgard-breuberg-con-2027-jubilaeums-con-222]
+August 2027
+21.–22. August Luzerner Rollenspieltage 2027 CH · 6006 Luzern Pen & Paper → [https://www.we20.de/events/luzerner-rollenspieltage-2027-209]
+September 2027
+3.–5. September MIDGARD KlosterCon 2027 DE · 83324 Ruhpolding Pen & Paper → [https://www.we20.de/events/midgard-klostercon-2027-239]
+4. September Main Spiele Con 2027 DE · 97082 Würzburg Pen & Paper → [https://www.we20.de/events/main-spiele-con-2027-240]
+8.–12. September 17. MIDGARD NordlichtCon 2027 DE · 29465 Schnega Pen & Paper Nur mit Einladung → [https://www.we20.de/events/midgard-nordlichtcon-2027-241]
+17.–19. September Gamesvention 2027 DE · 87439 Kempten (Allgäu) Pen & Paper → [https://www.we20.de/events/gamesvention-2027-210]
+24.–26. September CATCon LX 2027 DE · 89075 Ulm Pen & Paper Workshops → [https://www.we20.de/events/catcon-lv-121]
+30.9.–3.10. 2027 MIDGARD Steimke Con 2027 DE · 37170 Uslar Pen & Paper Nur mit Einladung → [https://www.we20.de/events/midgard-steimke-con-2027-242]
+Oktober 2027
+14.–17. Oktober Cauldron – The OSR Euro Con 2027 DE · 35119 Rosenthal (Hessen) Pen & Paper → [https://www.we20.de/events/cauldron-2027-243]
+16.–17. Oktober SaarCon 2027 DE · 66123 Saarbrücken Pen & Paper Workshops → [https://www.we20.de/events/saarcon-2027-244]
+November 2027
+13.–14. November DreieichCon 2027 DE · 63303 Dreieich Pen & Paper → [https://www.we20.de/events/dreieichcon-2027-245]
+↑ Zur Auswahl [https://www.we20.de/events#con-calendar]
+2028 April [https://www.we20.de/events#monat-2028-04] Juni [https://www.we20.de/events#monat-2028-06] August [https://www.we20.de/events#monat-2028-08] April 2028
+1.–2. April LinzSpielt! 2028 AT · 4041 Linz Pen & Paper → [https://www.we20.de/events/linzspielt-2028-211]
+Juni 2028
+10.–18. Juni ZeltCON 2028 DE · 36358 Herbstein Pen & Paper → [https://www.we20.de/events/zeltcon-2028-212]
+August 2028
+9.–13. August 26. MIDGARD Breuberg-Con 2028 DE · Breuberg Pen & Paper → [https://www.we20.de/events/26-midgard-breuberg-con-2028-223]
+↑ Zur Auswahl [https://www.we20.de/events#con-calendar]
+2029 Mai [https://www.we20.de/events#monat-2029-05] Mai 2029
+26.5.–3.6. 2029 ZeltCON 2029 DE · 36358 Herbstein Pen & Paper → [https://www.we20.de/events/zeltcon-2029-213]
+↑ Zur Auswahl [https://www.we20.de/events#con-calendar]
+2030 Juni [https://www.we20.de/events#monat-2030-06] Juni 2030
+15.–23. Juni ZeltCON 2030 DE · 36358 Herbstein Pen & Paper → [https://www.we20.de/events/zeltcon-2030-214]
+↑ Zur Auswahl [https://www.we20.de/events#con-calendar]
+2031 Juni [https://www.we20.de/events#monat-2031-06] Juni 2031
+7.–15. Juni ZeltCON 2031 DE · 36358 Herbstein Pen & Paper → [https://www.we20.de/events/zeltcon-2031-215]
+↑ Zur Auswahl [https://www.we20.de/events#con-calendar]
+Deine erste Pen & Paper Convention
+Was ist eine Rollenspiel-Convention? Auf einer Convention, kurz Con, treffen sich Menschen zum gemeinsamen Spielen. Du kannst zum Beispiel für ein einzelnes Abenteuer an einem Tisch Platz nehmen. Manche Cons bieten zusätzlich Workshops, Lesungen oder Brettspiele an.
+Welche Conventions finden 2027 in meiner Nähe statt? Gib oben deinen Ort oder deine Postleitzahl ein und wähle einen Umkreis zwischen 25 und 150 km. In der Liste stehen die Termine nach ihrem Startmonat. Öffne eine Convention für Adresse, Veranstalter und Hinweise zur Anmeldung.
+Kann ich ohne Vorkenntnisse mitspielen? Such im Programm nach Einsteigerrunden oder Schnupperrunden. Frag die Spielleitung, ob sie die Regeln erklärt und Figuren mitbringt. Der Einstieg ins Pen and Paper [https://www.we20.de/pen-and-paper-einstieg] zeigt dir, wie eine Runde abläuft.
+Kann ich allein zu einer Con kommen? Für eine offene Spielrunde brauchst du keine eigene Gruppe. Frag am Infotisch nach freien Plätzen. Bei einem Treffen mit Einladung klärst du zuerst mit der Orga, ob du teilnehmen kannst.
+Wie melde ich mich für eine Spielrunde an? Prüfe, ob du vorab einen Platz buchen kannst oder dich vor Ort in eine Liste einträgst. Ein Eintrittsticket garantiert dir keinen Platz in einer bestimmten Runde. Eine öffentliche Zusage bei WE20 zeigt anderen, dass du kommen möchtest.
+Was sollte ich mitbringen? Pack dein Ticket, einen Stift, Papier und etwas zu trinken ein. Schau vor der Anreise nach, ob du Bargeld, eigene Würfel oder einen vorbereiteten Charakter brauchst. Bei Übernachtungen prüfst du am besten auch die Packliste der Orga.
+Was kostet der Eintritt? Manche Cons sind kostenlos. Andere bieten Tageskarten oder Wochenendtickets an. Bei längeren Treffen können Unterkunft und Verpflegung im Preis stecken. Prüfe vor dem Kauf die Leistungen und Preise auf der verlinkten Veranstalterseite.
+Spielrunde finden [https://www.we20.de/gruppe-finden] · Eine Runde anbieten [https://www.we20.de/pen-and-paper-spielleiten] · Fehlenden Termin melden [https://www.we20.de/events/event-melden]
+Ortsdaten für die Umkreissuche von GeoNames [https://www.geonames.org/] (CC BY 4.0 [https://creativecommons.org/licenses/by/4.0/]).
 [https://www.we20.de/] Alles für dein Pen and Paper: Spielrunden, Termine, Tools und Wissen aus der deutschsprachigen Rollenspielszene.
 WE20 Discord
 Jetzt beitreten [https://discord.gg/we21]
@@ -242,14 +139,14 @@ Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Spielen
 Spielrunden [https://www.we20.de/gruppe-finden]
-Mitspielersuche [https://www.we20.de/pen-and-paper-mitspieler-finden]
 Workshops [https://www.we20.de/workshops]
 Runde anbieten [https://www.we20.de/pen-and-paper-spielleiten]
 WE20 Orakel [https://www.we20.de/orakel]
 Want to Play [https://www.we20.de/want-to-play]
 Treffpunkte
-Discord-Server [https://www.we20.de/pen-and-paper-discord-server]
+Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
 Conventions [https://www.we20.de/events]
+Discord-Server [https://www.we20.de/pen-and-paper-discord-server]
 Foren [https://www.we20.de/foren]
 Lesestoff
 WE20 Blog [https://www.we20.de/blog]
@@ -263,7 +160,6 @@ Sprechstunde [https://www.we20.de/pen-and-paper-sprechstunde]
 Über WE20 [https://www.we20.de/ueber-uns]
 [https://discord.gg/we21] [https://bsky.app/profile/we20community.bsky.social] [https://www.facebook.com/people/WE20/61573737657126/] [https://www.instagram.com/we20_official/] [https://www.youtube.com/@WE20_official]
 &copy; WE20 Impressum [https://www.we20.de/impressum] Datenschutz [https://www.we20.de/datenschutz] Datenschutzeinstellungen [https://www.we20.de/datenschutz#matomo] Nutzungsbedingungen [https://www.we20.de/nutzungsbedingungen]
-i Hilfe Melden
 Hilfe
 Hilfe zur aktuellen Seite
 Kurze Orientierung zur aktuellen Seite.
