@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/inncon/
-ABGERUFEN: 2026-12-12T19:29:58.239Z
+ABGERUFEN: 2026-12-13T18:59:10.867Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/inncon/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 24
 Apr.
 24. April 2027
-Sa · in 133 Tagen
+Sa · in 132 Tagen
 Angekündigt · Datum ohne Gewähr
 Anreise [https://rollenspiel-kompass.de/conventions/inncon/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/inncon/#einordnung]

@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/octocon-rheine/
-ABGERUFEN: 2026-12-12T19:30:15.874Z
+ABGERUFEN: 2026-12-13T18:59:30.269Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/octocon-rheine/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 21
 Aug.
 21. August 2027
-Sa · in 252 Tagen
+Sa · in 251 Tagen
 Bestätigt
 Ticket-Shop ↗ [https://www.octocon.wuerfelwaechter.de/tickets]
 Anreise [https://rollenspiel-kompass.de/conventions/octocon-rheine/#anreise]
