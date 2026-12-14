@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events
-ABGERUFEN: 2026-12-13T18:58:43.923Z
+ABGERUFEN: 2026-12-14T20:42:30.042Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -34,16 +34,17 @@ Startseite [https://www.we20.de/]
 Conventions
 Pen & Paper Conventions 2027
 Finde Rollenspiel-Conventions in Deutschland, Österreich und der Schweiz. Wähle einen Monat oder suche nach Terminen in deiner Nähe.
-Alle 50 [https://www.we20.de/events] Deutschland 40 [https://www.we20.de/events/deutschland] Österreich 6 [https://www.we20.de/events/oesterreich] Schweiz 4 [https://www.we20.de/events/schweiz] Termine 2027 Bundesländer, Suche und Filter Bayern [https://www.we20.de/events/bayern] Nordrhein-Westfalen [https://www.we20.de/events/nordrhein-westfalen] Baden-Württemberg [https://www.we20.de/events/baden-wuerttemberg] Hessen [https://www.we20.de/events/hessen] Niedersachsen [https://www.we20.de/events/niedersachsen] Rheinland-Pfalz [https://www.we20.de/events/rheinland-pfalz] Kalender durchsuchen
+Alle 59 [https://www.we20.de/events] Deutschland 48 [https://www.we20.de/events/deutschland] Österreich 6 [https://www.we20.de/events/oesterreich] Schweiz 5 [https://www.we20.de/events/schweiz] Termine 2027 Bundesländer, Suche und Filter Bayern [https://www.we20.de/events/bayern] Nordrhein-Westfalen [https://www.we20.de/events/nordrhein-westfalen] Baden-Württemberg [https://www.we20.de/events/baden-wuerttemberg] Hessen [https://www.we20.de/events/hessen] Niedersachsen [https://www.we20.de/events/niedersachsen] Rheinland-Pfalz [https://www.we20.de/events/rheinland-pfalz] Kalender durchsuchen
 Umkreissuche
 Umkreis 25 km 50 km 75 km 100 km 150 km Suchen Pen & Paper Vor Ort Online LARP Workshops Lesungen Filter löschen
-50 Termine 2027 · 56 insgesamt + Convention melden [https://www.we20.de/events/event-melden]
-2027 (50) [https://www.we20.de/events#jahr-2027] 2028 (3) [https://www.we20.de/events#jahr-2028] 2029 (1) [https://www.we20.de/events#jahr-2029] 2030 (1) [https://www.we20.de/events#jahr-2030] 2031 (1) [https://www.we20.de/events#jahr-2031] Keine passenden Termine gefunden. Versuch es mit weniger Filtern oder im gesamten Kalender [https://www.we20.de/events].
+59 Termine 2027 · 65 insgesamt + Convention melden [https://www.we20.de/events/event-melden]
+2027 (59) [https://www.we20.de/events#jahr-2027] 2028 (3) [https://www.we20.de/events#jahr-2028] 2029 (1) [https://www.we20.de/events#jahr-2029] 2030 (1) [https://www.we20.de/events#jahr-2030] 2031 (1) [https://www.we20.de/events#jahr-2031] Keine passenden Termine gefunden. Versuch es mit weniger Filtern oder im gesamten Kalender [https://www.we20.de/events].
 2027 Januar [https://www.we20.de/events#monat-2027-01] Februar [https://www.we20.de/events#monat-2027-02] März [https://www.we20.de/events#monat-2027-03] April [https://www.we20.de/events#monat-2027-04] Mai [https://www.we20.de/events#monat-2027-05] Juni [https://www.we20.de/events#monat-2027-06] Juli [https://www.we20.de/events#monat-2027-07] August [https://www.we20.de/events#monat-2027-08] September [https://www.we20.de/events#monat-2027-09] Oktober [https://www.we20.de/events#monat-2027-10] November [https://www.we20.de/events#monat-2027-11] Januar 2027
 6.–10. Januar ForumsCon 2027 DE · Neustadt an der Weinstraße Pen & Paper → [https://www.we20.de/events/forumscon-2027-191]
 9.–10. Januar Weltenwanderer Convention 2027 DE · 79104 Freiburg im Breisgau Pen & Paper Workshops → [https://www.we20.de/events/weltenwanderer-convention-2027-130]
 Februar 2027
 6.–7. Februar BavariaCon 2027 DE · 82110 Germering Pen & Paper Workshops → [https://www.we20.de/events/bavariacon-2027-129]
+12.–14. Februar DeDeCo 2027 DE · 01067 Dresden Pen & Paper Workshops → [https://www.we20.de/events/dedeco-2027-246]
 12.–14. Februar Cave-Con 2027 DE · 63739 Aschaffenburg Pen & Paper → [https://www.we20.de/events/cave-con-2027-227]
 19.–21. Februar 21. MIDGARD WestCon 2027 DE · 53945 Blankenheim Pen & Paper Nur mit Einladung → [https://www.we20.de/events/midgard-westcon-2027-228]
 26.–28. Februar Adventure Convention 2027 DE · 22523 Hamburg Pen & Paper → [https://www.we20.de/events/adventure-convention-2027-229]
@@ -52,9 +53,12 @@ März 2027
 6.–7. März LinzSpielt! 2027 AT · 4041 Linz Pen & Paper → [https://www.we20.de/events/linzspielt-2027-192]
 12.–14. März HeinzCon 2027 DE · 65627 Elbtal-Waldmannshausen Pen & Paper → [https://www.we20.de/events/heinzcon-2027-193]
 12.–14. März Ludesco 2027 CH · La Chaux-de-Fonds Pen & Paper LARP → [https://www.we20.de/events/ludesco-2027-194]
+12.–14. März BalticCon 2027 DE · 23564 Lübeck Pen & Paper → [https://www.we20.de/events/balticcon-2027-247]
 13.–14. März Luzerner Spieltage 2027 CH · 6006 Luzern Pen & Paper → [https://www.we20.de/events/luzerner-spieltage-2027-195]
 13. März KinzigTALE 2027 DE · 36381 Schlüchtern Pen & Paper → [https://www.we20.de/events/kinzigtale-2027-231]
 13. März Mini-Gamesvention 2027 DE · 87439 Kempten (Allgäu) Pen & Paper → [https://www.we20.de/events/mini-gamesvention-2027-232]
+13. März Wir wollen doch nur spielen 2027 DE · 30625 Hannover Pen & Paper → [https://www.we20.de/events/wir-wollen-doch-nur-spielen-vol-8-2027-248]
+13.–14. März 16. Bremer Spiele-Tage 2027 DE · 28215 Bremen Pen & Paper → [https://www.we20.de/events/bremer-spiele-tage-2027-249]
 19.–21. März MIDGARD Odercon 2027 DE · 15890 Schlaubetal OT Bremsdorf Pen & Paper → [https://www.we20.de/events/midgard-odercon-2027-233]
 19.–21. März Namenlose Tage 38 2027 DE · Syke Pen & Paper → [https://www.we20.de/events/namenlose-tage-38-2027-196]
 20.–21. März Keks-Con X 2027 DE · 30165 Hannover Pen & Paper → [https://www.we20.de/events/keks-con-x-2027-234]
@@ -63,12 +67,14 @@ April 2027
 3.–4. April Fantasy-Con 2027 AT · 1170 Wien Pen & Paper LARP Lesungen → [https://www.we20.de/events/fantasy-con-2027-198]
 3. April Second ConTeck 2027 DE · 73230 Kirchheim unter Teck Pen & Paper → [https://www.we20.de/events/second-conteck-2027-199]
 9.–11. April Prinz Brin Konvent Frühjahr 2027 DE · 35460 Staufenberg Pen & Paper → [https://www.we20.de/events/prinz-brin-konvent-fruehjahr-2027-219]
+10.–11. April Altdorfer Brett- und Rollenspiel-Con 2027 DE · 67482 Altdorf (Pfalz) Pen & Paper → [https://www.we20.de/events/altdorfer-brett-und-rollenspiel-con-2027-250]
 21.–25. April Con der langen Schatten 2027 DE · Veitsweiler Pen & Paper → [https://www.we20.de/events/con-der-langen-schatten-2027-200]
 24. April InnCon 2027 AT · Innsbruck Pen & Paper → [https://www.we20.de/events/inncon-2027-220]
 30.4.–2.5. 2027 Poly-Games 2027 CH · 3960 Sierre Pen & Paper → [https://www.we20.de/events/poly-games-2027-201]
 Mai 2027
 1.–2. Mai LA-Play! 2027 DE · 84030 Ergolding Pen & Paper → [https://www.we20.de/events/la-play-2027-235]
 7.–8. Mai MarburgCon 2027 DE · 35096 Weimar (Lahn)-Niederweimar Pen & Paper Lesungen → [https://www.we20.de/events/marburgcon-2027-202]
+7.–9. Mai Wald & Würfel 2027 DE · 76307 Karlsbad Pen & Paper Workshops → [https://www.we20.de/events/wald-und-wuerfel-2027-251]
 8.–9. Mai HügelCon 2027 DE · 72070 Tübingen Pen & Paper → [https://www.we20.de/events/huegelcon-2027-203]
 14.–17. Mai Eternal Convention 2027 – Forgotten Cults DE · Bacharach Pen & Paper → [https://www.we20.de/events/eternal-convention-2027-forgotten-cults-204]
 22.–30. Mai ZeltCON 2027 DE · 36358 Herbstein Pen & Paper → [https://www.we20.de/events/zeltcon-2027-205]
@@ -80,6 +86,7 @@ Juni 2027
 5.–6. Juni OdenwaldCon 2027 DE · 64395 Brensbach Pen & Paper → [https://www.we20.de/events/odenwaldcon-2027-237]
 17.–20. Juni ZollernCon IV 2027 DE · 72393 Burladingen-Gauselfingen Pen & Paper → [https://www.we20.de/events/zollerncon-iv-119]
 18.–20. Juni Lindencon XXIV – Back to school! 2027 DE · Leipzig Pen & Paper → [https://www.we20.de/events/lindencon-xxiv-back-to-school-2027-207]
+18.–20. Juni Rollenspielbund Spielecamp 2027 DE · 36214 Nentershausen (Hessen) Pen & Paper → [https://www.we20.de/events/rollenspielbund-spielecamp-2027-252]
 Juli 2027
 3.–4. Juli Vegan Fantasy Fair 2027 DE · Völklingen-Geislautern Pen & Paper Workshops Lesungen → [https://www.we20.de/events/vegan-fantasy-fair-2027-208]
 3.–4. Juli Spielefest Wien 2027 AT · 1220 Wien Pen & Paper → [https://www.we20.de/events/spielefest-wien-2027-238]
@@ -99,6 +106,8 @@ Oktober 2027
 14.–17. Oktober Cauldron – The OSR Euro Con 2027 DE · 35119 Rosenthal (Hessen) Pen & Paper → [https://www.we20.de/events/cauldron-2027-243]
 16.–17. Oktober SaarCon 2027 DE · 66123 Saarbrücken Pen & Paper Workshops → [https://www.we20.de/events/saarcon-2027-244]
 November 2027
+5.–7. November SPIELWIESN 2027 DE · 86159 Augsburg Pen & Paper → [https://www.we20.de/events/spielwiesn-2027-253]
+12.–14. November La Grande Partie 2027 CH · 1400 Yverdon-les-Bains Pen & Paper → [https://www.we20.de/events/la-grande-partie-2027-254]
 13.–14. November DreieichCon 2027 DE · 63303 Dreieich Pen & Paper → [https://www.we20.de/events/dreieichcon-2027-245]
 ↑ Zur Auswahl [https://www.we20.de/events#con-calendar]
 2028 April [https://www.we20.de/events#monat-2028-04] Juni [https://www.we20.de/events#monat-2028-06] August [https://www.we20.de/events#monat-2028-08] April 2028
@@ -177,7 +186,7 @@ Website Art der Meldung Inhalt melden User melden Technisches Problem Sonstiges 
 Abbrechen Meldung senden
 ↑
 &times; Cookies und Webanalyse
-WE20 nutzt notwendige Cookies für den Betrieb der Website. Wenn du zustimmst, verwendet Matomo zusätzlich Analyse-Cookies, um Seitenaufrufe, Downloads und angeklickte externe Links auszuwerten. Dabei werden unter anderem deine IP-Adresse sowie Browser- und Gerätedaten an die WE20-Instanz mtmo.we20.de bei ALL-INKL übermittelt. Ohne Zustimmung startet die Analyse nicht.
+WE20 nutzt notwendige Cookies für den Betrieb der Website. Wenn du zustimmst, wertet Matomo mit Analyse-Cookies Seitenaufrufe, ausgewählte Klicks und Downloads, die Nutzung von Filtern und Werkzeugen sowie Schritte bei Registrierung und Rundenanmeldung aus. Bei Spielsystemen erfasst Matomo auch, welches Systemprofil, welche Publikationsseite oder welche Bibliografie du öffnest. Persönliche Nutzerprofile und Formulareingaben bleiben außen vor. Deine IP-Adresse sowie Browser- und Gerätedaten werden an die WE20-Instanz mtmo.we20.de bei ALL-INKL übermittelt. Ohne Zustimmung startet die Analyse nicht.
 Deine Entscheidung wird für 180 Tage in diesem Browser gespeichert. Du kannst sie jederzeit über „Datenschutzeinstellungen“ ändern. Externe Videos aktivierst du unabhängig davon direkt am jeweiligen Video.
 Ablehnen Akzeptieren Datenschutzerklärung [https://www.we20.de/datenschutz#matomo] Impressum [https://www.we20.de/impressum]
 Datenschutzeinstellungen [https://www.we20.de/datenschutz#matomo]
