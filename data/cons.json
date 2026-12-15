@@ -341,7 +341,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-11"
+    "checked_at": "2026-12-15"
   },
   {
     "slug": "heinzcon-2027",
@@ -844,7 +844,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-11"
+    "checked_at": "2026-12-15"
   },
   {
     "slug": "niederrheincon-2027",
@@ -1277,7 +1277,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-11"
+    "checked_at": "2026-12-15"
   },
   {
     "slug": "saarcon-2027",
@@ -1322,7 +1322,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-11"
+    "checked_at": "2026-12-15"
   },
   {
     "slug": "reu-con-2027",
@@ -1344,7 +1344,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-12"
+    "checked_at": "2026-12-15"
   },
   {
     "slug": "auryn-2027",
@@ -1720,5 +1720,185 @@
     "deadlines": [],
     "status": "bestätigt",
     "checked_at": "2026-11-19"
+  },
+  {
+    "slug": "dedeco-2027",
+    "name": "DeDeCo 2027",
+    "start_date": "2027-02-12",
+    "end_date": "2027-02-14",
+    "date_note": "laut Con-Verzeichnis (we20) 12.–14.02.2027",
+    "city": "Dresden",
+    "address": null,
+    "country": "DE",
+    "lat": 51.05,
+    "lon": 13.74,
+    "url": "https://www.we20.de/events/dedeco-2027-246",
+    "description": "Wochenend-Con in Dresden mit Pen-&-Paper-Runden und Workshops; Programm und Tickets folgen noch.",
+    "tags": [
+      "Rollenspiel"
+    ],
+    "price": null,
+    "lodging": null,
+    "deadlines": [],
+    "status": "angekündigt",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "slug": "balticcon-2027",
+    "name": "BalticCon 2027",
+    "start_date": "2027-03-12",
+    "end_date": "2027-03-14",
+    "date_note": "laut Con-Verzeichnis (we20) 12.–14.03.2027",
+    "city": "Lübeck",
+    "address": null,
+    "country": "DE",
+    "lat": 53.87,
+    "lon": 10.69,
+    "url": "https://www.we20.de/events/balticcon-2027-247",
+    "description": "Dreitägiges Rollenspiel-Wochenende in Lübeck; nähere Angaben zu Ort und Anmeldung stehen noch aus.",
+    "tags": [
+      "Rollenspiel"
+    ],
+    "price": null,
+    "lodging": null,
+    "deadlines": [],
+    "status": "angekündigt",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "slug": "wir-wollen-doch-nur-spielen-2027",
+    "name": "Wir wollen doch nur spielen Vol. 8",
+    "start_date": "2027-03-13",
+    "end_date": "2027-03-13",
+    "date_note": "laut Con-Verzeichnis (we20) 13.03.2027",
+    "city": "Hannover",
+    "address": null,
+    "country": "DE",
+    "lat": 52.38,
+    "lon": 9.8,
+    "url": "https://www.we20.de/events/wir-wollen-doch-nur-spielen-vol-8-2027-248",
+    "description": "Eintägiges Spieletreffen in Hannover, bei dem auch Pen-&-Paper-Tische angeboten werden.",
+    "tags": [
+      "Rollenspiel"
+    ],
+    "price": null,
+    "lodging": null,
+    "deadlines": [],
+    "status": "angekündigt",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "slug": "bremer-spiele-tage-2027",
+    "name": "16. Bremer Spiele-Tage",
+    "start_date": "2027-03-13",
+    "end_date": "2027-03-14",
+    "date_note": "laut Con-Verzeichnis (we20) 13.–14.03.2027",
+    "city": "Bremen",
+    "address": null,
+    "country": "DE",
+    "lat": 53.09,
+    "lon": 8.8,
+    "url": "https://www.we20.de/events/bremer-spiele-tage-2027-249",
+    "description": "Spiele-Wochenende in Bremen mit Rollenspielangebot neben anderen Spielformen.",
+    "tags": [
+      "Rollenspiel",
+      "Brettspiel"
+    ],
+    "price": null,
+    "lodging": null,
+    "deadlines": [],
+    "status": "angekündigt",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "slug": "altdorfer-con-2027",
+    "name": "Altdorfer Brett- und Rollenspiel-Con 2027",
+    "start_date": "2027-04-10",
+    "end_date": "2027-04-11",
+    "date_note": "laut Con-Verzeichnis (Rollenspiel-Kompass/we20) 10.–11.04.2027",
+    "city": "Altdorf (Pfalz)",
+    "address": null,
+    "country": "DE",
+    "lat": 49.29,
+    "lon": 8.22,
+    "url": "https://rollenspiel-kompass.de/conventions/altdorfer-brett-rollenspiel-con/",
+    "description": "Kleine Con in der Gäuhalle Altdorf mit Brett- und Rollenspielen bei freiem Eintritt; samstags nachmittags bis abends, sonntags ab Mittag.",
+    "tags": [
+      "Rollenspiel",
+      "Brettspiel"
+    ],
+    "price": "Eintritt frei",
+    "lodging": null,
+    "deadlines": [],
+    "status": "angekündigt",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "slug": "wald-und-wuerfel-2027",
+    "name": "Wald & Würfel 2027",
+    "start_date": "2027-05-07",
+    "end_date": "2027-05-09",
+    "date_note": "laut Con-Verzeichnis (we20) 07.–09.05.2027",
+    "city": "Karlsbad",
+    "address": null,
+    "country": "DE",
+    "lat": 48.91,
+    "lon": 8.5,
+    "url": "https://www.we20.de/events/wald-und-wuerfel-2027-251",
+    "description": "Pen-&-Paper-Wochenende in Karlsbad bei Karlsruhe mit Spielrunden und Workshops.",
+    "tags": [
+      "Rollenspiel"
+    ],
+    "price": null,
+    "lodging": null,
+    "deadlines": [],
+    "status": "angekündigt",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "slug": "rollenspielbund-spielecamp-2027",
+    "name": "Rollenspielbund Spielecamp 2027",
+    "start_date": "2027-06-18",
+    "end_date": "2027-06-20",
+    "date_note": "laut Con-Verzeichnis (we20) 18.–20.06.2027",
+    "city": "Nentershausen (Hessen)",
+    "address": null,
+    "country": "DE",
+    "lat": 51.02,
+    "lon": 9.94,
+    "url": "https://www.we20.de/events/rollenspielbund-spielecamp-2027-252",
+    "description": "Spielecamp des Rollenspielbunds in Nordhessen, ein Wochenende lang mit Pen-&-Paper-Runden.",
+    "tags": [
+      "Rollenspiel"
+    ],
+    "price": null,
+    "lodging": null,
+    "deadlines": [],
+    "status": "angekündigt",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "slug": "spielwiesn-2027",
+    "name": "SPIELWIESN 2027",
+    "start_date": "2027-11-05",
+    "end_date": "2027-11-07",
+    "date_note": "laut Con-Verzeichnis (we20) 05.–07.11.2027",
+    "city": "Augsburg",
+    "address": null,
+    "country": "DE",
+    "lat": 48.35,
+    "lon": 10.89,
+    "url": "https://www.we20.de/events/spielwiesn-2027-253",
+    "description": "Spielemesse in Augsburg, auf der auch Pen-&-Paper-Runden stattfinden.",
+    "tags": [
+      "Rollenspiel",
+      "Brettspiel",
+      "Messe"
+    ],
+    "price": null,
+    "lodging": null,
+    "deadlines": [],
+    "status": "angekündigt",
+    "checked_at": "2026-12-15"
   }
 ]
