@@ -1,5 +1,5 @@
 QUELLE: https://conservices.de/
-ABGERUFEN: 2026-12-14T20:43:24.827Z
+ABGERUFEN: 2026-12-16T00:16:07.522Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 [https://conservices.de/#]
@@ -16,7 +16,7 @@ Registrieren [https://conservices.de/register]
 Anmelden
 [https://conservices.de/login]
 Um Nachrichten von conservices.de zu erhalten, muss eure E-Mail-Adresse bestätigt sein!
-38
+39
 Conventions
 7.800+
 registrierte Benutzer

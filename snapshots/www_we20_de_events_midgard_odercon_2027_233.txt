@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events/midgard-odercon-2027-233
-ABGERUFEN: 2026-12-14T20:44:55.613Z
+ABGERUFEN: 2026-12-16T00:17:42.355Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events/midgard-odercon-2027-233#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -7,6 +7,7 @@ Spielrunden [https://www.we20.de/gruppe-finden]
 Pen and Paper
 [https://www.we20.de/events/midgard-odercon-2027-233#] Orientierung
 Einstieg in Pen and Paper [https://www.we20.de/pen-and-paper-einstieg]
+Pen and Paper für Kinder [https://www.we20.de/pen-and-paper-fuer-kinder]
 Spielleitungs-Tipps [https://www.we20.de/spielleiten]
 Runde anbieten [https://www.we20.de/pen-and-paper-spielleiten]
 Systeme [https://www.we20.de/pen-and-paper-systeme]
@@ -25,6 +26,7 @@ Foren [https://www.we20.de/foren]
 Lesestoff
 [https://www.we20.de/events/midgard-odercon-2027-233#] WE20 Blog [https://www.we20.de/blog]
 Blog Watcher [https://www.we20.de/blog-watch]
+Bücher fürs Spielleiten [https://www.we20.de/buecher-fuers-spielleiten]
 WE20
 [https://www.we20.de/events/midgard-odercon-2027-233#] Usersuche [https://www.we20.de/usersuche]
 Sprechstunde [https://www.we20.de/pen-and-paper-sprechstunde]
@@ -62,8 +64,8 @@ Entfernungen sind Richtwerte nach Ort oder PLZ. Ortsdaten von GeoNames [https://
 WE20 Discord
 Jetzt beitreten [https://discord.gg/we21]
 Entdecken
-Pen and Paper entdecken [https://www.we20.de/pen-and-paper-entdecken]
 Einstieg [https://www.we20.de/pen-and-paper-einstieg]
+Pen and Paper für Kinder [https://www.we20.de/pen-and-paper-fuer-kinder]
 Spielleitungs-Tipps [https://www.we20.de/spielleiten]
 Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
@@ -82,6 +84,7 @@ Foren [https://www.we20.de/foren]
 Lesestoff
 WE20 Blog [https://www.we20.de/blog]
 Blog-Watcher [https://www.we20.de/blog-watch]
+Bücher fürs Spielleiten [https://www.we20.de/buecher-fuers-spielleiten]
 Crowdfunding-Liste [https://www.we20.de/pen-and-paper-crowdfunding]
 Mitmachen
 Registrieren [https://www.we20.de/anmelden]
@@ -108,7 +111,7 @@ Website Art der Meldung Inhalt melden User melden Technisches Problem Sonstiges 
 Abbrechen Meldung senden
 ↑
 &times; Cookies und Webanalyse
-WE20 nutzt notwendige Cookies für den Betrieb der Website. Wenn du zustimmst, wertet Matomo mit Analyse-Cookies Seitenaufrufe, ausgewählte Klicks und Downloads, die Nutzung von Filtern und Werkzeugen sowie Schritte bei Registrierung und Rundenanmeldung aus. Bei Spielsystemen erfasst Matomo auch, welches Systemprofil, welche Publikationsseite oder welche Bibliografie du öffnest. Persönliche Nutzerprofile und Formulareingaben bleiben außen vor. Deine IP-Adresse sowie Browser- und Gerätedaten werden an die WE20-Instanz mtmo.we20.de bei ALL-INKL übermittelt. Ohne Zustimmung startet die Analyse nicht.
+WE20 nutzt notwendige Cookies für den Betrieb der Website. Wenn du zustimmst, wertet Matomo mit Analyse-Cookies Seitenaufrufe, ausgewählte Klicks und Downloads, die Nutzung von Filtern und Werkzeugen sowie Schritte bei Registrierung und Rundenanmeldung aus. Matomo erfasst dabei, welche öffentlichen Blogartikel, Lexikonseiten, Spielleiten-Themen, Systemprofile, Publikationsseiten und Bibliografien du öffnest. Persönliche Nutzerprofile und Formulareingaben bleiben außen vor. Deine IP-Adresse sowie Browser- und Gerätedaten werden an die WE20-Instanz mtmo.we20.de bei ALL-INKL übermittelt. Ohne Zustimmung startet die Analyse nicht.
 Deine Entscheidung wird für 180 Tage in diesem Browser gespeichert. Du kannst sie jederzeit über „Datenschutzeinstellungen“ ändern. Externe Videos aktivierst du unabhängig davon direkt am jeweiligen Video.
 Ablehnen Akzeptieren Datenschutzerklärung [https://www.we20.de/datenschutz#matomo] Impressum [https://www.we20.de/impressum]
 Datenschutzeinstellungen [https://www.we20.de/datenschutz#matomo]
