@@ -911,7 +911,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-13"
+    "checked_at": "2026-12-16"
   },
   {
     "slug": "sommercon-osnabrueck-2027",
@@ -977,7 +977,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-12"
+    "checked_at": "2026-12-16"
   },
   {
     "slug": "hamstercon-2027",
@@ -1021,7 +1021,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-12"
+    "checked_at": "2026-12-16"
   },
   {
     "slug": "aschentage-2027",
@@ -1138,7 +1138,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-12"
+    "checked_at": "2026-12-16"
   },
   {
     "slug": "traumcon-2027",
@@ -1366,7 +1366,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-12"
+    "checked_at": "2026-12-16"
   },
   {
     "slug": "wuerzburger-rollenspiel-tag-2027",
@@ -1681,7 +1681,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-13",
+    "checked_at": "2026-12-16",
     "slug": "pelmke-rollenspielabend-naechster",
     "name": "Der Rollenspielabend (Pelmke)",
     "start_date": null,
