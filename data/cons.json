@@ -34,7 +34,13 @@
       "Übernachtung"
     ],
     "status": "bestätigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-17",
+    "deadlines": [
+      {
+        "date": "2026-12-23",
+        "label": "Anmeldung von und zu Programmpunkten (Easy-Con)"
+      }
+    ]
   },
   {
     "slug": "spiel-doch-dortmund-2027",
@@ -160,7 +166,7 @@
     ],
     "status": "bestätigt",
     "date_note": null,
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-17"
   },
   {
     "slug": "spiel-essen-2027",
@@ -296,29 +302,30 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-17"
   },
   {
     "slug": "weltenwanderer-2027",
     "name": "Weltenwanderer Convention 2027",
     "start_date": "2027-01-09",
     "end_date": "2027-01-10",
-    "date_note": "laut Con-Verzeichnissen",
+    "date_note": "laut Con-Verzeichnissen (we20, rollenspiel-kompass) – Con-Seite ww-con.de noch nicht abgeglichen",
     "city": "Freiburg im Breisgau",
-    "address": null,
+    "address": "Jugendherberge Freiburg",
     "country": "DE",
-    "lat": 47.99,
-    "lon": 7.85,
-    "url": "https://rollenspiel-kompass.de/conventions/",
-    "description": "Kleine, von der Community getragene Con mit Spielrunden und Austausch.",
+    "lat": 47.991,
+    "lon": 7.894,
+    "url": "https://rollenspiel-kompass.de/conventions/weltenwanderer-con/",
+    "description": "Kleine, nicht-kommerzielle Community-Con in der Jugendherberge Freiburg mit Pen-&-Paper-Runden, Brettspielen und Workshops; zweite Ausgabe nach der Premiere Anfang 2026.",
     "tags": [
-      "Rollenspiel"
+      "Rollenspiel",
+      "Übernachtung"
     ],
-    "price": null,
-    "lodging": null,
+    "price": "Wochenende 15 € (Kinder 12 €, Support-Ticket 25 €)",
+    "lodging": "Zimmer direkt über die Jugendherberge buchbar",
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-17"
   },
   {
     "slug": "wintercon-osnabrueck-2027",
@@ -1116,7 +1123,7 @@
       }
     ],
     "status": "bestätigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-17"
   },
   {
     "slug": "displacercon-2027",
