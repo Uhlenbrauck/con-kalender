@@ -16,7 +16,7 @@
     ],
     "lodging": "vor Ort (Details auf der Con-Seite)",
     "status": "bestätigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-18"
   },
   {
     "slug": "silvestertreffen-2026-27",
@@ -60,7 +60,7 @@
     ],
     "status": "bestätigt",
     "date_note": null,
-    "checked_at": "2026-11-16",
+    "checked_at": "2026-12-18",
     "price": "Tageskarte VVK 13,50 €"
   },
   {
@@ -83,7 +83,7 @@
     ],
     "status": "bestätigt",
     "date_note": null,
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-18"
   },
   {
     "slug": "nordcon-2027",
@@ -105,7 +105,7 @@
     ],
     "status": "bestätigt",
     "date_note": null,
-    "checked_at": "2026-11-16",
+    "checked_at": "2026-12-18",
     "price": "nur Dauerkarten: 10 € (ermäßigt 5 €, Sonntag 5 €), nur bar",
     "lodging": "Übernachtung auf dem Gelände"
   },
@@ -126,7 +126,7 @@
     ],
     "status": "angekündigt",
     "date_note": "voraussichtlich – Regel: Wochenende eine Woche vor den NRW-Sommerferien (ab 19.07.2027)",
-    "checked_at": "2026-11-16",
+    "checked_at": "2026-12-18",
     "address": "IGS Bonn-Beuel, Siegburger Straße 321, 53229 Bonn"
   },
   {
