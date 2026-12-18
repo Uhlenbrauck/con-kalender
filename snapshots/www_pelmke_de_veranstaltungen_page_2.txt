@@ -1,5 +1,5 @@
 QUELLE: https://www.pelmke.de/veranstaltungen/page/2/
-ABGERUFEN: 2026-12-17T10:56:40.510Z
+ABGERUFEN: 2026-12-18T10:30:31.510Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.pelmke.de/veranstaltungen/page/2/#content]
@@ -83,8 +83,6 @@ Pelmke bei Insta [https://www.instagram.com/kulturzentrumpelmke/]
 Kino Babylon bei Insta [https://www.instagram.com/kinobabylon/]
 Home [https://www.pelmke.de/] // Veranstaltungen [https://www.pelmke.de/veranstaltungen/] // Seite 2
 Veranstaltungen
-Mi. 20.01.2027, 19:00 Uhr
-Ralf Stegner – „Gemeinsame Sicherheit heute“ (GEGEN DEN STROM) [https://www.pelmke.de/veranstaltungen/ralf-stegner-gemeinsame-sicherheit-heute-gegen-den-strom/]
 Fr. 22.01.2027, 19:30 Uhr
 Lilith-Kollektiv: Irgendwas mit Liebe [https://www.pelmke.de/veranstaltungen/lilith-kollektiv-irgendwas-mit-liebe/]
 Sa. 23.01.2027, 20:00 Uhr
@@ -116,15 +114,15 @@ Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-11/]
 Di. 20.04.2027, 19:00 Uhr
 Interaktiver Workshop – „Wer denkt, wenn die KI antwortet?“ (GEGEN DEN STROM) [https://www.pelmke.de/veranstaltungen/interaktiver-workshop-wer-denkt-wenn-die-ki-antwortet-gegen-den-strom/]
+Do. 22.04.2027, 19:00 Uhr
+Sundowner Collective – After Work Party
+freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-13/]
 Zurück [https://www.pelmke.de/veranstaltungen/] 2 Vor [https://www.pelmke.de/veranstaltungen/page/3/]
 Nächstes Event
-Do. 17.12., 20:00 Uhr
-Kneipenquiz – Demokratie am Tresen [https://www.pelmke.de/veranstaltungen/kneipenquiz-demokratie-am-tresen-4/]
-[https://www.pelmke.de/veranstaltungen/kneipenquiz-demokratie-am-tresen-4/]
+Fr. 18.12., 19:30 Uhr
+Erwin-Kostedde-Kickerturnier 2026 [https://www.pelmke.de/veranstaltungen/kickerturnier-2026/]
+[https://www.pelmke.de/veranstaltungen/kickerturnier-2026/]
 weitere Highlights
-Fr. 15.01.2027, 20:00 Uhr
-Poetry Slam – moderiert von Jan Schmidt [https://www.pelmke.de/veranstaltungen/poetry-slam-moderiert-von-jan-schmidt-2/]
-[https://www.pelmke.de/veranstaltungen/poetry-slam-moderiert-von-jan-schmidt-2/]
 Sa. 16.01.2027, 20:00 Uhr
 DAS GROßE LOS – Kneipenkonzert [https://www.pelmke.de/veranstaltungen/das-grosse-los-kneipenkonzert/]
 [https://www.pelmke.de/veranstaltungen/das-grosse-los-kneipenkonzert/]
@@ -137,6 +135,9 @@ Reset Pelmke [https://www.pelmke.de/veranstaltungen/reset-pelmke-23/]
 Mi. 20.01.2027, 19:00 Uhr
 Ralf Stegner – „Gemeinsame Sicherheit heute“ (GEGEN DEN STROM) [https://www.pelmke.de/veranstaltungen/ralf-stegner-gemeinsame-sicherheit-heute-gegen-den-strom/]
 [https://www.pelmke.de/veranstaltungen/ralf-stegner-gemeinsame-sicherheit-heute-gegen-den-strom/]
+Fr. 22.01.2027, 19:30 Uhr
+Lilith-Kollektiv: Irgendwas mit Liebe [https://www.pelmke.de/veranstaltungen/lilith-kollektiv-irgendwas-mit-liebe/]
+[https://www.pelmke.de/veranstaltungen/lilith-kollektiv-irgendwas-mit-liebe/]
 Toggle Navigation Impressum [https://www.pelmke.de/impressum/]
 Datenschutzerklärung [https://www.pelmke.de/datenschutzerklaerung/]
 Kino-Programm [https://www.pelmke.de/kino/kino-programm/]
