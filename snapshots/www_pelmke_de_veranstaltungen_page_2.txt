@@ -1,5 +1,5 @@
 QUELLE: https://www.pelmke.de/veranstaltungen/page/2/
-ABGERUFEN: 2026-12-18T10:30:31.510Z
+ABGERUFEN: 2026-12-19T10:00:25.470Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.pelmke.de/veranstaltungen/page/2/#content]
@@ -83,8 +83,6 @@ Pelmke bei Insta [https://www.instagram.com/kulturzentrumpelmke/]
 Kino Babylon bei Insta [https://www.instagram.com/kinobabylon/]
 Home [https://www.pelmke.de/] // Veranstaltungen [https://www.pelmke.de/veranstaltungen/] // Seite 2
 Veranstaltungen
-Fr. 22.01.2027, 19:30 Uhr
-Lilith-Kollektiv: Irgendwas mit Liebe [https://www.pelmke.de/veranstaltungen/lilith-kollektiv-irgendwas-mit-liebe/]
 Sa. 23.01.2027, 20:00 Uhr
 Bleib auf dem Teppich – Rap-Open-Mic in der Kneipe [https://www.pelmke.de/veranstaltungen/bleib-auf-dem-teppich-rap-open-mic-in-der-kneipe-7/]
 Do. 28.01.2027, 19:00 Uhr
@@ -109,6 +107,8 @@ Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-10/]
 Sa. 06.03.2027, 18:00 Uhr
 Nightflow Markt – Nachttrödel [https://www.pelmke.de/veranstaltungen/nightflow-markt-nachttroedel-5/]
+Sa. 20.03.2027, 19:00 Uhr
+Cult Club Concerts – Pelmke Edition [https://www.pelmke.de/veranstaltungen/cult-club-concerts-pelmke-edition/]
 Do. 25.03.2027, 19:00 Uhr
 Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-11/]
@@ -119,13 +119,10 @@ Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-13/]
 Zurück [https://www.pelmke.de/veranstaltungen/] 2 Vor [https://www.pelmke.de/veranstaltungen/page/3/]
 Nächstes Event
-Fr. 18.12., 19:30 Uhr
-Erwin-Kostedde-Kickerturnier 2026 [https://www.pelmke.de/veranstaltungen/kickerturnier-2026/]
-[https://www.pelmke.de/veranstaltungen/kickerturnier-2026/]
+Sa. 19.12., 19:30 Uhr
+Soul Invaders / Tuffi Slippers / Putrid Cave / Elon Merz [https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
+[https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
 weitere Highlights
-Sa. 16.01.2027, 20:00 Uhr
-DAS GROßE LOS – Kneipenkonzert [https://www.pelmke.de/veranstaltungen/das-grosse-los-kneipenkonzert/]
-[https://www.pelmke.de/veranstaltungen/das-grosse-los-kneipenkonzert/]
 So. 17.01.2027, 18:00 Uhr
 Mit »Pelmke kulinarisch« um die Welt – Winterküche [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-winterkueche/]
 [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-winterkueche/]
@@ -138,6 +135,9 @@ Ralf Stegner – „Gemeinsame Sicherheit heute“ (GEGEN DEN STROM) [https://ww
 Fr. 22.01.2027, 19:30 Uhr
 Lilith-Kollektiv: Irgendwas mit Liebe [https://www.pelmke.de/veranstaltungen/lilith-kollektiv-irgendwas-mit-liebe/]
 [https://www.pelmke.de/veranstaltungen/lilith-kollektiv-irgendwas-mit-liebe/]
+Sa. 23.01.2027, 20:00 Uhr
+Bleib auf dem Teppich – Rap-Open-Mic in der Kneipe [https://www.pelmke.de/veranstaltungen/bleib-auf-dem-teppich-rap-open-mic-in-der-kneipe-7/]
+[https://www.pelmke.de/veranstaltungen/bleib-auf-dem-teppich-rap-open-mic-in-der-kneipe-7/]
 Toggle Navigation Impressum [https://www.pelmke.de/impressum/]
 Datenschutzerklärung [https://www.pelmke.de/datenschutzerklaerung/]
 Kino-Programm [https://www.pelmke.de/kino/kino-programm/]

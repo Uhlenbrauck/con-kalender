@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events
-ABGERUFEN: 2026-12-18T10:28:41.852Z
+ABGERUFEN: 2026-12-19T09:58:01.258Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -35,8 +35,8 @@ Login [https://www.we20.de/login]
 Startseite [https://www.we20.de/]
 Conventions
 Pen & Paper Conventions 2027
-Finde Rollenspiel-Conventions in Deutschland, Österreich und der Schweiz. Wähle einen Monat oder suche nach Terminen in deiner Nähe.
-Alle 59 [https://www.we20.de/events] Deutschland 48 [https://www.we20.de/events/deutschland] Österreich 6 [https://www.we20.de/events/oesterreich] Schweiz 5 [https://www.we20.de/events/schweiz] Termine 2027 Bundesländer, Suche und Filter Bayern [https://www.we20.de/events/bayern] Nordrhein-Westfalen [https://www.we20.de/events/nordrhein-westfalen] Baden-Württemberg [https://www.we20.de/events/baden-wuerttemberg] Hessen [https://www.we20.de/events/hessen] Niedersachsen [https://www.we20.de/events/niedersachsen] Rheinland-Pfalz [https://www.we20.de/events/rheinland-pfalz] Kalender durchsuchen
+Alle 59 [https://www.we20.de/events] Deutschland 48 [https://www.we20.de/events/deutschland] Österreich 6 [https://www.we20.de/events/oesterreich] Schweiz 5 [https://www.we20.de/events/schweiz]
+Bundesländer, Suche und Filter Bayern [https://www.we20.de/events/bayern] Nordrhein-Westfalen [https://www.we20.de/events/nordrhein-westfalen] Baden-Württemberg [https://www.we20.de/events/baden-wuerttemberg] Hessen [https://www.we20.de/events/hessen] Niedersachsen [https://www.we20.de/events/niedersachsen] Rheinland-Pfalz [https://www.we20.de/events/rheinland-pfalz] Kalender durchsuchen
 Umkreissuche
 Umkreis 25 km 50 km 75 km 100 km 150 km Suchen Pen & Paper Vor Ort Online LARP Workshops Lesungen Filter löschen
 59 Termine 2027 · 65 insgesamt + Convention melden [https://www.we20.de/events/event-melden]
@@ -137,7 +137,7 @@ Wie melde ich mich für eine Spielrunde an? Prüfe, ob du vorab einen Platz buch
 Was sollte ich mitbringen? Pack dein Ticket, einen Stift, Papier und etwas zu trinken ein. Schau vor der Anreise nach, ob du Bargeld, eigene Würfel oder einen vorbereiteten Charakter brauchst. Bei Übernachtungen prüfst du am besten auch die Packliste der Orga.
 Was kostet der Eintritt? Manche Cons sind kostenlos. Andere bieten Tageskarten oder Wochenendtickets an. Bei längeren Treffen können Unterkunft und Verpflegung im Preis stecken. Prüfe vor dem Kauf die Leistungen und Preise auf der verlinkten Veranstalterseite.
 Spielrunde finden [https://www.we20.de/gruppe-finden] · Eine Runde anbieten [https://www.we20.de/pen-and-paper-spielleiten] · Fehlenden Termin melden [https://www.we20.de/events/event-melden]
-Ortsdaten für die Umkreissuche von GeoNames [https://www.geonames.org/] (CC BY 4.0 [https://creativecommons.org/licenses/by/4.0/]).
+Ortsdaten für die Umkreissuche von GeoNames [https://www.geonames.org/] (CC BY 4.0 [https://creativecommons.org/licenses/by/4.0/]). Titelbild · Fantasy tabletop role playing game at RopeCon 2019 [https://commons.wikimedia.org/wiki/File:Fantasy_tabletop_role_playing_game_at_RopeCon_2019.jpg] von JIP · Ausschnitt und Farbfilter von WE20 · Original und bearbeitetes Foto unter CC BY-SA 4.0 [https://creativecommons.org/licenses/by-sa/4.0/].
 [https://www.we20.de/] Alles für dein Pen and Paper: Spielrunden, Termine, Tools und Wissen aus der deutschsprachigen Rollenspielszene.
 WE20 Discord
 Jetzt beitreten [https://discord.gg/we21]

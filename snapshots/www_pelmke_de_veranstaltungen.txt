@@ -1,5 +1,5 @@
 QUELLE: https://www.pelmke.de/veranstaltungen/
-ABGERUFEN: 2026-12-18T10:30:29.981Z
+ABGERUFEN: 2026-12-19T10:00:23.887Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.pelmke.de/veranstaltungen/#content]
@@ -83,8 +83,6 @@ Pelmke bei Insta [https://www.instagram.com/kulturzentrumpelmke/]
 Kino Babylon bei Insta [https://www.instagram.com/kinobabylon/]
 Home [https://www.pelmke.de/] // Veranstaltungen
 Veranstaltungen
-Do. 17.12., 20:00 Uhr
-Kneipenquiz – Demokratie am Tresen [https://www.pelmke.de/veranstaltungen/kneipenquiz-demokratie-am-tresen-4/]
 Fr. 18.12., 19:30 Uhr
 Erwin-Kostedde-Kickerturnier 2026 [https://www.pelmke.de/veranstaltungen/kickerturnier-2026/]
 Sa. 19.12., 19:30 Uhr
@@ -114,15 +112,14 @@ Di. 19.01.2027, 19:30 Uhr
 Reset Pelmke [https://www.pelmke.de/veranstaltungen/reset-pelmke-23/]
 Mi. 20.01.2027, 19:00 Uhr
 Ralf Stegner – „Gemeinsame Sicherheit heute“ (GEGEN DEN STROM) [https://www.pelmke.de/veranstaltungen/ralf-stegner-gemeinsame-sicherheit-heute-gegen-den-strom/]
+Fr. 22.01.2027, 19:30 Uhr
+Lilith-Kollektiv: Irgendwas mit Liebe [https://www.pelmke.de/veranstaltungen/lilith-kollektiv-irgendwas-mit-liebe/]
 1 Vor [https://www.pelmke.de/veranstaltungen/page/2/]
 Nächstes Event
-Do. 17.12., 20:00 Uhr
-Kneipenquiz – Demokratie am Tresen [https://www.pelmke.de/veranstaltungen/kneipenquiz-demokratie-am-tresen-4/]
-[https://www.pelmke.de/veranstaltungen/kneipenquiz-demokratie-am-tresen-4/]
-weitere Highlights
 Fr. 18.12., 19:30 Uhr
 Erwin-Kostedde-Kickerturnier 2026 [https://www.pelmke.de/veranstaltungen/kickerturnier-2026/]
 [https://www.pelmke.de/veranstaltungen/kickerturnier-2026/]
+weitere Highlights
 Sa. 19.12., 19:30 Uhr
 Soul Invaders / Tuffi Slippers / Putrid Cave / Elon Merz [https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
 [https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
@@ -135,6 +132,9 @@ Release-Party des Stadtteilmagazins „Wehringhausen, wie geht’s dir?“ [http
 Mi. 23.12., 22:00 Uhr
 Blau unterm Baum [https://www.pelmke.de/veranstaltungen/blau-unterm-baum/]
 [https://www.pelmke.de/veranstaltungen/blau-unterm-baum/]
+So. 27.12., 15:00 Uhr
+Leselounge im Kinocafé [https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6/]
+[https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6/]
 Toggle Navigation Impressum [https://www.pelmke.de/impressum/]
 Datenschutzerklärung [https://www.pelmke.de/datenschutzerklaerung/]
 Kino-Programm [https://www.pelmke.de/kino/kino-programm/]
