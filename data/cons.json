@@ -371,7 +371,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-19"
   },
   {
     "slug": "namenlose-tage-38-2027",
@@ -393,7 +393,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-19"
   },
   {
     "slug": "dungeon-decks-drachenblut-2027",
@@ -412,55 +412,62 @@
       "Rollenspiel",
       "TCG"
     ],
-    "price": null,
-    "lodging": null,
-    "deadlines": [],
+    "price": "Tagesticket 15 € (Abendticket ab 20 Uhr 6 €, Kinder bis 12 frei)",
+    "lodging": "keine Übernachtung vor Ort",
+    "deadlines": [
+      {
+        "date": "2027-03-13",
+        "label": "Rundenanmeldung öffnet (Conservices)"
+      }
+    ],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-19"
   },
   {
     "slug": "second-conteck-2027",
     "name": "Second ConTeck 2027",
     "start_date": "2027-04-03",
     "end_date": "2027-04-03",
-    "date_note": "laut Con-Verzeichnis we20",
+    "date_note": "laut Con-Verzeichnissen (we20, rollenspiel-kompass)",
     "city": "Kirchheim unter Teck",
     "address": null,
     "country": "DE",
     "lat": 48.65,
     "lon": 9.45,
     "url": "https://www.we20.de/events",
-    "description": "Eintägige Pen-&-Paper-Con.",
+    "description": "Eintägiger Brett- und Rollenspieltag des RSCT im Mehrgenerationenhaus Linde; Runden werden spontan vor Ort verteilt.",
     "tags": [
       "Rollenspiel"
     ],
-    "price": null,
+    "price": "Eintritt frei (Stand 2026)",
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-19"
   },
   {
     "slug": "prinz-brin-fruehjahr-2027",
     "name": "Prinz Brin Konvent Frühjahr 2027",
     "start_date": "2027-04-09",
     "end_date": "2027-04-11",
-    "date_note": "laut Con-Verzeichnis we20",
+    "date_note": "laut Con-Verzeichnissen (we20, rollenspiel-kompass)",
     "city": "Staufenberg (Hessen)",
     "address": null,
     "country": "DE",
     "lat": 50.66,
     "lon": 8.73,
     "url": "https://www.we20.de/events",
-    "description": "Wochenend-Con mit Pen-&-Paper-Spielrunden.",
+    "description": "Pauschal-Con im Burghotel Staufenberg nur für DSA 5, mit vorab eingeteilten Runden sowie Übernachtung und Vollverpflegung im Paket.",
     "tags": [
-      "Rollenspiel"
+      "Rollenspiel",
+      "DSA",
+      "Übernachtung"
     ],
     "price": null,
-    "lodging": null,
+    "lodging": "zwei Nächte im Burghotel inklusive",
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-19"
   },
   {
     "slug": "con-der-langen-schatten-2027",
