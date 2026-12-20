@@ -145,7 +145,7 @@
     ],
     "status": "bestätigt",
     "date_note": null,
-    "checked_at": "2026-11-16",
+    "checked_at": "2026-12-20",
     "lodging": "Keine Übernachtung auf dem Gelände (2026); Jugendherberge in der Nähe, Bettenbörse im Discord"
   },
   {
@@ -187,7 +187,7 @@
     ],
     "price": "Tagestickets, Vorverkauf online",
     "status": "bestätigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-20"
   },
   {
     "slug": "dreieichcon-2027",
@@ -205,8 +205,8 @@
       "Verlage"
     ],
     "status": "angekündigt",
-    "date_note": "laut Con-Verzeichnis rollenspiel-kompass – noch nicht auf der Con-Seite",
-    "checked_at": "2026-11-16",
+    "date_note": "laut Con-Verzeichnissen (rollenspiel-kompass, we20) – Con-Seite war nicht erreichbar",
+    "checked_at": "2026-12-20",
     "address": "Bürgerhaus Dreieich-Sprendlingen, Fichtestraße 50, 63303 Dreieich",
     "lodging": "Keine Übernachtung auf dem Con-Gelände",
     "deadlines": []
@@ -474,7 +474,7 @@
     "name": "Con der langen Schatten 2027",
     "start_date": "2027-04-21",
     "end_date": "2027-04-25",
-    "date_note": "laut Con-Verzeichnis we20",
+    "date_note": "laut Con-Verzeichnissen (we20, rollenspiel-kompass)",
     "city": "Veitsweiler",
     "address": null,
     "country": "DE",
@@ -490,14 +490,14 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-20"
   },
   {
     "slug": "marburgcon-2027",
     "name": "MarburgCon 2027",
     "start_date": "2027-05-07",
     "end_date": "2027-05-08",
-    "date_note": "laut Con-Verzeichnis we20",
+    "date_note": "laut Con-Verzeichnis we20 (7.–8. Mai); rollenspiel-kompass nennt nur Sa, 8. Mai",
     "city": "Weimar (Lahn)-Niederweimar",
     "address": null,
     "country": "DE",
@@ -512,7 +512,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-20"
   },
   {
     "slug": "huegelcon-2027",
