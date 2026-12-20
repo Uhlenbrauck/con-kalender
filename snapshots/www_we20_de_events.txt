@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events
-ABGERUFEN: 2026-12-19T09:58:01.258Z
+ABGERUFEN: 2026-12-20T10:01:45.726Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -13,8 +13,9 @@ Runde anbieten [https://www.we20.de/pen-and-paper-spielleiten]
 Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Tools
+Gefühle von A bis Z [https://www.we20.de/emotionen]
 Want To Play [https://www.we20.de/want-to-play]
-WE20 Orakel [https://www.we20.de/orakel]
+WE20 Orakel (Kalender) [https://www.we20.de/orakel]
 Szene & Kaufen
 Crowdfunding-Liste [https://www.we20.de/pen-and-paper-crowdfunding]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
@@ -138,7 +139,8 @@ Was sollte ich mitbringen? Pack dein Ticket, einen Stift, Papier und etwas zu tr
 Was kostet der Eintritt? Manche Cons sind kostenlos. Andere bieten Tageskarten oder Wochenendtickets an. Bei längeren Treffen können Unterkunft und Verpflegung im Preis stecken. Prüfe vor dem Kauf die Leistungen und Preise auf der verlinkten Veranstalterseite.
 Spielrunde finden [https://www.we20.de/gruppe-finden] · Eine Runde anbieten [https://www.we20.de/pen-and-paper-spielleiten] · Fehlenden Termin melden [https://www.we20.de/events/event-melden]
 Ortsdaten für die Umkreissuche von GeoNames [https://www.geonames.org/] (CC BY 4.0 [https://creativecommons.org/licenses/by/4.0/]). Titelbild · Fantasy tabletop role playing game at RopeCon 2019 [https://commons.wikimedia.org/wiki/File:Fantasy_tabletop_role_playing_game_at_RopeCon_2019.jpg] von JIP · Ausschnitt und Farbfilter von WE20 · Original und bearbeitetes Foto unter CC BY-SA 4.0 [https://creativecommons.org/licenses/by-sa/4.0/].
-[https://www.we20.de/] Alles für dein Pen and Paper: Spielrunden, Termine, Tools und Wissen aus der deutschsprachigen Rollenspielszene.
+[https://www.we20.de/] Ich bin Paul. WE20 ist meine Spielwiese für Pen and Paper. Du kannst sie gerne mitbenutzen.
+Auf Instagram [https://www.instagram.com/we20_official/] und Facebook [https://www.facebook.com/people/WE20/61573737657126/] teile ich Spielideen und Geschichten vom Spieltisch.
 WE20 Discord
 Jetzt beitreten [https://discord.gg/we21]
 Entdecken
@@ -147,6 +149,7 @@ Pen and Paper für Kinder [https://www.we20.de/pen-and-paper-fuer-kinder]
 Spielleitungs-Tipps [https://www.we20.de/spielleiten]
 Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
+Gefühle von A bis Z [https://www.we20.de/emotionen]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Spielen
 Spielrunden [https://www.we20.de/gruppe-finden]

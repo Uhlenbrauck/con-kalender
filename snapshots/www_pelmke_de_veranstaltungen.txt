@@ -1,5 +1,5 @@
 QUELLE: https://www.pelmke.de/veranstaltungen/
-ABGERUFEN: 2026-12-19T10:00:23.887Z
+ABGERUFEN: 2026-12-20T10:03:35.974Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.pelmke.de/veranstaltungen/#content]
@@ -83,8 +83,6 @@ Pelmke bei Insta [https://www.instagram.com/kulturzentrumpelmke/]
 Kino Babylon bei Insta [https://www.instagram.com/kinobabylon/]
 Home [https://www.pelmke.de/] // Veranstaltungen
 Veranstaltungen
-Fr. 18.12., 19:30 Uhr
-Erwin-Kostedde-Kickerturnier 2026 [https://www.pelmke.de/veranstaltungen/kickerturnier-2026/]
 Sa. 19.12., 19:30 Uhr
 Soul Invaders / Tuffi Slippers / Putrid Cave / Elon Merz [https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
 So. 20.12., 18:00 Uhr
@@ -114,15 +112,14 @@ Mi. 20.01.2027, 19:00 Uhr
 Ralf Stegner – „Gemeinsame Sicherheit heute“ (GEGEN DEN STROM) [https://www.pelmke.de/veranstaltungen/ralf-stegner-gemeinsame-sicherheit-heute-gegen-den-strom/]
 Fr. 22.01.2027, 19:30 Uhr
 Lilith-Kollektiv: Irgendwas mit Liebe [https://www.pelmke.de/veranstaltungen/lilith-kollektiv-irgendwas-mit-liebe/]
+Sa. 23.01.2027, 20:00 Uhr
+Bleib auf dem Teppich – Rap-Open-Mic in der Kneipe [https://www.pelmke.de/veranstaltungen/bleib-auf-dem-teppich-rap-open-mic-in-der-kneipe-7/]
 1 Vor [https://www.pelmke.de/veranstaltungen/page/2/]
 Nächstes Event
-Fr. 18.12., 19:30 Uhr
-Erwin-Kostedde-Kickerturnier 2026 [https://www.pelmke.de/veranstaltungen/kickerturnier-2026/]
-[https://www.pelmke.de/veranstaltungen/kickerturnier-2026/]
-weitere Highlights
 Sa. 19.12., 19:30 Uhr
 Soul Invaders / Tuffi Slippers / Putrid Cave / Elon Merz [https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
 [https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
+weitere Highlights
 So. 20.12., 18:00 Uhr
 Mit »Pelmke kulinarisch« um die Welt – Ägypten [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/]
 [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/]
@@ -135,6 +132,9 @@ Blau unterm Baum [https://www.pelmke.de/veranstaltungen/blau-unterm-baum/]
 So. 27.12., 15:00 Uhr
 Leselounge im Kinocafé [https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6/]
 [https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6/]
+Mo. 28.12., 19:30 Uhr
+DRECKSACK – musikalische Lesung mit Damian Copp & Sven Söhnchen [https://www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-copp-sven-soehnchen/]
+[https://www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-copp-sven-soehnchen/]
 Toggle Navigation Impressum [https://www.pelmke.de/impressum/]
 Datenschutzerklärung [https://www.pelmke.de/datenschutzerklaerung/]
 Kino-Programm [https://www.pelmke.de/kino/kino-programm/]

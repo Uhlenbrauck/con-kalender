@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events/main-spiele-con-2027-240
-ABGERUFEN: 2026-12-19T10:01:13.743Z
+ABGERUFEN: 2026-12-20T10:04:17.105Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events/main-spiele-con-2027-240#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -13,8 +13,9 @@ Runde anbieten [https://www.we20.de/pen-and-paper-spielleiten]
 Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Tools
+Gefühle von A bis Z [https://www.we20.de/emotionen]
 Want To Play [https://www.we20.de/want-to-play]
-WE20 Orakel [https://www.we20.de/orakel]
+WE20 Orakel (Kalender) [https://www.we20.de/orakel]
 Szene & Kaufen
 Crowdfunding-Liste [https://www.we20.de/pen-and-paper-crowdfunding]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
@@ -65,7 +66,8 @@ MIDGARD KlosterCon 2027 [https://www.we20.de/events/midgard-klostercon-2027-239]
 Gamesvention 2027 [https://www.we20.de/events/gamesvention-2027-210] 17.–19. September 2027 · Kempten (Allgäu)
 Entfernungen sind Richtwerte nach Ort oder PLZ. Ortsdaten von GeoNames [https://www.geonames.org/] (CC BY 4.0 [https://creativecommons.org/licenses/by/4.0/]).
 ← Main Spiele Con 2026 · 26. September 2026 [https://www.we20.de/events/main-spiele-con-2026-66]
-[https://www.we20.de/] Alles für dein Pen and Paper: Spielrunden, Termine, Tools und Wissen aus der deutschsprachigen Rollenspielszene.
+[https://www.we20.de/] Ich bin Paul. WE20 ist meine Spielwiese für Pen and Paper. Du kannst sie gerne mitbenutzen.
+Auf Instagram [https://www.instagram.com/we20_official/] und Facebook [https://www.facebook.com/people/WE20/61573737657126/] teile ich Spielideen und Geschichten vom Spieltisch.
 WE20 Discord
 Jetzt beitreten [https://discord.gg/we21]
 Entdecken
@@ -74,6 +76,7 @@ Pen and Paper für Kinder [https://www.we20.de/pen-and-paper-fuer-kinder]
 Spielleitungs-Tipps [https://www.we20.de/spielleiten]
 Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
+Gefühle von A bis Z [https://www.we20.de/emotionen]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Spielen
 Spielrunden [https://www.we20.de/gruppe-finden]

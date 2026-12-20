@@ -1,5 +1,5 @@
 QUELLE: https://www.pelmke.de/veranstaltungen/page/2/
-ABGERUFEN: 2026-12-19T10:00:25.470Z
+ABGERUFEN: 2026-12-20T10:03:37.432Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.pelmke.de/veranstaltungen/page/2/#content]
@@ -83,8 +83,6 @@ Pelmke bei Insta [https://www.instagram.com/kulturzentrumpelmke/]
 Kino Babylon bei Insta [https://www.instagram.com/kinobabylon/]
 Home [https://www.pelmke.de/] // Veranstaltungen [https://www.pelmke.de/veranstaltungen/] // Seite 2
 Veranstaltungen
-Sa. 23.01.2027, 20:00 Uhr
-Bleib auf dem Teppich – Rap-Open-Mic in der Kneipe [https://www.pelmke.de/veranstaltungen/bleib-auf-dem-teppich-rap-open-mic-in-der-kneipe-7/]
 Do. 28.01.2027, 19:00 Uhr
 Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-6/]
@@ -117,15 +115,15 @@ Interaktiver Workshop – „Wer denkt, wenn die KI antwortet?“ (GEGEN DEN STR
 Do. 22.04.2027, 19:00 Uhr
 Sundowner Collective – After Work Party
 freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-13/]
+Do. 20.05.2027, 19:00 Uhr
+Sundowner Collective – After Work Party
+freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-14/]
 Zurück [https://www.pelmke.de/veranstaltungen/] 2 Vor [https://www.pelmke.de/veranstaltungen/page/3/]
 Nächstes Event
-Sa. 19.12., 19:30 Uhr
-Soul Invaders / Tuffi Slippers / Putrid Cave / Elon Merz [https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
-[https://www.pelmke.de/veranstaltungen/soul-invaders-tuffi-slippers-the-mad-moiselles-putrid-cave/]
+So. 20.12., 18:00 Uhr
+Mit »Pelmke kulinarisch« um die Welt – Ägypten [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/]
+[https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-aegypten/]
 weitere Highlights
-So. 17.01.2027, 18:00 Uhr
-Mit »Pelmke kulinarisch« um die Welt – Winterküche [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-winterkueche/]
-[https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-winterkueche/]
 Di. 19.01.2027, 19:30 Uhr
 Reset Pelmke [https://www.pelmke.de/veranstaltungen/reset-pelmke-23/]
 [https://www.pelmke.de/veranstaltungen/reset-pelmke-23/]
@@ -138,6 +136,10 @@ Lilith-Kollektiv: Irgendwas mit Liebe [https://www.pelmke.de/veranstaltungen/lil
 Sa. 23.01.2027, 20:00 Uhr
 Bleib auf dem Teppich – Rap-Open-Mic in der Kneipe [https://www.pelmke.de/veranstaltungen/bleib-auf-dem-teppich-rap-open-mic-in-der-kneipe-7/]
 [https://www.pelmke.de/veranstaltungen/bleib-auf-dem-teppich-rap-open-mic-in-der-kneipe-7/]
+Do. 28.01.2027, 19:00 Uhr
+Sundowner Collective – After Work Party
+freestyling w/ inagee [https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-6/]
+[https://www.pelmke.de/veranstaltungen/sundowner-collective-after-work-party-freestyling-w-inagee-6/]
 Toggle Navigation Impressum [https://www.pelmke.de/impressum/]
 Datenschutzerklärung [https://www.pelmke.de/datenschutzerklaerung/]
 Kino-Programm [https://www.pelmke.de/kino/kino-programm/]
