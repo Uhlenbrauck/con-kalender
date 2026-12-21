@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/conteck/
-ABGERUFEN: 2026-12-20T10:02:02.111Z
+ABGERUFEN: 2026-12-21T11:42:11.036Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/conteck/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 3
 Apr.
 3. April 2027
-Sa · in 104 Tagen
+Sa · in 103 Tagen
 Bestätigt
 Anreise [https://rollenspiel-kompass.de/conventions/conteck/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/conteck/#einordnung]

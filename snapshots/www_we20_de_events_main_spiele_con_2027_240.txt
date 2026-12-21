@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events/main-spiele-con-2027-240
-ABGERUFEN: 2026-12-20T10:04:17.105Z
+ABGERUFEN: 2026-12-21T11:44:31.559Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events/main-spiele-con-2027-240#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -14,6 +14,8 @@ Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Tools
 Gefühle von A bis Z [https://www.we20.de/emotionen]
+Bestiarium [https://www.we20.de/bestiarium]
+Mythologie [https://www.we20.de/mythologie]
 Want To Play [https://www.we20.de/want-to-play]
 WE20 Orakel (Kalender) [https://www.we20.de/orakel]
 Szene & Kaufen
@@ -57,13 +59,13 @@ Spielrunden auf WE20
 Bisher hat hier niemand eine Runde für diese Convention veröffentlicht. Schau auch ins Programm der Veranstalter.
 So bietest du eine Runde an [https://www.we20.de/pen-and-paper-spielleiten] Alle Spielrunden finden [https://www.we20.de/gruppe-finden]
 Im Umkreis von 100 km
+40. Erlanger Spieletage 2027 [https://www.we20.de/events/40-erlanger-spieletage-2027-256] 30.–31. Januar 2027 · Erlangen
 Cave-Con 2027 [https://www.we20.de/events/cave-con-2027-227] 12.–14. Februar 2027 · Aschaffenburg
 Würzburger Rollenspiel Tag 2027 [https://www.we20.de/events/wuerzburger-rollenspiel-tag-2027-230] 27. Februar 2027 · Würzburg
-KinzigTALE 2027 [https://www.we20.de/events/kinzigtale-2027-231] 13. März 2027 · Schlüchtern
 Weitere Cons im September 2027
 MIDGARD KlosterCon 2027 [https://www.we20.de/events/midgard-klostercon-2027-239] 3.–5. September 2027 · Ruhpolding
 17. MIDGARD NordlichtCon 2027 [https://www.we20.de/events/midgard-nordlichtcon-2027-241] 8.–12. September 2027 · Schnega
-Gamesvention 2027 [https://www.we20.de/events/gamesvention-2027-210] 17.–19. September 2027 · Kempten (Allgäu)
+TempleCon 2027 [https://www.we20.de/events/templecon-2027-266] 10.–12. September 2027 · Wettenberg
 Entfernungen sind Richtwerte nach Ort oder PLZ. Ortsdaten von GeoNames [https://www.geonames.org/] (CC BY 4.0 [https://creativecommons.org/licenses/by/4.0/]).
 ← Main Spiele Con 2026 · 26. September 2026 [https://www.we20.de/events/main-spiele-con-2026-66]
 [https://www.we20.de/] Ich bin Paul. WE20 ist meine Spielwiese für Pen and Paper. Du kannst sie gerne mitbenutzen.
@@ -77,6 +79,8 @@ Spielleitungs-Tipps [https://www.we20.de/spielleiten]
 Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Gefühle von A bis Z [https://www.we20.de/emotionen]
+Bestiarium [https://www.we20.de/bestiarium]
+Mythologie [https://www.we20.de/mythologie]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Spielen
 Spielrunden [https://www.we20.de/gruppe-finden]

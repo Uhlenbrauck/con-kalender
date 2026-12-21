@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events/wald-und-wuerfel-2027-251
-ABGERUFEN: 2026-12-20T10:05:24.462Z
+ABGERUFEN: 2026-12-21T11:45:37.387Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events/wald-und-wuerfel-2027-251#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -14,6 +14,8 @@ Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Tools
 Gefühle von A bis Z [https://www.we20.de/emotionen]
+Bestiarium [https://www.we20.de/bestiarium]
+Mythologie [https://www.we20.de/mythologie]
 Want To Play [https://www.we20.de/want-to-play]
 WE20 Orakel (Kalender) [https://www.we20.de/orakel]
 Szene & Kaufen
@@ -38,14 +40,16 @@ Conventions [https://www.we20.de/events]
 Wald & Würfel 2027
 Wald & Würfel 2027
 7.–9. Mai 2027 · Karlsbad
-Beginn am 07.05. um 12:00 Uhr, Ende am 09.05. um 17:00 Uhr
+Beginn am 07.05. um 13:00 Uhr, Ende am 09.05. um 17:00 Uhr
 Pen & Paper Workshops Vor Ort
 Adresse
 Berghalle Spielberg
 Hinter der Kirche 2
 76307 Karlsbad
+Veranstalterlinks
+Webseite : www.brettspielsuchties.de [https://www.brettspielsuchties.de/waldundwuerfel/]
 Dein Besuch
-Öffnungszeiten Freitag ab 12 Uhr und Samstag ab 9 Uhr kannst du jeweils bis 1 Uhr nachts spielen. Am Sonntag ist von 9 bis 17 Uhr geöffnet. Eintritt Die BrettspielSuchties bieten 2027 nur Tageskarten an. Die Preise beginnen bei 10 €. Programm Im Obergeschoss der Berghalle findest du kurze Rollenspielrunden zum Ausprobieren und Workshops.
+Öffnungszeiten Freitag ab 13 Uhr und Samstag ab 9 Uhr kannst du jeweils bis 1 Uhr nachts spielen. Am Sonntag ist von 9 bis 17 Uhr geöffnet. Eintritt Es gibt nur Tageskarten. Ab 12 Jahren zahlst du am Freitag 15 €, am Samstag 20 € und am Sonntag 10 €. Kinder von 8 bis 11 Jahren zahlen die Hälfte, jüngere Kinder haben freien Eintritt. Anmeldung Die Orga hat den Vorverkauf vorübergehend pausiert. Prüfe vor der Anreise den aktuellen Stand auf der Ticketseite. Programm Im Obergeschoss der Berghalle findest du kurze Rollenspielrunden zum Ausprobieren und Workshops. Weitere Angaben der Veranstalter [https://www.brettspielsuchties.de/event/waldwuerfel-2027/]
 Auf WE20
 Einloggen [https://www.we20.de/login], um der Convention zu folgen oder deine Teilnahme anzukündigen.
 Weitere Conventions
@@ -73,6 +77,8 @@ Spielleitungs-Tipps [https://www.we20.de/spielleiten]
 Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Gefühle von A bis Z [https://www.we20.de/emotionen]
+Bestiarium [https://www.we20.de/bestiarium]
+Mythologie [https://www.we20.de/mythologie]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Spielen
 Spielrunden [https://www.we20.de/gruppe-finden]

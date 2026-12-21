@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events/cauldron-2027-243
-ABGERUFEN: 2026-12-20T10:04:18.657Z
+ABGERUFEN: 2026-12-21T11:44:33.086Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events/cauldron-2027-243#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -14,6 +14,8 @@ Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Tools
 Gefühle von A bis Z [https://www.we20.de/emotionen]
+Bestiarium [https://www.we20.de/bestiarium]
+Mythologie [https://www.we20.de/mythologie]
 Want To Play [https://www.we20.de/want-to-play]
 WE20 Orakel (Kalender) [https://www.we20.de/orakel]
 Szene & Kaufen
@@ -73,6 +75,8 @@ Spielleitungs-Tipps [https://www.we20.de/spielleiten]
 Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Gefühle von A bis Z [https://www.we20.de/emotionen]
+Bestiarium [https://www.we20.de/bestiarium]
+Mythologie [https://www.we20.de/mythologie]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Spielen
 Spielrunden [https://www.we20.de/gruppe-finden]
