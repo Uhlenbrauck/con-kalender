@@ -542,23 +542,28 @@
     "name": "Eternal Convention 2027 – Forgotten Cults",
     "start_date": "2027-05-14",
     "end_date": "2027-05-17",
-    "date_note": "laut Con-Verzeichnis we20",
+    "date_note": "laut Con-Verzeichnissen (we20, Rollenspiel-Kompass)",
     "city": "Bacharach",
-    "address": null,
+    "address": "Jugendherberge Burg Stahleck, Bacharach",
     "country": "DE",
     "lat": 50.06,
     "lon": 7.77,
-    "url": "https://www.we20.de/events",
-    "description": "Mehrtägige Pen-&-Paper-Con am Mittelrhein.",
+    "url": "https://eternal-con.de/de/home",
+    "description": "Viertägige Pen-&-Paper-Con über Pfingsten auf Burg Stahleck am Mittelrhein, 2027 unter dem Motto „Forgotten Cults“.",
     "tags": [
       "Rollenspiel",
       "Übernachtung"
     ],
     "price": null,
-    "lodging": null,
-    "deadlines": [],
+    "lodging": "Jugendherberge Burg Stahleck",
+    "deadlines": [
+      {
+        "date": "2027-01-01",
+        "label": "Anmeldung öffnet (laut Rollenspiel-Kompass)"
+      }
+    ],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-21"
   },
   {
     "slug": "zeltcon-2027",
@@ -623,11 +628,11 @@
       "Rollenspiel",
       "Übernachtung"
     ],
-    "price": null,
-    "lodging": "Jugendherberge, Vollverpflegung",
+    "price": "Mehrbettzimmer 155 € p. P. (2 Nächte), Tagesgäste 50 €",
+    "lodging": "Jugendherberge, Vollverpflegung; Ein- und Zweibettzimmer ausgebucht, Mehrbettzimmer noch offen",
     "deadlines": [],
     "status": "bestätigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-21"
   },
   {
     "slug": "zollerncon-iv-2027",
@@ -818,16 +823,16 @@
   },
   {
     "slug": "catcon-lv-2027",
-    "name": "CatCon LV",
+    "name": "CATCon LX (Herbst 2027)",
     "start_date": "2027-09-24",
     "end_date": "2027-09-26",
     "date_note": "laut Con-Verzeichnis we20",
     "city": "Ulm",
-    "address": null,
+    "address": "CAT, Prittwitzstraße, Ulm",
     "country": "DE",
     "lat": 48.4,
     "lon": 9.99,
-    "url": "https://www.we20.de/events",
+    "url": "https://cat-con.de/spielrunden/",
     "description": "Pen-&-Paper-Con mit Spielrunden und Workshops.",
     "tags": [
       "Rollenspiel"
@@ -836,7 +841,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-21"
   },
   {
     "slug": "kamin-con-2027",
@@ -1583,7 +1588,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "bestätigt",
-    "checked_at": "2026-11-18"
+    "checked_at": "2026-12-21"
   },
   {
     "end_date": "2026-11-21",
@@ -1733,7 +1738,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "bestätigt",
-    "checked_at": "2026-11-19"
+    "checked_at": "2026-12-21"
   },
   {
     "slug": "dedeco-2027",
@@ -1914,5 +1919,52 @@
     "deadlines": [],
     "status": "angekündigt",
     "checked_at": "2026-12-15"
+  },
+  {
+    "slug": "catcon-fruehjahr-2027",
+    "name": "CATCon (Frühjahr 2027)",
+    "start_date": "2027-04-23",
+    "end_date": "2027-04-25",
+    "date_note": "laut Con-Verzeichnis Rollenspiel-Kompass",
+    "city": "Ulm",
+    "address": "CAT, Prittwitzstraße, Ulm",
+    "country": "DE",
+    "lat": 48.41,
+    "lon": 9.99,
+    "url": "https://cat-con.de/spielrunden/",
+    "description": "Frühjahrsausgabe der Ulmer Con in einem alten Festungsbau: Rollenspiel-, Brett- und Tabletoprunden rund um die Uhr, dazu Künstlerecke und Nerdquiz.",
+    "tags": [
+      "Rollenspiel",
+      "Brettspiel",
+      "Tabletop"
+    ],
+    "price": null,
+    "lodging": "einfacher Schlafbereich vor Ort (eingeschränkt)",
+    "deadlines": [],
+    "status": "angekündigt",
+    "checked_at": "2026-12-21"
+  },
+  {
+    "slug": "v-con-2027",
+    "name": "V-Con (Frühjahr 2027)",
+    "start_date": "2027-03-19",
+    "end_date": "2027-03-21",
+    "date_note": "laut Con-Verzeichnis Rollenspiel-Kompass",
+    "city": "Villingen-Schwenningen",
+    "address": "Kulturzentrum Klosterhof, Villingen-Schwenningen",
+    "country": "DE",
+    "lat": 48.075,
+    "lon": 8.493,
+    "url": "https://www.v-con.info/",
+    "description": "Rollenspieltreffen des Vereins Fallende Würfel mit spontanen Runden, eigenem Turnier, Nerd-Quiz und Spieleauktion; auch für Neulinge geeignet.",
+    "tags": [
+      "Rollenspiel",
+      "Tabletop"
+    ],
+    "price": null,
+    "lodging": null,
+    "deadlines": [],
+    "status": "angekündigt",
+    "checked_at": "2026-12-21"
   }
 ]
