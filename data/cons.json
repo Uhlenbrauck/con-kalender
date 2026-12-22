@@ -535,7 +535,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "bestätigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-22"
   },
   {
     "slug": "eternal-convention-2027",
@@ -594,13 +594,13 @@
     "name": "EulenCon 2027",
     "start_date": "2027-05-29",
     "end_date": "2027-05-30",
-    "date_note": "laut Con-Verzeichnissen",
+    "date_note": "laut Con-Verzeichnis rollenspiel-kompass; Ticket-Shop (pretix) für 2027 bereits online",
     "city": "Köln",
     "address": null,
     "country": "DE",
     "lat": 50.89,
     "lon": 7.06,
-    "url": "https://rollenspiel-kompass.de/conventions/",
+    "url": "https://rollenspiel-kompass.de/conventions/eulencon/",
     "description": "Mehrtägige Pen-&-Paper-Con mit Spielrunden, Workshops, Händlern und Community-Programm.",
     "tags": [
       "Rollenspiel"
@@ -609,7 +609,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-22"
   },
   {
     "slug": "wolpercon-2027",
@@ -707,7 +707,7 @@
     "name": "Krönchen Convention 2027",
     "start_date": "2027-07-24",
     "end_date": "2027-07-25",
-    "date_note": "laut Con-Verzeichnissen",
+    "date_note": null,
     "city": "Siegen",
     "address": "Siegerlandhalle, Koblenzer Straße 151, 57072 Siegen",
     "country": "DE",
@@ -724,8 +724,8 @@
     "price": null,
     "lodging": null,
     "deadlines": [],
-    "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "status": "bestätigt",
+    "checked_at": "2026-12-22"
   },
   {
     "slug": "midgard-breuberg-con-2027",
@@ -762,7 +762,7 @@
     "country": "DE",
     "lat": 49.99,
     "lon": 8.67,
-    "url": "https://rollenspiel-kompass.de/conventions/",
+    "url": "https://rollenspiel-kompass.de/conventions/ratcon/",
     "description": "Pen-&-Paper-Con von Ulisses Spiele mit Spielrunden, Bühnenprogramm und Ausstellern; Schwerpunkt Das Schwarze Auge.",
     "tags": [
       "Rollenspiel",
@@ -773,7 +773,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-22"
   },
   {
     "slug": "kraehenfee-2027",
@@ -797,7 +797,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "bestätigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-22"
   },
   {
     "slug": "gamesvention-2027",
