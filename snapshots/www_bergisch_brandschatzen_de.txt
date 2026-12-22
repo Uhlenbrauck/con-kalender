@@ -1,5 +1,5 @@
 QUELLE: https://www.bergisch-brandschatzen.de/
-ABGERUFEN: 2026-12-21T11:44:34.729Z
+ABGERUFEN: 2026-12-22T11:25:39.450Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Hauptinhalt springen
@@ -29,34 +29,34 @@ Warenkorb enthält 0 Positionen. Der Gesamtwert beträgt 0,00 €.
 [https://www.bergisch-brandschatzen.de/checkout/cart]
 Home
 [https://www.bergisch-brandschatzen.de/]
-Über uns
-[https://www.bergisch-brandschatzen.de/UEber-uns/]
-Essen & Trinken
-[https://www.bergisch-brandschatzen.de/Essen-Trinken/]
-Tombola
-[https://www.bergisch-brandschatzen.de/Tombola/]
-Location
-[https://www.bergisch-brandschatzen.de/Location/]
-Verkaufen
-[https://www.bergisch-brandschatzen.de/Verkaufen/]
 Eintrittskarten
 [https://www.bergisch-brandschatzen.de/Eintrittskarten/]
-Merch
-[https://www.bergisch-brandschatzen.de/Merch/]
-Galerie
-[https://www.bergisch-brandschatzen.de/Galerie/]
+Verkaufen
+[https://www.bergisch-brandschatzen.de/Verkaufen/]
 Workshops
 [https://www.bergisch-brandschatzen.de/Workshops/]
 Spielrunden
 [https://www.bergisch-brandschatzen.de/Spielrunden/]
+Tombola
+[https://www.bergisch-brandschatzen.de/Tombola/]
+Essen & Trinken
+[https://www.bergisch-brandschatzen.de/Essen-Trinken/]
+Location
+[https://www.bergisch-brandschatzen.de/Location/]
+Merch
+[https://www.bergisch-brandschatzen.de/Merch/]
+Galerie
+[https://www.bergisch-brandschatzen.de/Galerie/]
+Über uns
+[https://www.bergisch-brandschatzen.de/UEber-uns/]
 Menü schließen
 Bergisch Brandschatzen
 Der fantastische Hobbyflohmarkt
 06. & 07. März 2027
 Bürgerhaus Radevormwald
-Entdecke Tabletop-, LARP-, Pen & Paper- und Brettspiel-Welten: Dein Hobbyflohmarkt in Nordrhein-Westfalen!
-Hey Du! Bist Du bereit für ein Wochenende voller Spaß, Spiele und Schnäppchen? Dann schlachte dein Sparschwein oder pack Deine nicht benötigten Tabletop-, LARP und Hobbykram ein und komm zum großen bergischen Brandschatzen der fantastische Flohmarkt in Nordrhein-Westfalen!
-Am 06. und 07. März 2027 wird Radevormwald zum Treffpunkt für Tabletop-Enthusiasten, Rollenspieler, LARP-Fans und Hobbyfreunde.
+Entdecke Tabletop-, LARP-, Pen-&-Paper- und Brettspiel-Welten: Dein Hobbyflohmarkt in Nordrhein-Westfalen!
+Hey Du! Bist Du bereit für ein Wochenende voller Spaß, Spiele und Schnäppchen? Dann schlachte Dein Sparschwein oder pack Deinen nicht mehr benötigten Tabletop-, LARP- und Hobbykram ein, von der Warhammer-Armee bis zum DSA-Regelwerk, und komm zum Bergisch Brandschatzen, dem fantastischen Hobbyflohmarkt in Nordrhein-Westfalen!
+Am 06. und 07. März 2027 wird Radevormwald zum Treffpunkt für Tabletop-Enthusiasten, Rollenspieler, LARP-Fans und Hobbyfreunde: mit Flohmarkt, Workshops, Spielrunden, einer Tombola für den guten Zweck und unserer alkoholfreien Taverne.
 Verkäufer werden [https://www.bergisch-brandschatzen.de/Verkaufen/] Besucherticket kaufen [https://www.bergisch-brandschatzen.de/Eintrittskarten/]
 Wo?
 Bürgerhaus Radevormwald
@@ -65,23 +65,11 @@ Schlossmacherstraße 4
 Deine Reise zu uns [http://google.com/maps/dir//Schlossmacherstra%C3%9Fe+4,+42477+Radevormwald/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x47b92e0ae5671f33:0x24ef650744b7fe22?sa=X&ved=1t:707&ictx=111]
 Wann?
 06. & 07. März 2027
-Flohmarkt:
-10:00 – 15:00 Uhr
-Spielrunden & Workshops:
-10:00 – 18:00 Uhr
+Flohmarkt: 10:00–15:00 Uhr
+Spielrunden & Workshops: 10:00–18:00 Uhr
 Termin speichern [https://www.bergisch-brandschatzen.de/media/9e/2e/53/1789459205/bergisch_brandschatzen_termin.ics?ts=1789459233]
 Was?
-Freu Dich auf:
-Tabletop
-Miniaturen
-LARP
-Pen & Paper
-Brettspiele
-Hobbyzubehör
-Spielrunden
-Workshops
-besondere Fundstücke
-und vieles mehr
+Freu Dich auf Tabletop, Miniaturen, LARP, Pen & Paper, Brettspiele, Hobbyzubehör, Spielrunden, Workshops, besondere Fundstücke und vieles mehr.
 Sei dabei!
 Ein Wochenende voller Abenteuer, Spiele, Begegnungen und fantastischer Schnäppchen wartet auf Dich.
 Ob Du auf Schatzsuche gehen, selbst verkaufen, neue Spiele ausprobieren oder einfach einen Tag mit Gleichgesinnten verbringen möchtest:

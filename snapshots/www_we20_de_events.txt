@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events
-ABGERUFEN: 2026-12-21T11:41:55.087Z
+ABGERUFEN: 2026-12-22T11:22:57.777Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -207,7 +207,7 @@ Website Art der Meldung Inhalt melden User melden Technisches Problem Sonstiges 
 Abbrechen Meldung senden
 ↑
 &times; Cookies und Webanalyse
-WE20 nutzt notwendige Cookies für den Betrieb der Website. Wenn du zustimmst, wertet Matomo mit Analyse-Cookies Seitenaufrufe, ausgewählte Klicks und Downloads, die Nutzung von Filtern und Werkzeugen sowie Schritte bei Registrierung und Rundenanmeldung aus. Matomo erfasst dabei, welche öffentlichen Blogartikel, Lexikonseiten, Spielleitungs-Tipps, Buchseiten, Systemprofile, Publikationsseiten und Bibliografien du öffnest. Persönliche Nutzerprofile und Formulareingaben bleiben außen vor. Deine IP-Adresse sowie Browser- und Gerätedaten werden an die WE20-Instanz mtmo.we20.de bei ALL-INKL übermittelt. Ohne Zustimmung startet die Analyse nicht.
+WE20 nutzt notwendige Cookies für den Betrieb der Website. Wenn du zustimmst, zählt Matomo mit Analyse-Cookies Seitenaufrufe in allen Bereichen von WE20. Öffentliche Artikel werden einzeln gezählt. Bei Nutzerprofilen, privaten Runden, Suchergebnissen und internen Seiten erfassen wir nur den Bereich. Namen, Suchbegriffe und Formulareingaben bleiben außen vor. Wir werten auch ausgewählte Klicks, Downloads, Filter, Werkzeuge und Schritte bei Registrierung und Rundenanmeldung aus. Deine IP-Adresse sowie Browser- und Gerätedaten werden an die WE20-Instanz mtmo.we20.de bei ALL-INKL übermittelt. Ohne Zustimmung startet die Analyse nicht.
 Deine Entscheidung wird für 180 Tage in diesem Browser gespeichert. Du kannst sie jederzeit über „Datenschutzeinstellungen“ ändern. Externe Videos aktivierst du unabhängig davon direkt am jeweiligen Video.
 Ablehnen Akzeptieren Datenschutzerklärung [https://www.we20.de/datenschutz#matomo] Impressum [https://www.we20.de/impressum]
 Datenschutzeinstellungen [https://www.we20.de/datenschutz#matomo]
