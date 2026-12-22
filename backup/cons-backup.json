@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:05:25.396Z",
+  "generated_at": "2026-12-22T11:40:40.921Z",
   "cons": [
     {
       "id": "d2ecc691-1faf-42fc-ab9a-93100c026b6a",
@@ -27,7 +27,7 @@
       "source": "repo",
       "checked_at": "2026-11-16",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "8fb6e078-e189-4131-9338-69fd03ba8b79",
@@ -56,7 +56,7 @@
       "source": "repo",
       "checked_at": "2026-11-18",
       "created_at": "2026-11-18T20:13:55.439503+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "cea6434e-094e-467c-8024-49e0214ee3a9",
@@ -85,7 +85,7 @@
       "source": "repo",
       "checked_at": "2026-11-29",
       "created_at": "2026-11-18T20:13:55.439503+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "7b32f34c-7806-43bb-8d94-f410d63e0771",
@@ -115,7 +115,7 @@
       "source": "repo",
       "checked_at": "2026-11-18",
       "created_at": "2026-11-18T20:13:55.439503+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "1df598d2-6cc0-483d-a3a5-0418dfce9922",
@@ -143,7 +143,7 @@
       "source": "repo",
       "checked_at": "2026-11-16",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "afb24e2f-ad78-4a77-94fc-53aa7f31ae3d",
@@ -169,7 +169,7 @@
       "source": "repo",
       "checked_at": "2026-11-16",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "b0197c93-2972-41a1-a932-eeda6ff670da",
@@ -196,7 +196,7 @@
       "source": "repo",
       "checked_at": "2026-12-18",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "45dc5641-bd12-4dbd-99d3-5a19cb0187b6",
@@ -228,7 +228,7 @@
       "source": "repo",
       "checked_at": "2026-12-17",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "743e3b69-11cb-41e5-9b49-cf766da10d04",
@@ -255,7 +255,7 @@
       "source": "repo",
       "checked_at": "2026-12-17",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "b04fe7f3-d92f-463f-961a-53ad76a10cf7",
@@ -282,7 +282,7 @@
       "source": "repo",
       "checked_at": "2026-12-17",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "c5789f17-9801-493a-89a2-94f268c2815f",
@@ -309,7 +309,7 @@
       "source": "repo",
       "checked_at": "2026-12-17",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "8c47f475-5667-4331-94b8-43904e99ad42",
@@ -335,7 +335,7 @@
       "source": "repo",
       "checked_at": "2026-12-04",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "26e785a9-a8c0-4917-a636-6d2639570a9d",
@@ -361,7 +361,7 @@
       "source": "repo",
       "checked_at": "2026-12-15",
       "created_at": "2026-12-15T05:56:55.26016+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "f9997385-d8b9-4a7a-a10a-10d27613b9ba",
@@ -394,7 +394,7 @@
       "source": "repo",
       "checked_at": "2026-12-17",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "558e4ca6-9450-4840-9f40-494f54c72478",
@@ -420,7 +420,7 @@
       "source": "repo",
       "checked_at": "2026-11-28",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "e08392d0-2014-4761-9385-bc967d7c5d22",
@@ -446,9 +446,9 @@
       "deadlines": [],
       "status": "bestätigt",
       "source": "repo",
-      "checked_at": "2026-11-19",
+      "checked_at": "2026-12-21",
       "created_at": "2026-11-19T06:14:52.908032+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "16a6d0f3-faa2-4574-944a-9755b6a6f604",
@@ -474,7 +474,7 @@
       "source": "repo",
       "checked_at": "2026-12-14",
       "created_at": "2026-12-14T05:59:04.132615+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "11216b26-0de6-4355-a86a-7b2941b94d94",
@@ -501,35 +501,9 @@
       "deadlines": [],
       "status": "bestätigt",
       "source": "repo",
-      "checked_at": "2026-11-18",
+      "checked_at": "2026-12-21",
       "created_at": "2026-11-18T05:57:18.469872+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "eebbb049-cfa2-4fa5-9683-2e9aab58ef45",
-      "slug": "balticcon-2027",
-      "name": "BalticCon 2027",
-      "start_date": "2027-03-12",
-      "end_date": "2027-03-14",
-      "date_note": "laut Con-Verzeichnis (we20) 12.–14.03.2027",
-      "city": "Lübeck",
-      "address": null,
-      "country": "DE",
-      "lat": 53.87,
-      "lon": 10.69,
-      "url": "https://www.we20.de/events/balticcon-2027-247",
-      "description": "Dreitägiges Rollenspiel-Wochenende in Lübeck; nähere Angaben zu Ort und Anmeldung stehen noch aus.",
-      "tags": [
-        "Rollenspiel"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-12-15",
-      "created_at": "2026-12-15T05:56:55.26016+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "4f8a7434-fc55-48a7-ae90-fe0f5a8e2a8f",
@@ -556,22 +530,22 @@
       "source": "repo",
       "checked_at": "2026-12-19",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
-      "id": "295c51c3-551e-4362-bdeb-d003ecb05de3",
-      "slug": "wir-wollen-doch-nur-spielen-2027",
-      "name": "Wir wollen doch nur spielen Vol. 8",
-      "start_date": "2027-03-13",
-      "end_date": "2027-03-13",
-      "date_note": "laut Con-Verzeichnis (we20) 13.03.2027",
-      "city": "Hannover",
+      "id": "eebbb049-cfa2-4fa5-9683-2e9aab58ef45",
+      "slug": "balticcon-2027",
+      "name": "BalticCon 2027",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-14",
+      "date_note": "laut Con-Verzeichnis (we20) 12.–14.03.2027",
+      "city": "Lübeck",
       "address": null,
       "country": "DE",
-      "lat": 52.38,
-      "lon": 9.8,
-      "url": "https://www.we20.de/events/wir-wollen-doch-nur-spielen-vol-8-2027-248",
-      "description": "Eintägiges Spieletreffen in Hannover, bei dem auch Pen-&-Paper-Tische angeboten werden.",
+      "lat": 53.87,
+      "lon": 10.69,
+      "url": "https://www.we20.de/events/balticcon-2027-247",
+      "description": "Dreitägiges Rollenspiel-Wochenende in Lübeck; nähere Angaben zu Ort und Anmeldung stehen noch aus.",
       "tags": [
         "Rollenspiel"
       ],
@@ -582,7 +556,7 @@
       "source": "repo",
       "checked_at": "2026-12-15",
       "created_at": "2026-12-15T05:56:55.26016+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "60a1956a-9948-44a9-9153-dc5fd70c1176",
@@ -608,33 +582,33 @@
       "source": "repo",
       "checked_at": "2026-12-14",
       "created_at": "2026-12-14T05:59:04.132615+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
-      "id": "d5f9d15c-4ffb-414c-9a15-cdfd7cf9e446",
-      "slug": "kinzigtale-2027",
-      "name": "KinzigTALE 2027",
+      "id": "295c51c3-551e-4362-bdeb-d003ecb05de3",
+      "slug": "wir-wollen-doch-nur-spielen-2027",
+      "name": "Wir wollen doch nur spielen Vol. 8",
       "start_date": "2027-03-13",
       "end_date": "2027-03-13",
-      "date_note": "laut Con-Verzeichnis (Rollenspiel-Kompass, we20) 13.03.2027",
-      "city": "Schlüchtern",
-      "address": "Stadthalle Schlüchtern",
+      "date_note": "laut Con-Verzeichnis (we20) 13.03.2027",
+      "city": "Hannover",
+      "address": null,
       "country": "DE",
-      "lat": 50.347,
-      "lon": 9.523,
-      "url": "https://rollenspiel-kompass.de/conventions/kinzigtale/",
-      "description": "Kostenloser Rollenspieltag der Würfelinitiative e.V. in der Stadthalle Schlüchtern – Runden werden spontan vor Ort gebildet, gut geeignet für Einsteiger.",
+      "lat": 52.38,
+      "lon": 9.8,
+      "url": "https://www.we20.de/events/wir-wollen-doch-nur-spielen-vol-8-2027-248",
+      "description": "Eintägiges Spieletreffen in Hannover, bei dem auch Pen-&-Paper-Tische angeboten werden.",
       "tags": [
         "Rollenspiel"
       ],
-      "price": "Eintritt frei",
+      "price": null,
       "lodging": null,
       "deadlines": [],
       "status": "angekündigt",
       "source": "repo",
-      "checked_at": "2026-12-14",
-      "created_at": "2026-12-14T05:59:04.132615+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "checked_at": "2026-12-15",
+      "created_at": "2026-12-15T05:56:55.26016+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "c2c2b128-7f94-48a2-9a89-9343125b7cdc",
@@ -661,7 +635,86 @@
       "source": "repo",
       "checked_at": "2026-12-15",
       "created_at": "2026-12-15T05:56:55.26016+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "d5f9d15c-4ffb-414c-9a15-cdfd7cf9e446",
+      "slug": "kinzigtale-2027",
+      "name": "KinzigTALE 2027",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-13",
+      "date_note": "laut Con-Verzeichnis (Rollenspiel-Kompass, we20) 13.03.2027",
+      "city": "Schlüchtern",
+      "address": "Stadthalle Schlüchtern",
+      "country": "DE",
+      "lat": 50.347,
+      "lon": 9.523,
+      "url": "https://rollenspiel-kompass.de/conventions/kinzigtale/",
+      "description": "Kostenloser Rollenspieltag der Würfelinitiative e.V. in der Stadthalle Schlüchtern – Runden werden spontan vor Ort gebildet, gut geeignet für Einsteiger.",
+      "tags": [
+        "Rollenspiel"
+      ],
+      "price": "Eintritt frei",
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-14",
+      "created_at": "2026-12-14T05:59:04.132615+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "3d2b5e9c-fa37-4ce0-8c12-5caec8442185",
+      "slug": "v-con-2027",
+      "name": "V-Con (Frühjahr 2027)",
+      "start_date": "2027-03-19",
+      "end_date": "2027-03-21",
+      "date_note": "laut Con-Verzeichnis Rollenspiel-Kompass",
+      "city": "Villingen-Schwenningen",
+      "address": "Kulturzentrum Klosterhof, Villingen-Schwenningen",
+      "country": "DE",
+      "lat": 48.075,
+      "lon": 8.493,
+      "url": "https://www.v-con.info/",
+      "description": "Rollenspieltreffen des Vereins Fallende Würfel mit spontanen Runden, eigenem Turnier, Nerd-Quiz und Spieleauktion; auch für Neulinge geeignet.",
+      "tags": [
+        "Rollenspiel",
+        "Tabletop"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-21",
+      "created_at": "2026-12-21T05:58:43.41765+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "778a5a06-25b6-4733-9a04-eacb62c0a9e2",
+      "slug": "namenlose-tage-38-2027",
+      "name": "Namenlose Tage 38",
+      "start_date": "2027-03-19",
+      "end_date": "2027-03-21",
+      "date_note": "laut Con-Verzeichnis we20",
+      "city": "Syke",
+      "address": null,
+      "country": "DE",
+      "lat": 52.91,
+      "lon": 8.83,
+      "url": "https://www.we20.de/events",
+      "description": "Traditionsreiche Wochenend-Con mit Pen-&-Paper-Runden.",
+      "tags": [
+        "Rollenspiel"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-19",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "eca9a07f-96de-4516-a888-96bbca8fa856",
@@ -688,33 +741,7 @@
       "source": "repo",
       "checked_at": "2026-12-14",
       "created_at": "2026-12-14T05:59:04.132615+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "778a5a06-25b6-4733-9a04-eacb62c0a9e2",
-      "slug": "namenlose-tage-38-2027",
-      "name": "Namenlose Tage 38",
-      "start_date": "2027-03-19",
-      "end_date": "2027-03-21",
-      "date_note": "laut Con-Verzeichnis we20",
-      "city": "Syke",
-      "address": null,
-      "country": "DE",
-      "lat": 52.91,
-      "lon": 8.83,
-      "url": "https://www.we20.de/events",
-      "description": "Traditionsreiche Wochenend-Con mit Pen-&-Paper-Runden.",
-      "tags": [
-        "Rollenspiel"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-12-19",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "00f7e2a6-a3a2-453e-9c17-bc826b818f11",
@@ -740,7 +767,33 @@
       "source": "repo",
       "checked_at": "2026-11-26",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "2a656a78-b037-4651-b73e-bf97350990ba",
+      "slug": "second-conteck-2027",
+      "name": "Second ConTeck 2027",
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-03",
+      "date_note": "laut Con-Verzeichnissen (we20, rollenspiel-kompass)",
+      "city": "Kirchheim unter Teck",
+      "address": null,
+      "country": "DE",
+      "lat": 48.65,
+      "lon": 9.45,
+      "url": "https://www.we20.de/events",
+      "description": "Eintägiger Brett- und Rollenspieltag des RSCT im Mehrgenerationenhaus Linde; Runden werden spontan vor Ort verteilt.",
+      "tags": [
+        "Rollenspiel"
+      ],
+      "price": "Eintritt frei (Stand 2026)",
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-19",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "77dd85b4-b0f0-4124-8e31-25876cdb9a77",
@@ -772,33 +825,34 @@
       "source": "repo",
       "checked_at": "2026-12-19",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
-      "id": "2a656a78-b037-4651-b73e-bf97350990ba",
-      "slug": "second-conteck-2027",
-      "name": "Second ConTeck 2027",
-      "start_date": "2027-04-03",
-      "end_date": "2027-04-03",
-      "date_note": "laut Con-Verzeichnissen (we20, rollenspiel-kompass)",
-      "city": "Kirchheim unter Teck",
-      "address": null,
+      "id": "cae896bd-3960-490e-a87a-f0871d5ffc13",
+      "slug": "spiel-doch-dortmund-2027",
+      "name": "SPIEL DOCH! Dortmund 2027",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-11",
+      "date_note": null,
+      "city": "Dortmund",
+      "address": "Messe Dortmund, Rheinlanddamm 200, 44139 Dortmund",
       "country": "DE",
-      "lat": 48.65,
-      "lon": 9.45,
-      "url": "https://www.we20.de/events",
-      "description": "Eintägiger Brett- und Rollenspieltag des RSCT im Mehrgenerationenhaus Linde; Runden werden spontan vor Ort verteilt.",
+      "lat": 51.495,
+      "lon": 7.457,
+      "url": "https://www.messe-dortmund.de/en/trade-fair-calendar/trade-fair-calendar/trade-fair-details/spiel-doch-in-dortmund-2027/",
+      "description": "Publikumsmesse für Brett- und Kartenspiele, 2027 erstmals in zwei Hallen; Rollenspiel eher am Rand.",
       "tags": [
-        "Rollenspiel"
+        "Brettspiel",
+        "Messe"
       ],
-      "price": "Eintritt frei (Stand 2026)",
+      "price": "Tageskarte VVK 13,50 €",
       "lodging": null,
       "deadlines": [],
-      "status": "angekündigt",
+      "status": "bestätigt",
       "source": "repo",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-18",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "789ff107-5fd0-41da-8670-7863d68f5013",
@@ -826,34 +880,7 @@
       "source": "repo",
       "checked_at": "2026-12-19",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "cae896bd-3960-490e-a87a-f0871d5ffc13",
-      "slug": "spiel-doch-dortmund-2027",
-      "name": "SPIEL DOCH! Dortmund 2027",
-      "start_date": "2027-04-09",
-      "end_date": "2027-04-11",
-      "date_note": null,
-      "city": "Dortmund",
-      "address": "Messe Dortmund, Rheinlanddamm 200, 44139 Dortmund",
-      "country": "DE",
-      "lat": 51.495,
-      "lon": 7.457,
-      "url": "https://www.messe-dortmund.de/en/trade-fair-calendar/trade-fair-calendar/trade-fair-details/spiel-doch-in-dortmund-2027/",
-      "description": "Publikumsmesse für Brett- und Kartenspiele, 2027 erstmals in zwei Hallen; Rollenspiel eher am Rand.",
-      "tags": [
-        "Brettspiel",
-        "Messe"
-      ],
-      "price": "Tageskarte VVK 13,50 €",
-      "lodging": null,
-      "deadlines": [],
-      "status": "bestätigt",
-      "source": "repo",
-      "checked_at": "2026-12-18",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "494976ea-37d6-48f5-991f-2ff984d9c5b7",
@@ -880,7 +907,7 @@
       "source": "repo",
       "checked_at": "2026-12-15",
       "created_at": "2026-12-15T05:56:55.26016+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "b3de5b8a-3cab-4384-aca3-8836b57b092f",
@@ -888,7 +915,7 @@
       "name": "Con der langen Schatten 2027",
       "start_date": "2027-04-21",
       "end_date": "2027-04-25",
-      "date_note": "laut Con-Verzeichnis we20",
+      "date_note": "laut Con-Verzeichnissen (we20, rollenspiel-kompass)",
       "city": "Veitsweiler",
       "address": null,
       "country": "DE",
@@ -905,9 +932,37 @@
       "deadlines": [],
       "status": "angekündigt",
       "source": "repo",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-20",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "0e2e2284-b7ad-4d79-9fa6-d9bf8f242e08",
+      "slug": "catcon-fruehjahr-2027",
+      "name": "CATCon (Frühjahr 2027)",
+      "start_date": "2027-04-23",
+      "end_date": "2027-04-25",
+      "date_note": "laut Con-Verzeichnis Rollenspiel-Kompass",
+      "city": "Ulm",
+      "address": "CAT, Prittwitzstraße, Ulm",
+      "country": "DE",
+      "lat": 48.41,
+      "lon": 9.99,
+      "url": "https://cat-con.de/spielrunden/",
+      "description": "Frühjahrsausgabe der Ulmer Con in einem alten Festungsbau: Rollenspiel-, Brett- und Tabletoprunden rund um die Uhr, dazu Künstlerecke und Nerdquiz.",
+      "tags": [
+        "Rollenspiel",
+        "Brettspiel",
+        "Tabletop"
+      ],
+      "price": null,
+      "lodging": "einfacher Schlafbereich vor Ort (eingeschränkt)",
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-21",
+      "created_at": "2026-12-21T05:58:43.41765+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "c541da36-8eb4-45b3-bdaa-96fac144222a",
@@ -933,7 +988,7 @@
       "source": "repo",
       "checked_at": "2026-12-14",
       "created_at": "2026-12-14T05:59:04.132615+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "4a66a399-5971-477b-8333-21ab18d962f1",
@@ -941,7 +996,7 @@
       "name": "MarburgCon 2027",
       "start_date": "2027-05-07",
       "end_date": "2027-05-08",
-      "date_note": "laut Con-Verzeichnis we20",
+      "date_note": "laut Con-Verzeichnis we20 (7.–8. Mai); rollenspiel-kompass nennt nur Sa, 8. Mai",
       "city": "Weimar (Lahn)-Niederweimar",
       "address": null,
       "country": "DE",
@@ -957,9 +1012,9 @@
       "deadlines": [],
       "status": "angekündigt",
       "source": "repo",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-20",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "f31d2536-9f54-4de3-bce0-6a5b297b8d1d",
@@ -985,7 +1040,7 @@
       "source": "repo",
       "checked_at": "2026-12-15",
       "created_at": "2026-12-15T05:56:55.26016+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "2d3649a5-fbdd-4aba-8f22-b9415bb446af",
@@ -1010,9 +1065,9 @@
       "deadlines": [],
       "status": "bestätigt",
       "source": "repo",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-22",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "6db144fc-9238-4953-a14c-e19ca9bf00e7",
@@ -1020,80 +1075,31 @@
       "name": "Eternal Convention 2027 – Forgotten Cults",
       "start_date": "2027-05-14",
       "end_date": "2027-05-17",
-      "date_note": "laut Con-Verzeichnis we20",
+      "date_note": "laut Con-Verzeichnissen (we20, Rollenspiel-Kompass)",
       "city": "Bacharach",
-      "address": null,
+      "address": "Jugendherberge Burg Stahleck, Bacharach",
       "country": "DE",
       "lat": 50.06,
       "lon": 7.77,
-      "url": "https://www.we20.de/events",
-      "description": "Mehrtägige Pen-&-Paper-Con am Mittelrhein.",
+      "url": "https://eternal-con.de/de/home",
+      "description": "Viertägige Pen-&-Paper-Con über Pfingsten auf Burg Stahleck am Mittelrhein, 2027 unter dem Motto „Forgotten Cults“.",
       "tags": [
         "Rollenspiel",
         "Übernachtung"
       ],
       "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-11-16",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "9de7eef6-2917-417b-8b61-4c71c8475913",
-      "slug": "zeltcon-2027",
-      "name": "ZeltCON 2027",
-      "start_date": "2027-05-22",
-      "end_date": "2027-05-30",
-      "date_note": "laut Con-Verzeichnis we20",
-      "city": "Herbstein",
-      "address": null,
-      "country": "DE",
-      "lat": 50.56,
-      "lon": 9.35,
-      "url": "https://www.we20.de/events",
-      "description": "Über eine Woche laufende Pen-&-Paper-Con im Zeltlager-Format.",
-      "tags": [
-        "Rollenspiel",
-        "Übernachtung",
-        "Camping"
+      "lodging": "Jugendherberge Burg Stahleck",
+      "deadlines": [
+        {
+          "date": "2027-01-01",
+          "label": "Anmeldung öffnet (laut Rollenspiel-Kompass)"
+        }
       ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
       "status": "angekündigt",
       "source": "repo",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-21",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "99f62569-1648-4670-9070-c5de5586f2be",
-      "slug": "niederrheincon-2027",
-      "name": "NiederrheinCon 2027",
-      "start_date": "2027-05-22",
-      "end_date": "2027-05-23",
-      "date_note": "laut Con-Verzeichnis (Rollenspiel-Kompass, Übersicht) 22.–23.05.2027 – Con-Seite bestätigt noch nicht",
-      "city": "Wesel (Friedrichsfeld)",
-      "address": "Veranstaltungsgelände BSV Friedrichsfeld, Wesel",
-      "country": "DE",
-      "lat": 51.62,
-      "lon": 6.66,
-      "url": "https://rollenspiel-kompass.de/conventions/",
-      "description": "Pen-&-Paper-Con am Niederrhein mit freiem Eintritt; Runden werden spontan vor Ort gebildet.",
-      "tags": [
-        "Rollenspiel"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-11-26",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "eda6cb92-30e3-4f59-9d12-527c0819d337",
@@ -1122,7 +1128,61 @@
       "source": "repo",
       "checked_at": "2026-12-18",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "9de7eef6-2917-417b-8b61-4c71c8475913",
+      "slug": "zeltcon-2027",
+      "name": "ZeltCON 2027",
+      "start_date": "2027-05-22",
+      "end_date": "2027-05-30",
+      "date_note": "laut Con-Verzeichnis we20",
+      "city": "Herbstein",
+      "address": null,
+      "country": "DE",
+      "lat": 50.56,
+      "lon": 9.35,
+      "url": "https://www.we20.de/events",
+      "description": "Über eine Woche laufende Pen-&-Paper-Con im Zeltlager-Format.",
+      "tags": [
+        "Rollenspiel",
+        "Übernachtung",
+        "Camping"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-11-16",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "99f62569-1648-4670-9070-c5de5586f2be",
+      "slug": "niederrheincon-2027",
+      "name": "NiederrheinCon 2027",
+      "start_date": "2027-05-22",
+      "end_date": "2027-05-23",
+      "date_note": "laut Con-Verzeichnis (Rollenspiel-Kompass, Übersicht) 22.–23.05.2027 – Con-Seite bestätigt noch nicht",
+      "city": "Wesel (Friedrichsfeld)",
+      "address": "Veranstaltungsgelände BSV Friedrichsfeld, Wesel",
+      "country": "DE",
+      "lat": 51.62,
+      "lon": 6.66,
+      "url": "https://rollenspiel-kompass.de/conventions/",
+      "description": "Pen-&-Paper-Con am Niederrhein mit freiem Eintritt; Runden werden spontan vor Ort gebildet.",
+      "tags": [
+        "Rollenspiel"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-11-26",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "3f02fc71-984d-449d-a771-11b00b2c896d",
@@ -1130,13 +1190,13 @@
       "name": "EulenCon 2027",
       "start_date": "2027-05-29",
       "end_date": "2027-05-30",
-      "date_note": "laut Con-Verzeichnissen",
+      "date_note": "laut Con-Verzeichnis rollenspiel-kompass; Ticket-Shop (pretix) für 2027 bereits online",
       "city": "Köln",
       "address": null,
       "country": "DE",
       "lat": 50.89,
       "lon": 7.06,
-      "url": "https://rollenspiel-kompass.de/conventions/",
+      "url": "https://rollenspiel-kompass.de/conventions/eulencon/",
       "description": "Mehrtägige Pen-&-Paper-Con mit Spielrunden, Workshops, Händlern und Community-Programm.",
       "tags": [
         "Rollenspiel"
@@ -1146,9 +1206,36 @@
       "deadlines": [],
       "status": "angekündigt",
       "source": "repo",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-22",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "554853e2-07f8-49a3-8dd9-7684b1d3b5d3",
+      "slug": "wolpercon-2027",
+      "name": "WolperCon 2027",
+      "start_date": "2027-06-04",
+      "end_date": "2027-06-06",
+      "date_note": null,
+      "city": "Kirchen (Sieg)",
+      "address": "Jugendherberge Freusburg, Burgstraße 46, 57548 Kirchen (Sieg)",
+      "country": "DE",
+      "lat": 50.81,
+      "lon": 7.88,
+      "url": "https://keks.social/",
+      "description": "Community-Con des K.E.K.S. e. V. in der Jugendherberge Freusburg mit Vollverpflegung, Übernachtung und Grillabend; Runden über conservices.",
+      "tags": [
+        "Rollenspiel",
+        "Übernachtung"
+      ],
+      "price": "Mehrbettzimmer 155 € p. P. (2 Nächte), Tagesgäste 50 €",
+      "lodging": "Jugendherberge, Vollverpflegung; Ein- und Zweibettzimmer ausgebucht, Mehrbettzimmer noch offen",
+      "deadlines": [],
+      "status": "bestätigt",
+      "source": "repo",
+      "checked_at": "2026-12-21",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "1de67910-dfbd-4831-9cd1-374f99b6701d",
@@ -1177,34 +1264,7 @@
       "source": "repo",
       "checked_at": "2026-12-18",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "554853e2-07f8-49a3-8dd9-7684b1d3b5d3",
-      "slug": "wolpercon-2027",
-      "name": "WolperCon 2027",
-      "start_date": "2027-06-04",
-      "end_date": "2027-06-06",
-      "date_note": null,
-      "city": "Kirchen (Sieg)",
-      "address": "Jugendherberge Freusburg, Burgstraße 46, 57548 Kirchen (Sieg)",
-      "country": "DE",
-      "lat": 50.81,
-      "lon": 7.88,
-      "url": "https://keks.social/",
-      "description": "Community-Con des K.E.K.S. e. V. in der Jugendherberge Freusburg mit Vollverpflegung, Übernachtung und Grillabend; Runden über conservices.",
-      "tags": [
-        "Rollenspiel",
-        "Übernachtung"
-      ],
-      "price": null,
-      "lodging": "Jugendherberge, Vollverpflegung",
-      "deadlines": [],
-      "status": "bestätigt",
-      "source": "repo",
-      "checked_at": "2026-11-16",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "26a99596-f31b-4a28-bd54-e9c4f36e0a6e",
@@ -1230,7 +1290,7 @@
       "source": "repo",
       "checked_at": "2026-12-14",
       "created_at": "2026-12-14T05:59:04.132615+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "f100bc80-2b99-40d4-9af8-0b49e0aa8ac8",
@@ -1257,7 +1317,7 @@
       "source": "repo",
       "checked_at": "2026-11-16",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "bc58eba0-12df-4917-909d-1fdc626fa587",
@@ -1283,7 +1343,7 @@
       "source": "repo",
       "checked_at": "2026-12-15",
       "created_at": "2026-12-15T05:56:55.26016+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "7563d286-57ea-467c-9cf2-ab48902de238",
@@ -1307,9 +1367,9 @@
       "deadlines": [],
       "status": "bestätigt",
       "source": "repo",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-20",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "2c51de47-ebe4-4e20-9005-7e18b5eab293",
@@ -1336,7 +1396,33 @@
       "source": "repo",
       "checked_at": "2026-11-16",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "670bf6bc-0713-4db4-a022-6ac9c0b34417",
+      "slug": "sonnencon-2027",
+      "name": "Sonnencon 2027",
+      "start_date": "2027-07-10",
+      "end_date": "2027-07-11",
+      "date_note": "laut Con-Verzeichnis we20",
+      "city": "Berlin",
+      "address": null,
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4,
+      "url": "https://www.we20.de/events",
+      "description": "Wochenend-Con mit Pen-&-Paper-Spielrunden.",
+      "tags": [
+        "Rollenspiel"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-11-16",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "148199e4-67d7-4308-b401-c7ce10aaa919",
@@ -1363,33 +1449,7 @@
       "source": "repo",
       "checked_at": "2026-12-18",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "670bf6bc-0713-4db4-a022-6ac9c0b34417",
-      "slug": "sonnencon-2027",
-      "name": "Sonnencon 2027",
-      "start_date": "2027-07-10",
-      "end_date": "2027-07-11",
-      "date_note": "laut Con-Verzeichnis we20",
-      "city": "Berlin",
-      "address": null,
-      "country": "DE",
-      "lat": 52.52,
-      "lon": 13.4,
-      "url": "https://www.we20.de/events",
-      "description": "Wochenend-Con mit Pen-&-Paper-Spielrunden.",
-      "tags": [
-        "Rollenspiel"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-11-16",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "ff0eca94-6724-4fd5-8830-c48b3520e70b",
@@ -1397,7 +1457,7 @@
       "name": "Krönchen Convention 2027",
       "start_date": "2027-07-24",
       "end_date": "2027-07-25",
-      "date_note": "laut Con-Verzeichnissen",
+      "date_note": null,
       "city": "Siegen",
       "address": "Siegerlandhalle, Koblenzer Straße 151, 57072 Siegen",
       "country": "DE",
@@ -1414,11 +1474,11 @@
       "price": null,
       "lodging": null,
       "deadlines": [],
-      "status": "angekündigt",
+      "status": "bestätigt",
       "source": "repo",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-22",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "3680f193-325a-4012-9959-efce70fd4295",
@@ -1446,7 +1506,7 @@
       "source": "repo",
       "checked_at": "2026-11-16",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "5b2acefc-005d-4da6-a2ac-4d2c09ee6cbb",
@@ -1460,7 +1520,7 @@
       "country": "DE",
       "lat": 49.99,
       "lon": 8.67,
-      "url": "https://rollenspiel-kompass.de/conventions/",
+      "url": "https://rollenspiel-kompass.de/conventions/ratcon/",
       "description": "Pen-&-Paper-Con von Ulisses Spiele mit Spielrunden, Bühnenprogramm und Ausstellern; Schwerpunkt Das Schwarze Auge.",
       "tags": [
         "Rollenspiel",
@@ -1472,9 +1532,9 @@
       "deadlines": [],
       "status": "angekündigt",
       "source": "repo",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-22",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "654585e3-72fe-4b2b-b497-b79b12d623d1",
@@ -1500,9 +1560,9 @@
       "deadlines": [],
       "status": "bestätigt",
       "source": "repo",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-22",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "afd0e864-9fc2-45cd-a091-490bfd7254f9",
@@ -1529,7 +1589,7 @@
       "source": "repo",
       "checked_at": "2026-12-05",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "750cab78-d78f-4d58-8008-f2279e30b459",
@@ -1557,7 +1617,7 @@
       "source": "repo",
       "checked_at": "2026-11-18",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "71e06efd-07c8-40bf-8515-06e5393fb7b8",
@@ -1583,7 +1643,7 @@
       "source": "repo",
       "checked_at": "2026-12-14",
       "created_at": "2026-12-14T05:59:04.132615+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "a4f47e82-f076-4121-b0ed-705c8a179e9d",
@@ -1609,21 +1669,21 @@
       "source": "repo",
       "checked_at": "2026-11-16",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "3273e4fe-e07a-45ba-9089-ba072caf632b",
       "slug": "catcon-lv-2027",
-      "name": "CatCon LV",
+      "name": "CATCon LX (Herbst 2027)",
       "start_date": "2027-09-24",
       "end_date": "2027-09-26",
       "date_note": "laut Con-Verzeichnis we20",
       "city": "Ulm",
-      "address": null,
+      "address": "CAT, Prittwitzstraße, Ulm",
       "country": "DE",
       "lat": 48.4,
       "lon": 9.99,
-      "url": "https://www.we20.de/events",
+      "url": "https://cat-con.de/spielrunden/",
       "description": "Pen-&-Paper-Con mit Spielrunden und Workshops.",
       "tags": [
         "Rollenspiel"
@@ -1633,9 +1693,9 @@
       "deadlines": [],
       "status": "angekündigt",
       "source": "repo",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-21",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "605cb254-ceae-4546-8c3f-1d29cdb03792",
@@ -1661,7 +1721,7 @@
       "source": "repo",
       "checked_at": "2026-11-28",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "e0b3047f-2397-4213-bf47-fe866355545c",
@@ -1688,7 +1748,7 @@
       "source": "repo",
       "checked_at": "2026-12-14",
       "created_at": "2026-12-14T05:59:04.132615+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "f22db8a0-7382-4f17-ac78-12f00ee0c92a",
@@ -1715,7 +1775,7 @@
       "source": "repo",
       "checked_at": "2026-12-14",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "e2ded376-7429-4de3-ae35-b971b64fb148",
@@ -1741,9 +1801,9 @@
       "deadlines": [],
       "status": "bestätigt",
       "source": "repo",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-20",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "9c05ee83-780f-44b4-869f-d706b7254a7a",
@@ -1771,7 +1831,7 @@
       "source": "repo",
       "checked_at": "2026-12-15",
       "created_at": "2026-12-15T05:56:55.26016+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "4aea3740-a663-4350-8247-3632f3ea1fde",
@@ -1779,7 +1839,7 @@
       "name": "DreieichCon 2027",
       "start_date": "2027-11-13",
       "end_date": "2027-11-14",
-      "date_note": "laut Con-Verzeichnis rollenspiel-kompass – noch nicht auf der Con-Seite",
+      "date_note": "laut Con-Verzeichnissen (rollenspiel-kompass, we20) – Con-Seite war nicht erreichbar",
       "city": "Dreieich",
       "address": "Bürgerhaus Dreieich-Sprendlingen, Fichtestraße 50, 63303 Dreieich",
       "country": "DE",
@@ -1796,24 +1856,24 @@
       "deadlines": [],
       "status": "angekündigt",
       "source": "repo",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-20",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
-      "id": "385dac5f-6f68-4be7-a8c3-25aa72be93a3",
-      "slug": "unicon-kiel-2027",
-      "name": "Unicon 2027",
+      "id": "400f099f-f31c-4bbf-9dda-e14bf3f68b8a",
+      "slug": "pen-paper-con-karben-2027",
+      "name": "Pen & Paper Con Karben 2027",
       "start_date": null,
       "end_date": null,
-      "date_note": "Termin 2027 offen – zuletzt Anfang November",
-      "city": "Kiel",
+      "date_note": "Termin 2027 offen – üblicherweise im Frühjahr (April/Mai), samstags; 2026 am 25. April",
+      "city": "Karben",
       "address": null,
       "country": "DE",
-      "lat": 54.32,
-      "lon": 10.13,
-      "url": "https://www.tanelorn.net/index.php?board=40.0",
-      "description": "Rollenspiel-Con in Kiel.",
+      "lat": 50.23,
+      "lon": 8.77,
+      "url": "https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/",
+      "description": "Kleinere Pen-&-Paper-Con; Details folgen.",
       "tags": [
         "Rollenspiel"
       ],
@@ -1822,91 +1882,35 @@
       "deadlines": [],
       "status": "angekündigt",
       "source": "repo",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
-      "id": "b8a9687d-8156-4d07-aa3c-2d4af18af3be",
-      "slug": "erlanger-spieletage-2027",
-      "name": "Erlanger Spieletage 2027",
+      "id": "fb927f80-ff4a-41bc-a55a-d48ff3591c0a",
+      "slug": "hamstercon-2027",
+      "name": "HamsterCon 2027",
       "start_date": null,
       "end_date": null,
-      "date_note": "Termin 2027 offen – üblicherweise Ende Januar",
-      "city": "Erlangen",
+      "date_note": "Termin 2027 offen – 2026 als „RPG Day“ am 25. Juli",
+      "city": "Mörfelden-Walldorf",
       "address": null,
       "country": "DE",
-      "lat": 49.6,
-      "lon": 11,
-      "url": "https://www.tanelorn.net/index.php?board=40.0",
-      "description": "Traditionelles Spiele-Wochenende mit Rollenspiel- und Brettspielangebot.",
+      "lat": 49.99,
+      "lon": 8.57,
+      "url": "https://rollenspiel-kompass.de/conventions/",
+      "description": "Kleinere Pen-&-Paper-Con; Details folgen.",
       "tags": [
-        "Rollenspiel",
-        "Brettspiel"
+        "Rollenspiel"
       ],
       "price": null,
       "lodging": null,
       "deadlines": [],
       "status": "angekündigt",
       "source": "repo",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-13",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "d0f46c71-c78c-4ebc-af9a-b766bf85c0d7",
-      "slug": "palaver-zeltcon-2027",
-      "name": "Palaver Zeltcon 2027",
-      "start_date": null,
-      "end_date": null,
-      "date_note": "Termin 2027 offen – üblicherweise Ende August",
-      "city": "Biberach an der Riß",
-      "address": null,
-      "country": "DE",
-      "lat": 48.1,
-      "lon": 9.79,
-      "url": "https://www.tanelorn.net/index.php?board=40.0",
-      "description": "Zeltlager-Con mit Rollenspielrunden über ein Wochenende.",
-      "tags": [
-        "Rollenspiel",
-        "Camping",
-        "Übernachtung"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-12-14",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "d392b30f-fd4f-4726-b5c5-23d0da1886e8",
-      "slug": "sirowe-2027",
-      "name": "Sirowe 2027",
-      "start_date": null,
-      "end_date": null,
-      "date_note": "Termin 2027 offen – findet zweimal jährlich statt (zuletzt Juni und Nov/Dez)",
-      "city": "Sinzig",
-      "address": null,
-      "country": "DE",
-      "lat": 50.54,
-      "lon": 7.25,
-      "url": "https://www.tanelorn.net/index.php?board=40.0",
-      "description": "Wochenend-Rollenspieltreffen in Sinzig am Rhein.",
-      "tags": [
-        "Rollenspiel",
-        "Übernachtung"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-12-14",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "1923c337-103f-475e-8ce3-efd3d6e8e041",
@@ -1933,86 +1937,7 @@
       "source": "repo",
       "checked_at": "2026-12-15",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "aaeb803a-0782-4129-a5b8-ad00dc7005ab",
-      "slug": "traumcon-2027",
-      "name": "TRAUMCON 2027",
-      "start_date": null,
-      "end_date": null,
-      "date_note": "Termin offen – zuletzt 21.–23.08.2026 (nicht jährlich)",
-      "city": "Hagen",
-      "address": null,
-      "country": "DE",
-      "lat": 51.36,
-      "lon": 7.47,
-      "url": "https://www.tanelorn.net/index.php?board=40.0",
-      "description": "Gemütliche Tischrollenspiel-Con der Traumjäger e.V. im Marienhof Hagen, Runden über Easy-Con.",
-      "tags": [
-        "Rollenspiel",
-        "Übernachtung"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-12-14",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "400f099f-f31c-4bbf-9dda-e14bf3f68b8a",
-      "slug": "pen-paper-con-karben-2027",
-      "name": "Pen & Paper Con Karben 2027",
-      "start_date": null,
-      "end_date": null,
-      "date_note": "Termin 2027 offen – üblicherweise im Frühjahr (April/Mai), samstags; 2026 am 25. April",
-      "city": "Karben",
-      "address": null,
-      "country": "DE",
-      "lat": 50.23,
-      "lon": 8.77,
-      "url": "https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/",
-      "description": "Kleinere Pen-&-Paper-Con; Details folgen.",
-      "tags": [
-        "Rollenspiel"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-12-16",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "fb927f80-ff4a-41bc-a55a-d48ff3591c0a",
-      "slug": "hamstercon-2027",
-      "name": "HamsterCon 2027",
-      "start_date": null,
-      "end_date": null,
-      "date_note": "Termin 2027 offen – 2026 als „RPG Day“ am 25. Juli",
-      "city": "Mörfelden-Walldorf",
-      "address": null,
-      "country": "DE",
-      "lat": 49.99,
-      "lon": 8.57,
-      "url": "https://rollenspiel-kompass.de/conventions/",
-      "description": "Kleinere Pen-&-Paper-Con; Details folgen.",
-      "tags": [
-        "Rollenspiel"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-12-13",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "c612439a-d88d-4777-a5cf-731a775b31d0",
@@ -2038,85 +1963,7 @@
       "source": "repo",
       "checked_at": "2026-12-16",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "aa512575-d646-4014-b0e4-21dc0303b893",
-      "slug": "aschentage-2027",
-      "name": "Aschentage 2027",
-      "start_date": null,
-      "end_date": null,
-      "date_note": "Termin 2027 offen – zuletzt Ende Oktober/Anfang November",
-      "city": "Ludwigshafen am Rhein",
-      "address": null,
-      "country": "DE",
-      "lat": 49.48,
-      "lon": 8.44,
-      "url": "https://rollenspiel-kompass.de/conventions/",
-      "description": "Kleinere Pen-&-Paper-Con; Details folgen.",
-      "tags": [
-        "Rollenspiel"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-12-13",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "efe71d00-6d04-4e00-a784-d73a8026643f",
-      "slug": "council-of-dragons-2027",
-      "name": "Council of Dragons 2027",
-      "start_date": null,
-      "end_date": null,
-      "date_note": "Termin 2027 offen – 2026 am 11.–13. September",
-      "city": "Göttingen",
-      "address": "Georg-Christoph-Lichtenberg-Gesamtschule, Göttingen",
-      "country": "DE",
-      "lat": 51.54,
-      "lon": 9.93,
-      "url": "https://rollenspiel-kompass.de/conventions/",
-      "description": "Wochenend-Rollenspielcon in Göttingen mit Voranmeldung für Spielrunden und Schlafhalle.",
-      "tags": [
-        "Rollenspiel"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-12-16",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "70231a6e-8f18-4c97-97d3-8410f646f781",
-      "slug": "sommercon-osnabrueck-2027",
-      "name": "SommerCon Osnabrück 2027",
-      "start_date": null,
-      "end_date": null,
-      "date_note": "Termin 2027 offen",
-      "city": "Osnabrück",
-      "address": null,
-      "country": "DE",
-      "lat": 52.28,
-      "lon": 8.05,
-      "url": "https://rollenspiel-kompass.de/conventions/",
-      "description": "Kleinere Pen-&-Paper-Con; Details folgen.",
-      "tags": [
-        "Rollenspiel"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-12-13",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "bac9f9bd-c85e-4476-9471-e85fab9a5f28",
@@ -2142,7 +1989,59 @@
       "source": "repo",
       "checked_at": "2026-12-15",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "e6538c77-86dd-4828-af67-5f85122f0c82",
+      "slug": "sagacon-osnabrueck-2027",
+      "name": "SagaCon Osnabrück 2027",
+      "start_date": null,
+      "end_date": null,
+      "date_note": "Termin 2027 offen",
+      "city": "Osnabrück",
+      "address": null,
+      "country": "DE",
+      "lat": 52.28,
+      "lon": 8.05,
+      "url": "https://rollenspiel-kompass.de/conventions/",
+      "description": "Kleinere Pen-&-Paper-Con; Details folgen.",
+      "tags": [
+        "Rollenspiel"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-16",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "70231a6e-8f18-4c97-97d3-8410f646f781",
+      "slug": "sommercon-osnabrueck-2027",
+      "name": "SommerCon Osnabrück 2027",
+      "start_date": null,
+      "end_date": null,
+      "date_note": "Termin 2027 offen",
+      "city": "Osnabrück",
+      "address": null,
+      "country": "DE",
+      "lat": 52.28,
+      "lon": 8.05,
+      "url": "https://rollenspiel-kompass.de/conventions/",
+      "description": "Kleinere Pen-&-Paper-Con; Details folgen.",
+      "tags": [
+        "Rollenspiel"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-13",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "68ad70a7-dbca-47d6-864d-7656900b2575",
@@ -2171,59 +2070,34 @@
       "source": "repo",
       "checked_at": "2026-12-14",
       "created_at": "2026-11-18T20:13:55.439503+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
-      "id": "e6538c77-86dd-4828-af67-5f85122f0c82",
-      "slug": "sagacon-osnabrueck-2027",
-      "name": "SagaCon Osnabrück 2027",
+      "id": "d392b30f-fd4f-4726-b5c5-23d0da1886e8",
+      "slug": "sirowe-2027",
+      "name": "Sirowe 2027",
       "start_date": null,
       "end_date": null,
-      "date_note": "Termin 2027 offen",
-      "city": "Osnabrück",
+      "date_note": "Termin 2027 offen – findet zweimal jährlich statt (zuletzt Juni und Nov/Dez)",
+      "city": "Sinzig",
       "address": null,
       "country": "DE",
-      "lat": 52.28,
-      "lon": 8.05,
-      "url": "https://rollenspiel-kompass.de/conventions/",
-      "description": "Kleinere Pen-&-Paper-Con; Details folgen.",
-      "tags": [
-        "Rollenspiel"
-      ],
-      "price": null,
-      "lodging": null,
-      "deadlines": [],
-      "status": "angekündigt",
-      "source": "repo",
-      "checked_at": "2026-12-16",
-      "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
-    },
-    {
-      "id": "5c397b9b-7975-4918-9284-140f01a1cf23",
-      "slug": "auryn-2027",
-      "name": "Auryn 2027",
-      "start_date": null,
-      "end_date": null,
-      "date_note": "Termin 2027 offen – zuletzt Ende Juni",
-      "city": "Böblingen",
-      "address": null,
-      "country": "DE",
-      "lat": 48.68,
-      "lon": 9.01,
+      "lat": 50.54,
+      "lon": 7.25,
       "url": "https://www.tanelorn.net/index.php?board=40.0",
-      "description": "Wochenend-Con in Böblingen.",
+      "description": "Wochenend-Rollenspieltreffen in Sinzig am Rhein.",
       "tags": [
-        "Rollenspiel"
+        "Rollenspiel",
+        "Übernachtung"
       ],
       "price": null,
       "lodging": null,
       "deadlines": [],
       "status": "angekündigt",
       "source": "repo",
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-14",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "dad89b42-31dc-4b86-b048-92d3d2d1bda7",
@@ -2252,7 +2126,86 @@
       "source": "repo",
       "checked_at": "2026-12-16",
       "created_at": "2026-11-18T20:13:55.439503+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "aaeb803a-0782-4129-a5b8-ad00dc7005ab",
+      "slug": "traumcon-2027",
+      "name": "TRAUMCON 2027",
+      "start_date": null,
+      "end_date": null,
+      "date_note": "Termin offen – zuletzt 21.–23.08.2026 (nicht jährlich)",
+      "city": "Hagen",
+      "address": null,
+      "country": "DE",
+      "lat": 51.36,
+      "lon": 7.47,
+      "url": "https://www.tanelorn.net/index.php?board=40.0",
+      "description": "Gemütliche Tischrollenspiel-Con der Traumjäger e.V. im Marienhof Hagen, Runden über Easy-Con.",
+      "tags": [
+        "Rollenspiel",
+        "Übernachtung"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-14",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "5c397b9b-7975-4918-9284-140f01a1cf23",
+      "slug": "auryn-2027",
+      "name": "Auryn 2027",
+      "start_date": null,
+      "end_date": null,
+      "date_note": "Termin 2027 offen – zuletzt Ende Juni",
+      "city": "Böblingen",
+      "address": null,
+      "country": "DE",
+      "lat": 48.68,
+      "lon": 9.01,
+      "url": "https://www.tanelorn.net/index.php?board=40.0",
+      "description": "Wochenend-Con in Böblingen.",
+      "tags": [
+        "Rollenspiel"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-16",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "efe71d00-6d04-4e00-a784-d73a8026643f",
+      "slug": "council-of-dragons-2027",
+      "name": "Council of Dragons 2027",
+      "start_date": null,
+      "end_date": null,
+      "date_note": "Termin 2027 offen – 2026 am 11.–13. September",
+      "city": "Göttingen",
+      "address": "Georg-Christoph-Lichtenberg-Gesamtschule, Göttingen",
+      "country": "DE",
+      "lat": 51.54,
+      "lon": 9.93,
+      "url": "https://rollenspiel-kompass.de/conventions/",
+      "description": "Wochenend-Rollenspielcon in Göttingen mit Voranmeldung für Spielrunden und Schlafhalle.",
+      "tags": [
+        "Rollenspiel"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-16",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     },
     {
       "id": "28496f97-1e7b-4d50-945a-4031888b9d04",
@@ -2278,7 +2231,114 @@
       "source": "repo",
       "checked_at": "2026-12-15",
       "created_at": "2026-11-16T21:11:09.767711+00:00",
-      "updated_at": "2026-12-19T05:58:49.787295+00:00"
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "385dac5f-6f68-4be7-a8c3-25aa72be93a3",
+      "slug": "unicon-kiel-2027",
+      "name": "Unicon 2027",
+      "start_date": null,
+      "end_date": null,
+      "date_note": "Termin 2027 offen – zuletzt Anfang November",
+      "city": "Kiel",
+      "address": null,
+      "country": "DE",
+      "lat": 54.32,
+      "lon": 10.13,
+      "url": "https://www.tanelorn.net/index.php?board=40.0",
+      "description": "Rollenspiel-Con in Kiel.",
+      "tags": [
+        "Rollenspiel"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-15",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "b8a9687d-8156-4d07-aa3c-2d4af18af3be",
+      "slug": "erlanger-spieletage-2027",
+      "name": "Erlanger Spieletage 2027",
+      "start_date": null,
+      "end_date": null,
+      "date_note": "Termin 2027 offen – üblicherweise Ende Januar",
+      "city": "Erlangen",
+      "address": null,
+      "country": "DE",
+      "lat": 49.6,
+      "lon": 11,
+      "url": "https://www.tanelorn.net/index.php?board=40.0",
+      "description": "Traditionelles Spiele-Wochenende mit Rollenspiel- und Brettspielangebot.",
+      "tags": [
+        "Rollenspiel",
+        "Brettspiel"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-15",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "d0f46c71-c78c-4ebc-af9a-b766bf85c0d7",
+      "slug": "palaver-zeltcon-2027",
+      "name": "Palaver Zeltcon 2027",
+      "start_date": null,
+      "end_date": null,
+      "date_note": "Termin 2027 offen – üblicherweise Ende August",
+      "city": "Biberach an der Riß",
+      "address": null,
+      "country": "DE",
+      "lat": 48.1,
+      "lon": 9.79,
+      "url": "https://www.tanelorn.net/index.php?board=40.0",
+      "description": "Zeltlager-Con mit Rollenspielrunden über ein Wochenende.",
+      "tags": [
+        "Rollenspiel",
+        "Camping",
+        "Übernachtung"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-14",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
+    },
+    {
+      "id": "aa512575-d646-4014-b0e4-21dc0303b893",
+      "slug": "aschentage-2027",
+      "name": "Aschentage 2027",
+      "start_date": null,
+      "end_date": null,
+      "date_note": "Termin 2027 offen – zuletzt Ende Oktober/Anfang November",
+      "city": "Ludwigshafen am Rhein",
+      "address": null,
+      "country": "DE",
+      "lat": 49.48,
+      "lon": 8.44,
+      "url": "https://rollenspiel-kompass.de/conventions/",
+      "description": "Kleinere Pen-&-Paper-Con; Details folgen.",
+      "tags": [
+        "Rollenspiel"
+      ],
+      "price": null,
+      "lodging": null,
+      "deadlines": [],
+      "status": "angekündigt",
+      "source": "repo",
+      "checked_at": "2026-12-13",
+      "created_at": "2026-11-16T21:11:09.767711+00:00",
+      "updated_at": "2026-12-22T05:53:25.334685+00:00"
     }
   ]
 }
