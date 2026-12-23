@@ -1,5 +1,5 @@
 QUELLE: https://beyondthedice.de/
-ABGERUFEN: 2026-12-22T11:26:32.183Z
+ABGERUFEN: 2026-12-23T11:25:51.861Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://beyondthedice.de/#content]
@@ -23,15 +23,15 @@ DE [https://beyondthedice.de/#]
 EN [https://beyondthedice.de/#]
 Tickets
 [https://beyondthedice.de/tickets/]Tickets [https://beyondthedice.de/tickets/]
-66
+65
 Tage
 22
 Stunden
-54
+55
 Minuten
-26
+06
 Sekunden
-66 Tage, 22 Stunden, 54 Minuten und 26 Sekunden verbleibend.
+65 Tage, 22 Stunden, 55 Minuten und 6 Sekunden verbleibend.
 Der Countdown ist abgelaufen.
 Worum geht's?
 Würfel, Welt & Wirksamkeit
@@ -173,7 +173,7 @@ Zu ihren Kundinnen und Kunden zählen unter anderem KTM Innovation, Generali Ver
 Bleib auf dem Laufenden
 Neue Programmpunkte, spannende Speaker und Updates zum Ticketverkauf
 Subscription Form
-Subscribe
+Newsletter
 Newsletter abonnieren
 GEMEINSAM MÖGLICH GEMACHT
 [https://transitraeume.org/] [https://mastersofthedice.de/] [https://www.workhub-potsdam.com/]
