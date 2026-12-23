@@ -570,12 +570,12 @@
     "name": "ZeltCON 2027",
     "start_date": "2027-05-22",
     "end_date": "2027-05-30",
-    "date_note": "laut Con-Verzeichnis we20",
+    "date_note": "laut Con-Verzeichnis (we20, Rollenspiel-Kompass)",
     "city": "Herbstein",
-    "address": null,
+    "address": "CVJM Feriendorf Herbstein",
     "country": "DE",
-    "lat": 50.56,
-    "lon": 9.35,
+    "lat": 50.55,
+    "lon": 9.32,
     "url": "https://www.we20.de/events",
     "description": "Über eine Woche laufende Pen-&-Paper-Con im Zeltlager-Format.",
     "tags": [
@@ -583,11 +583,11 @@
       "Übernachtung",
       "Camping"
     ],
-    "price": null,
-    "lodging": null,
+    "price": "Tagesticket 16 € zzgl. 2 € Kurtaxe (Stand 2026)",
+    "lodging": "Camping – eigene Schlafzelte mitbringen",
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-23"
   },
   {
     "slug": "eulencon-2027",
@@ -639,12 +639,12 @@
     "name": "ZollernCon IV",
     "start_date": "2027-06-17",
     "end_date": "2027-06-20",
-    "date_note": "laut Con-Verzeichnis we20",
+    "date_note": "laut Con-Verzeichnis (we20, Rollenspiel-Kompass, Tanelorn)",
     "city": "Burladingen-Gauselfingen",
-    "address": null,
+    "address": "Wir-Projekt-Haus, Gauselfingen",
     "country": "DE",
-    "lat": 48.29,
-    "lon": 9.11,
+    "lat": 48.28,
+    "lon": 9.16,
     "url": "https://www.we20.de/events",
     "description": "Mehrtägige Pen-&-Paper-Con auf der Schwäbischen Alb.",
     "tags": [
@@ -652,10 +652,10 @@
       "Übernachtung"
     ],
     "price": null,
-    "lodging": null,
+    "lodging": "Zimmer im Haus (Einzel- und Doppelzimmer), Frühstück inklusive; Tagesgäste nur begrenzt",
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-23"
   },
   {
     "slug": "vegan-fantasy-fair-2027",
@@ -678,7 +678,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-23"
   },
   {
     "slug": "sonnencon-2027",
@@ -700,7 +700,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-23"
   },
   {
     "slug": "kroenchen-con-2027",
@@ -749,7 +749,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-23"
   },
   {
     "slug": "ratcon-2027",
