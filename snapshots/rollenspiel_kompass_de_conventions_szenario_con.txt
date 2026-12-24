@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/szenario-con/
-ABGERUFEN: 2026-12-23T11:22:25.716Z
+ABGERUFEN: 2026-12-24T11:23:03.136Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/szenario-con/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 8
 Jan.
 8.–10. Januar 2027
-Fr–So · in 16 Tagen
+Fr–So · in 15 Tagen
 Bestätigt
 Ticket-Shop ↗ [https://pretix.eu/szenariocon/2027/]
 Anreise [https://rollenspiel-kompass.de/conventions/szenario-con/#anreise]
