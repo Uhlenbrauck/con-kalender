@@ -233,7 +233,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-24"
   },
   {
     "slug": "spielemesse-hamburg-2026",
@@ -257,14 +257,14 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-24"
   },
   {
     "slug": "dies-ludi-x-2026",
     "name": "Dies Ludi X – Tage der Spiele 2026",
     "start_date": "2026-12-03",
     "end_date": "2026-12-06",
-    "date_note": "laut Con-Verzeichnis we20",
+    "date_note": "laut Con-Verzeichnis we20 und Tanelorn-Con-Kalender",
     "city": "Westheim (Mittelfranken)",
     "address": null,
     "country": "DE",
@@ -279,7 +279,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-24"
   },
   {
     "slug": "forumscon-2027",
@@ -819,7 +819,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-12-24"
   },
   {
     "slug": "catcon-lv-2027",
@@ -1249,7 +1249,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "bestätigt",
-    "checked_at": "2026-11-18"
+    "checked_at": "2026-12-24"
   },
   {
     "slug": "palaver-zeltcon-2027",
