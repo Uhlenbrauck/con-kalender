@@ -348,7 +348,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-25"
   },
   {
     "slug": "heinzcon-2027",
@@ -1040,7 +1040,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-16"
+    "checked_at": "2026-12-25"
   },
   {
     "slug": "aschentage-2027",
@@ -1203,7 +1203,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-14"
+    "checked_at": "2026-12-25"
   },
   {
     "slug": "cavecon-2027",
@@ -1278,15 +1278,15 @@
   {
     "slug": "erlanger-spieletage-2027",
     "name": "Erlanger Spieletage 2027",
-    "start_date": null,
-    "end_date": null,
-    "date_note": "Termin 2027 offen – üblicherweise Ende Januar",
+    "start_date": "2027-01-30",
+    "end_date": "2027-01-31",
+    "date_note": "laut Con-Verzeichnis (we20.de): 40. Erlanger Spieletage, 30.–31.01.2027",
     "city": "Erlangen",
     "address": null,
     "country": "DE",
     "lat": 49.6,
     "lon": 11,
-    "url": "https://www.tanelorn.net/index.php?board=40.0",
+    "url": "https://www.we20.de/events/40-erlanger-spieletage-2027-256",
     "description": "Traditionelles Spiele-Wochenende mit Rollenspiel- und Brettspielangebot.",
     "tags": [
       "Rollenspiel",
@@ -1296,7 +1296,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-25"
   },
   {
     "slug": "saarcon-2027",
@@ -1700,7 +1700,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-16",
+    "checked_at": "2026-12-25",
     "slug": "pelmke-rollenspielabend-naechster",
     "name": "Der Rollenspielabend (Pelmke)",
     "start_date": null,
