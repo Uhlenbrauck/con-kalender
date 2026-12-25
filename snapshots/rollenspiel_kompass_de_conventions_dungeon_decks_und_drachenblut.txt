@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/dungeon-decks-und-drachenblut/
-ABGERUFEN: 2026-12-24T11:23:19.756Z
+ABGERUFEN: 2026-12-25T11:28:01.331Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/dungeon-decks-und-drachenblut/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 3
 Apr.
 3. April 2027
-Sa · in 100 Tagen
+Sa · in 99 Tagen
 Bestätigt
 Ticket-Shop ↗ [https://pretix.eu/Gsindl/3D-Con/]
 Anreise [https://rollenspiel-kompass.de/conventions/dungeon-decks-und-drachenblut/#anreise]

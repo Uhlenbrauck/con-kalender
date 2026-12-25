@@ -1,11 +1,11 @@
 QUELLE: https://www.we20.de/events/dedeco-2027-246
-ABGERUFEN: 2026-12-24T11:28:11.018Z
+ABGERUFEN: 2026-12-25T11:33:01.312Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
-Zum Inhalt springen [https://www.we20.de/events/dedeco-2027-246#we20-main-content] [https://www.we20.de/] i Hilfe Melden
+Zum Inhalt springen [https://www.we20.de/events/dedeco#we20-main-content] [https://www.we20.de/] i Hilfe Melden
 Spielrunden [https://www.we20.de/gruppe-finden]
 Pen and Paper
-[https://www.we20.de/events/dedeco-2027-246#] Orientierung
+[https://www.we20.de/events/dedeco#] Orientierung
 Einstieg in Pen and Paper [https://www.we20.de/pen-and-paper-einstieg]
 Pen and Paper für Kinder [https://www.we20.de/pen-and-paper-fuer-kinder]
 Spielleitungs-Tipps [https://www.we20.de/spielleiten]
@@ -14,7 +14,6 @@ Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Tools
 Gefühle von A bis Z [https://www.we20.de/emotionen]
-Gefühle erraten [https://www.we20.de/emotionen/fotoquiz]
 Bestiarium [https://www.we20.de/bestiarium]
 Mythologie [https://www.we20.de/mythologie]
 Want To Play [https://www.we20.de/want-to-play]
@@ -23,16 +22,16 @@ Szene & Kaufen
 Crowdfunding-Liste [https://www.we20.de/pen-and-paper-crowdfunding]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Treffpunkte
-[https://www.we20.de/events/dedeco-2027-246#] Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
+[https://www.we20.de/events/dedeco#] Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
 Conventions [https://www.we20.de/events]
 Discord-Server [https://www.we20.de/pen-and-paper-discord-server]
 Foren [https://www.we20.de/foren]
 Lesestoff
-[https://www.we20.de/events/dedeco-2027-246#] WE20 Blog [https://www.we20.de/blog]
+[https://www.we20.de/events/dedeco#] WE20 Blog [https://www.we20.de/blog]
 Blog Watcher [https://www.we20.de/blog-watch]
 Bücher fürs Spielleiten [https://www.we20.de/buecher-fuers-spielleiten]
 WE20
-[https://www.we20.de/events/dedeco-2027-246#] Usersuche [https://www.we20.de/usersuche]
+[https://www.we20.de/events/dedeco#] Usersuche [https://www.we20.de/usersuche]
 Sprechstunde [https://www.we20.de/pen-and-paper-sprechstunde]
 Über das Projekt [https://www.we20.de/ueber-uns]
 Login [https://www.we20.de/login]
@@ -61,11 +60,11 @@ Spielrunden auf WE20
 Bisher hat hier niemand eine Runde für diese Convention veröffentlicht. Schau auch ins Programm der Veranstalter.
 So bietest du eine Runde an [https://www.we20.de/pen-and-paper-spielleiten] Alle Spielrunden finden [https://www.we20.de/gruppe-finden]
 Im Umkreis von 100 km
-DreRoCo Prisma 2027 [https://www.we20.de/events/dreroco-prisma-2027-263] 23.–25. April 2027 · Dresden
+DreRoCo Prisma 2027 [https://www.we20.de/events/dreroco-prisma] 23.–25. April 2027 · Dresden
 Weitere Cons im Februar 2027
-BavariaCon 2027 [https://www.we20.de/events/bavariacon-2027-129] 6.–7. Februar 2027 · Germering
-Nacht der Legenden 2027 [https://www.we20.de/events/nacht-der-legenden-2027-257] 6. Februar 2027 · Winterthur
-Pen & Paper Mini-Con im MK&G – Februar 2027 [https://www.we20.de/events/pen-and-paper-mini-con-hamburg-februar-2027-258] 7. Februar 2027 · Hamburg
+BavariaCon 2027 [https://www.we20.de/events/bavariacon] 6.–7. Februar 2027 · Germering
+Nacht der Legenden 2027 [https://www.we20.de/events/nacht-der-legenden] 6. Februar 2027 · Winterthur
+Pen & Paper Mini-Con im MK&G – Februar 2027 [https://www.we20.de/events/mini-con-mkg-hamburg#ausgabe-258] 7. Februar 2027 · Hamburg
 Entfernungen sind Richtwerte nach Ort oder PLZ. Ortsdaten von GeoNames [https://www.geonames.org/] (CC BY 4.0 [https://creativecommons.org/licenses/by/4.0/]).
 [https://www.we20.de/] Ich bin Paul. WE20 ist meine Spielwiese für Pen and Paper. Du kannst sie gerne mitbenutzen.
 Auf Instagram [https://www.instagram.com/we20_official/] und Facebook [https://www.facebook.com/people/WE20/61573737657126/] teile ich Spielideen und Geschichten vom Spieltisch.

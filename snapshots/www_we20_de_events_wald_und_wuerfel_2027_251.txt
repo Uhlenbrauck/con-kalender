@@ -1,11 +1,11 @@
 QUELLE: https://www.we20.de/events/wald-und-wuerfel-2027-251
-ABGERUFEN: 2026-12-24T11:28:17.703Z
+ABGERUFEN: 2026-12-25T11:33:10.140Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
-Zum Inhalt springen [https://www.we20.de/events/wald-und-wuerfel-2027-251#we20-main-content] [https://www.we20.de/] i Hilfe Melden
+Zum Inhalt springen [https://www.we20.de/events/wald-und-wuerfel#we20-main-content] [https://www.we20.de/] i Hilfe Melden
 Spielrunden [https://www.we20.de/gruppe-finden]
 Pen and Paper
-[https://www.we20.de/events/wald-und-wuerfel-2027-251#] Orientierung
+[https://www.we20.de/events/wald-und-wuerfel#] Orientierung
 Einstieg in Pen and Paper [https://www.we20.de/pen-and-paper-einstieg]
 Pen and Paper für Kinder [https://www.we20.de/pen-and-paper-fuer-kinder]
 Spielleitungs-Tipps [https://www.we20.de/spielleiten]
@@ -14,7 +14,6 @@ Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Tools
 Gefühle von A bis Z [https://www.we20.de/emotionen]
-Gefühle erraten [https://www.we20.de/emotionen/fotoquiz]
 Bestiarium [https://www.we20.de/bestiarium]
 Mythologie [https://www.we20.de/mythologie]
 Want To Play [https://www.we20.de/want-to-play]
@@ -23,16 +22,16 @@ Szene & Kaufen
 Crowdfunding-Liste [https://www.we20.de/pen-and-paper-crowdfunding]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Treffpunkte
-[https://www.we20.de/events/wald-und-wuerfel-2027-251#] Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
+[https://www.we20.de/events/wald-und-wuerfel#] Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
 Conventions [https://www.we20.de/events]
 Discord-Server [https://www.we20.de/pen-and-paper-discord-server]
 Foren [https://www.we20.de/foren]
 Lesestoff
-[https://www.we20.de/events/wald-und-wuerfel-2027-251#] WE20 Blog [https://www.we20.de/blog]
+[https://www.we20.de/events/wald-und-wuerfel#] WE20 Blog [https://www.we20.de/blog]
 Blog Watcher [https://www.we20.de/blog-watch]
 Bücher fürs Spielleiten [https://www.we20.de/buecher-fuers-spielleiten]
 WE20
-[https://www.we20.de/events/wald-und-wuerfel-2027-251#] Usersuche [https://www.we20.de/usersuche]
+[https://www.we20.de/events/wald-und-wuerfel#] Usersuche [https://www.we20.de/usersuche]
 Sprechstunde [https://www.we20.de/pen-and-paper-sprechstunde]
 Über das Projekt [https://www.we20.de/ueber-uns]
 Login [https://www.we20.de/login]
@@ -59,13 +58,13 @@ Spielrunden auf WE20
 Bisher hat hier niemand eine Runde für diese Convention veröffentlicht. Schau auch ins Programm der Veranstalter.
 So bietest du eine Runde an [https://www.we20.de/pen-and-paper-spielleiten] Alle Spielrunden finden [https://www.we20.de/gruppe-finden]
 Im Umkreis von 100 km
-ForumsCon 2027 [https://www.we20.de/events/forumscon-2027-191] 6.–10. Januar 2027 · Neustadt an der Weinstraße
-Second ConTeck 2027 [https://www.we20.de/events/second-conteck-2027-199] 3. April 2027 · Kirchheim unter Teck
-Altdorfer Brett- und Rollenspiel-Con 2027 [https://www.we20.de/events/altdorfer-brett-und-rollenspiel-con-2027-250] 10.–11. April 2027 · Altdorf (Pfalz)
+ForumsCon 2027 [https://www.we20.de/events/forumscon] 6.–10. Januar 2027 · Neustadt an der Weinstraße
+Second ConTeck 2027 [https://www.we20.de/events/conteck] 3. April 2027 · Kirchheim unter Teck
+Altdorfer Brett- und Rollenspiel-Con 2027 [https://www.we20.de/events/altdorfer-brett-und-rollenspiel-con] 10.–11. April 2027 · Altdorf (Pfalz)
 Weitere Cons im Mai 2027
-LA-Play! 2027 [https://www.we20.de/events/la-play-2027-235] 1.–2. Mai 2027 · Ergolding
-MarburgCon 2027 [https://www.we20.de/events/marburgcon-2027-202] 7.–8. Mai 2027 · Weimar (Lahn)-Niederweimar
-HügelCon 2027 [https://www.we20.de/events/huegelcon-2027-203] 8.–9. Mai 2027 · Tübingen
+LA-Play! 2027 [https://www.we20.de/events/la-play] 1.–2. Mai 2027 · Ergolding
+MarburgCon 2027 [https://www.we20.de/events/marburgcon] 7.–8. Mai 2027 · Weimar (Lahn)-Niederweimar
+HügelCon 2027 [https://www.we20.de/events/huegelcon] 8.–9. Mai 2027 · Tübingen
 Entfernungen sind Richtwerte nach Ort oder PLZ. Ortsdaten von GeoNames [https://www.geonames.org/] (CC BY 4.0 [https://creativecommons.org/licenses/by/4.0/]).
 [https://www.we20.de/] Ich bin Paul. WE20 ist meine Spielwiese für Pen and Paper. Du kannst sie gerne mitbenutzen.
 Auf Instagram [https://www.instagram.com/we20_official/] und Facebook [https://www.facebook.com/people/WE20/61573737657126/] teile ich Spielideen und Geschichten vom Spieltisch.

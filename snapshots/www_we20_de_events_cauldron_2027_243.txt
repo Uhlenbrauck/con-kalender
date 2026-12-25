@@ -1,11 +1,11 @@
 QUELLE: https://www.we20.de/events/cauldron-2027-243
-ABGERUFEN: 2026-12-24T11:26:34.933Z
+ABGERUFEN: 2026-12-25T11:31:24.687Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
-Zum Inhalt springen [https://www.we20.de/events/cauldron-2027-243#we20-main-content] [https://www.we20.de/] i Hilfe Melden
+Zum Inhalt springen [https://www.we20.de/events/cauldron#we20-main-content] [https://www.we20.de/] i Hilfe Melden
 Spielrunden [https://www.we20.de/gruppe-finden]
 Pen and Paper
-[https://www.we20.de/events/cauldron-2027-243#] Orientierung
+[https://www.we20.de/events/cauldron#] Orientierung
 Einstieg in Pen and Paper [https://www.we20.de/pen-and-paper-einstieg]
 Pen and Paper für Kinder [https://www.we20.de/pen-and-paper-fuer-kinder]
 Spielleitungs-Tipps [https://www.we20.de/spielleiten]
@@ -14,7 +14,6 @@ Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Tools
 Gefühle von A bis Z [https://www.we20.de/emotionen]
-Gefühle erraten [https://www.we20.de/emotionen/fotoquiz]
 Bestiarium [https://www.we20.de/bestiarium]
 Mythologie [https://www.we20.de/mythologie]
 Want To Play [https://www.we20.de/want-to-play]
@@ -23,16 +22,16 @@ Szene & Kaufen
 Crowdfunding-Liste [https://www.we20.de/pen-and-paper-crowdfunding]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Treffpunkte
-[https://www.we20.de/events/cauldron-2027-243#] Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
+[https://www.we20.de/events/cauldron#] Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
 Conventions [https://www.we20.de/events]
 Discord-Server [https://www.we20.de/pen-and-paper-discord-server]
 Foren [https://www.we20.de/foren]
 Lesestoff
-[https://www.we20.de/events/cauldron-2027-243#] WE20 Blog [https://www.we20.de/blog]
+[https://www.we20.de/events/cauldron#] WE20 Blog [https://www.we20.de/blog]
 Blog Watcher [https://www.we20.de/blog-watch]
 Bücher fürs Spielleiten [https://www.we20.de/buecher-fuers-spielleiten]
 WE20
-[https://www.we20.de/events/cauldron-2027-243#] Usersuche [https://www.we20.de/usersuche]
+[https://www.we20.de/events/cauldron#] Usersuche [https://www.we20.de/usersuche]
 Sprechstunde [https://www.we20.de/pen-and-paper-sprechstunde]
 Über das Projekt [https://www.we20.de/ueber-uns]
 Login [https://www.we20.de/login]
@@ -50,6 +49,11 @@ Veranstalterlinks
 Webseite : cauldron.pesa-nexus.de [https://cauldron.pesa-nexus.de/de/]
 Dein Besuch
 Programm Die Old-School-Rollenspielrunden beginnen und enden an allen Tischen gleichzeitig. Zwischen den Runden gibt es gemeinsame Pausen.
+Bisherige Termine
+Cauldron 2026
+8.–11. Oktober 2026 · Rosenthal
+Cauldron - The OSR Euro Con 2025
+17.–19. Oktober 2025 · Rosenthal
 Auf WE20
 Einloggen [https://www.we20.de/login], um der Convention zu folgen oder deine Teilnahme anzukündigen.
 Weitere Conventions
@@ -58,13 +62,12 @@ Spielrunden auf WE20
 Bisher hat hier niemand eine Runde für diese Convention veröffentlicht. Schau auch ins Programm der Veranstalter.
 So bietest du eine Runde an [https://www.we20.de/pen-and-paper-spielleiten] Alle Spielrunden finden [https://www.we20.de/gruppe-finden]
 Im Umkreis von 100 km
-HeinzCon 2027 [https://www.we20.de/events/heinzcon-2027-193] 12.–14. März 2027 · Elbtal-Waldmannshausen
-KinzigTALE 2027 [https://www.we20.de/events/kinzigtale-2027-231] 13. März 2027 · Schlüchtern
-Prinz Brin Konvent Frühjahr 2027 [https://www.we20.de/events/prinz-brin-konvent-fruehjahr-2027-219] 9.–11. April 2027 · Staufenberg
+HeinzCon 2027 [https://www.we20.de/events/heinzcon] 12.–14. März 2027 · Elbtal-Waldmannshausen
+KinzigTALE 2027 [https://www.we20.de/events/kinzigtale] 13. März 2027 · Schlüchtern
+Prinz Brin Konvent Frühjahr 2027 [https://www.we20.de/events/prinz-brin-konvent] 9.–11. April 2027 · Staufenberg
 Weitere Cons im Oktober 2027
-SaarCon 2027 [https://www.we20.de/events/saarcon-2027-244] 16.–17. Oktober 2027 · Saarbrücken
+SaarCon 2027 [https://www.we20.de/events/saarcon] 16.–17. Oktober 2027 · Saarbrücken
 Entfernungen sind Richtwerte nach Ort oder PLZ. Ortsdaten von GeoNames [https://www.geonames.org/] (CC BY 4.0 [https://creativecommons.org/licenses/by/4.0/]).
-← Cauldron 2026 · 8.–11. Oktober 2026 [https://www.we20.de/events/cauldron-2026-68]
 [https://www.we20.de/] Ich bin Paul. WE20 ist meine Spielwiese für Pen and Paper. Du kannst sie gerne mitbenutzen.
 Auf Instagram [https://www.instagram.com/we20_official/] und Facebook [https://www.facebook.com/people/WE20/61573737657126/] teile ich Spielideen und Geschichten vom Spieltisch.
 WE20 Discord

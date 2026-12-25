@@ -1,11 +1,11 @@
 QUELLE: https://www.we20.de/events/saarcon-2027-244
-ABGERUFEN: 2026-12-24T11:26:23.793Z
+ABGERUFEN: 2026-12-25T11:31:09.295Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
-Zum Inhalt springen [https://www.we20.de/events/saarcon-2027-244#we20-main-content] [https://www.we20.de/] i Hilfe Melden
+Zum Inhalt springen [https://www.we20.de/events/saarcon#we20-main-content] [https://www.we20.de/] i Hilfe Melden
 Spielrunden [https://www.we20.de/gruppe-finden]
 Pen and Paper
-[https://www.we20.de/events/saarcon-2027-244#] Orientierung
+[https://www.we20.de/events/saarcon#] Orientierung
 Einstieg in Pen and Paper [https://www.we20.de/pen-and-paper-einstieg]
 Pen and Paper für Kinder [https://www.we20.de/pen-and-paper-fuer-kinder]
 Spielleitungs-Tipps [https://www.we20.de/spielleiten]
@@ -14,7 +14,6 @@ Systeme [https://www.we20.de/pen-and-paper-systeme]
 Lexikon [https://www.we20.de/pen-and-paper-lexikon]
 Tools
 Gefühle von A bis Z [https://www.we20.de/emotionen]
-Gefühle erraten [https://www.we20.de/emotionen/fotoquiz]
 Bestiarium [https://www.we20.de/bestiarium]
 Mythologie [https://www.we20.de/mythologie]
 Want To Play [https://www.we20.de/want-to-play]
@@ -23,16 +22,16 @@ Szene & Kaufen
 Crowdfunding-Liste [https://www.we20.de/pen-and-paper-crowdfunding]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Treffpunkte
-[https://www.we20.de/events/saarcon-2027-244#] Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
+[https://www.we20.de/events/saarcon#] Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
 Conventions [https://www.we20.de/events]
 Discord-Server [https://www.we20.de/pen-and-paper-discord-server]
 Foren [https://www.we20.de/foren]
 Lesestoff
-[https://www.we20.de/events/saarcon-2027-244#] WE20 Blog [https://www.we20.de/blog]
+[https://www.we20.de/events/saarcon#] WE20 Blog [https://www.we20.de/blog]
 Blog Watcher [https://www.we20.de/blog-watch]
 Bücher fürs Spielleiten [https://www.we20.de/buecher-fuers-spielleiten]
 WE20
-[https://www.we20.de/events/saarcon-2027-244#] Usersuche [https://www.we20.de/usersuche]
+[https://www.we20.de/events/saarcon#] Usersuche [https://www.we20.de/usersuche]
 Sprechstunde [https://www.we20.de/pen-and-paper-sprechstunde]
 Über das Projekt [https://www.we20.de/ueber-uns]
 Login [https://www.we20.de/login]
@@ -52,6 +51,11 @@ Veranstalterlinks
 Webseite : saarcon.info [https://saarcon.info/]
 Dein Besuch
 Öffnungszeiten Die SaarCon läuft durchgehend von Samstag um 9 Uhr bis Sonntag um 19 Uhr. Eintritt Eine Tageskarte kostet 5 €, das Wochenende 8 €. Kinder bis einschließlich 12 Jahren und Spielleitungen haben freien Eintritt. An der Tageskasse kannst du bar oder mit Karte zahlen. Anmeldung Du kannst vorab Plätze in Spielrunden reservieren. Freie Plätze werden vor Ort vergeben. Weitere Angaben der Veranstalter [https://saarcon.info/infos-tickets.html]
+Bisherige Termine
+SaarCon 2026
+17.–18. Oktober 2026 · Saarbrücken
+SaarCon 2025
+1.–2. November 2025 · Saarbrücken
 Auf WE20
 Einloggen [https://www.we20.de/login], um der Convention zu folgen oder deine Teilnahme anzukündigen.
 Weitere Conventions
@@ -60,13 +64,12 @@ Spielrunden auf WE20
 Bisher hat hier niemand eine Runde für diese Convention veröffentlicht. Schau auch ins Programm der Veranstalter.
 So bietest du eine Runde an [https://www.we20.de/pen-and-paper-spielleiten] Alle Spielrunden finden [https://www.we20.de/gruppe-finden]
 Im Umkreis von 100 km
-ForumsCon 2027 [https://www.we20.de/events/forumscon-2027-191] 6.–10. Januar 2027 · Neustadt an der Weinstraße
-Altdorfer Brett- und Rollenspiel-Con 2027 [https://www.we20.de/events/altdorfer-brett-und-rollenspiel-con-2027-250] 10.–11. April 2027 · Altdorf (Pfalz)
-Vegan Fantasy Fair 2027 [https://www.we20.de/events/vegan-fantasy-fair-2027-208] 3.–4. Juli 2027 · Völklingen-Geislautern
+ForumsCon 2027 [https://www.we20.de/events/forumscon] 6.–10. Januar 2027 · Neustadt an der Weinstraße
+Altdorfer Brett- und Rollenspiel-Con 2027 [https://www.we20.de/events/altdorfer-brett-und-rollenspiel-con] 10.–11. April 2027 · Altdorf (Pfalz)
+Vegan Fantasy Fair 2027 [https://www.we20.de/events/vegan-fantasy-fair] 3.–4. Juli 2027 · Völklingen-Geislautern
 Weitere Cons im Oktober 2027
-Cauldron – The OSR Euro Con 2027 [https://www.we20.de/events/cauldron-2027-243] 14.–17. Oktober 2027 · Rosenthal (Hessen)
+Cauldron – The OSR Euro Con 2027 [https://www.we20.de/events/cauldron] 14.–17. Oktober 2027 · Rosenthal (Hessen)
 Entfernungen sind Richtwerte nach Ort oder PLZ. Ortsdaten von GeoNames [https://www.geonames.org/] (CC BY 4.0 [https://creativecommons.org/licenses/by/4.0/]).
-← SaarCon 2026 · 17.–18. Oktober 2026 [https://www.we20.de/events/saarcon-2026-176]
 [https://www.we20.de/] Ich bin Paul. WE20 ist meine Spielwiese für Pen and Paper. Du kannst sie gerne mitbenutzen.
 Auf Instagram [https://www.instagram.com/we20_official/] und Facebook [https://www.facebook.com/people/WE20/61573737657126/] teile ich Spielideen und Geschichten vom Spieltisch.
 WE20 Discord
