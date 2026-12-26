@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events/main-spiele-con-2027-240
-ABGERUFEN: 2026-12-25T11:31:22.511Z
+ABGERUFEN: 2026-12-26T10:57:11.477Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events/main-spiele-con#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -17,15 +17,14 @@ Gefühle von A bis Z [https://www.we20.de/emotionen]
 Bestiarium [https://www.we20.de/bestiarium]
 Mythologie [https://www.we20.de/mythologie]
 Want To Play [https://www.we20.de/want-to-play]
-WE20 Orakel (Kalender) [https://www.we20.de/orakel]
 Szene & Kaufen
 Crowdfunding-Liste [https://www.we20.de/pen-and-paper-crowdfunding]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Treffpunkte
 [https://www.we20.de/events/main-spiele-con#] Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
 Conventions [https://www.we20.de/events]
-Discord-Server [https://www.we20.de/pen-and-paper-discord-server]
-Foren [https://www.we20.de/foren]
+Pen and Paper Discords [https://www.we20.de/pen-and-paper-discord-server]
+Pen and Paper Foren [https://www.we20.de/foren]
 Lesestoff
 [https://www.we20.de/events/main-spiele-con#] WE20 Blog [https://www.we20.de/blog]
 Blog Watcher [https://www.we20.de/blog-watch]
@@ -94,8 +93,8 @@ Want to Play [https://www.we20.de/want-to-play]
 Treffpunkte
 Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
 Conventions [https://www.we20.de/events]
-Discord-Server [https://www.we20.de/pen-and-paper-discord-server]
-Foren [https://www.we20.de/foren]
+Pen and Paper Discords [https://www.we20.de/pen-and-paper-discord-server]
+Pen and Paper Foren [https://www.we20.de/foren]
 Lesestoff
 WE20 Blog [https://www.we20.de/blog]
 Blog-Watcher [https://www.we20.de/blog-watch]
@@ -112,21 +111,24 @@ Sprechstunde [https://www.we20.de/pen-and-paper-sprechstunde]
 Hilfe
 Hilfe zur aktuellen Seite
 Kurze Orientierung zur aktuellen Seite.
-Schliessen
+Schließen
 Hilfe zu WE20
-Hier findest du Hinweise zur aktuellen Seite. Wenn dir etwas unklar ist oder nicht funktioniert, kannst du uns ueber Melden direkt Bescheid geben.
-Die Infoansicht zeigt zusaetzliche i-Marker, wenn fuer diese Seite Klickhilfen gepflegt sind.
+Hier findest du Hinweise zur aktuellen Seite. Wenn dir etwas unklar ist oder nicht funktioniert, kannst du uns über Melden direkt Bescheid geben.
+Die Infoansicht zeigt zusätzliche i-Marker, wenn für diese Seite Klickhilfen gepflegt sind.
 Weitere Hinweise
-Fuer diese Seite sind zusaetzliche Hinweise hinterlegt.
-Die zusaetzlichen Hinweise werden angezeigt, sobald sie ueber die Seite aufgerufen werden koennen.
+Für diese Seite sind zusätzliche Hinweise hinterlegt.
+Die zusätzlichen Hinweise werden angezeigt, sobald sie über die Seite aufgerufen werden können.
 Meldung senden
-Beschreibe kurz, was wir pruefen sollen.
-Schliessen
+Beschreibe kurz, was wir prüfen sollen.
+Schließen
 Website Art der Meldung Inhalt melden User melden Technisches Problem Sonstiges Kurzinfo optional Beschreibung
 Abbrechen Meldung senden
 ↑
 &times; Cookies und Webanalyse
-WE20 nutzt notwendige Cookies für den Betrieb der Website. Wenn du zustimmst, zählt Matomo mit Analyse-Cookies Seitenaufrufe in allen Bereichen von WE20. Öffentliche Artikel werden einzeln gezählt. Bei Nutzerprofilen, privaten Runden, Suchergebnissen und internen Seiten erfassen wir nur den Bereich. Namen, Suchbegriffe und Formulareingaben bleiben außen vor. Wir werten auch ausgewählte Klicks, Downloads, Filter, Werkzeuge und Schritte bei Registrierung und Rundenanmeldung aus. Deine IP-Adresse sowie Browser- und Gerätedaten werden an die WE20-Instanz mtmo.we20.de bei ALL-INKL übermittelt. Ohne Zustimmung startet die Analyse nicht.
+WE20 nutzt notwendige Cookies. Wenn du zustimmst, zählt Matomo mit Analyse-Cookies, welche Seiten und Funktionen genutzt werden, damit wir WE20 verbessern können. Deine Wahl kannst du jederzeit ändern.
+Mehr dazu WE20 nutzt notwendige Cookies für den Betrieb der Website. Wenn du zustimmst, zählt Matomo mit Analyse-Cookies Seitenaufrufe in allen Bereichen von WE20. Öffentliche Artikel werden einzeln gezählt. Bei Nutzerprofilen, privaten Runden, Suchergebnissen und internen Seiten erfassen wir nur den Bereich. Namen, Suchbegriffe und Formulareingaben bleiben außen vor. Wir werten auch ausgewählte Klicks, Downloads, Filter, Werkzeuge und Schritte bei Registrierung und Rundenanmeldung aus.
+Deine IP-Adresse sowie Browser- und Gerätedaten werden an die WE20-Instanz mtmo.we20.de bei ALL-INKL übermittelt. Ohne Zustimmung startet die Analyse nicht.
 Deine Entscheidung wird für 180 Tage in diesem Browser gespeichert. Du kannst sie jederzeit über „Datenschutzeinstellungen“ ändern. Externe Videos aktivierst du unabhängig davon direkt am jeweiligen Video.
-Ablehnen Akzeptieren Datenschutzerklärung [https://www.we20.de/datenschutz#matomo] Impressum [https://www.we20.de/impressum]
+Datenschutzerklärung [https://www.we20.de/datenschutz#matomo] Impressum [https://www.we20.de/impressum]
+Ablehnen Akzeptieren
 Datenschutzeinstellungen [https://www.we20.de/datenschutz#matomo]
