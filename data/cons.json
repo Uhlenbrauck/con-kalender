@@ -854,7 +854,7 @@
     "country": "DE",
     "lat": 51.96,
     "lon": 7.63,
-    "url": "https://rollenspiel-kompass.de/conventions/",
+    "url": "https://rollenspiel-kompass.de/conventions/kamin-con/",
     "description": "Gemütliche Pen-&-Paper-Con auf einem Hof in Münster-Mecklenbeck mit begrenztem Ticketkontingent.",
     "tags": [
       "Rollenspiel"
@@ -863,29 +863,29 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-27"
   },
   {
     "slug": "niederrheincon-2027",
     "name": "NiederrheinCon 2027",
     "start_date": "2027-05-22",
     "end_date": "2027-05-23",
-    "date_note": "laut Con-Verzeichnis (Rollenspiel-Kompass, Übersicht) 22.–23.05.2027 – Con-Seite bestätigt noch nicht",
-    "city": "Wesel (Friedrichsfeld)",
-    "address": "Veranstaltungsgelände BSV Friedrichsfeld, Wesel",
+    "date_note": "laut Con-Verzeichnis (Rollenspiel-Kompass, Detailseite) 22.–23.05.2027 in Dinslaken – Con-Seite bestätigt noch nicht",
+    "city": "Dinslaken",
+    "address": "ND-Jugendzentrum, Dinslaken",
     "country": "DE",
-    "lat": 51.62,
-    "lon": 6.66,
-    "url": "https://rollenspiel-kompass.de/conventions/",
-    "description": "Pen-&-Paper-Con am Niederrhein mit freiem Eintritt; Runden werden spontan vor Ort gebildet.",
+    "lat": 51.56,
+    "lon": 6.73,
+    "url": "https://rollenspiel-kompass.de/conventions/niederrheincon/",
+    "description": "Community-Con am Niederrhein mit Pen-&-Paper-Runden, die sich spontan vor Ort finden, dazu Brettspiele, Turniere und Workshops.",
     "tags": [
       "Rollenspiel"
     ],
-    "price": null,
-    "lodging": null,
+    "price": "Tagesticket 6 €, Wochenende 13 € (Stand 2026, nur Online-Vorverkauf)",
+    "lodging": "Zelten im angrenzenden Park möglich (Stand 2026)",
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-27"
   },
   {
     "slug": "octocon-rheine-2027",
@@ -959,13 +959,13 @@
     "name": "KeksCon Hannover 2027",
     "start_date": "2027-03-20",
     "end_date": "2027-03-21",
-    "date_note": "laut Con-Verzeichnis (Rollenspiel-Kompass) 20.–21.03.2027 – Con-Seite bestätigt noch nicht",
+    "date_note": "laut Con-Verzeichnis (Rollenspiel-Kompass, Detailseite) 20.–21.03.2027 – Con-Seite bestätigt noch nicht",
     "city": "Hannover",
     "address": "Kulturtreff Hainholz, Hannover",
     "country": "DE",
-    "lat": 52.37,
-    "lon": 9.73,
-    "url": "https://rollenspiel-kompass.de/conventions/",
+    "lat": 52.4,
+    "lon": 9.72,
+    "url": "https://rollenspiel-kompass.de/conventions/kekscon-hannover/",
     "description": "Kleine Wochenend-Con für Pen & Paper in Hannover-Hainholz; ohne Rundenvoranmeldung, keine Übernachtung.",
     "tags": [
       "Rollenspiel"
@@ -974,7 +974,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-27"
   },
   {
     "slug": "council-of-dragons-2027",
@@ -1341,7 +1341,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-27"
   },
   {
     "slug": "reu-con-2027",
@@ -1363,7 +1363,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-27"
   },
   {
     "slug": "auryn-2027",
