@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events/wald-und-wuerfel-2027-251
-ABGERUFEN: 2026-12-26T10:58:20.721Z
+ABGERUFEN: 2026-12-27T11:08:29.197Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events/wald-und-wuerfel#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -16,12 +16,12 @@ Tools
 Gefühle von A bis Z [https://www.we20.de/emotionen]
 Bestiarium [https://www.we20.de/bestiarium]
 Mythologie [https://www.we20.de/mythologie]
-Want To Play [https://www.we20.de/want-to-play]
 Szene & Kaufen
 Crowdfunding-Liste [https://www.we20.de/pen-and-paper-crowdfunding]
 Pen-and-Paper-Läden [https://www.we20.de/pen-and-paper-laeden]
 Treffpunkte
 [https://www.we20.de/events/wald-und-wuerfel#] Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
+Vereine und Treffs [https://www.we20.de/pen-and-paper-communities]
 Conventions [https://www.we20.de/events]
 Pen and Paper Discords [https://www.we20.de/pen-and-paper-discord-server]
 Pen and Paper Foren [https://www.we20.de/foren]
@@ -66,7 +66,7 @@ MarburgCon 2027 [https://www.we20.de/events/marburgcon] 7.–8. Mai 2027 · Weim
 HügelCon 2027 [https://www.we20.de/events/huegelcon] 8.–9. Mai 2027 · Tübingen
 Entfernungen sind Richtwerte nach Ort oder PLZ. Ortsdaten von GeoNames [https://www.geonames.org/] (CC BY 4.0 [https://creativecommons.org/licenses/by/4.0/]).
 [https://www.we20.de/] Ich bin Paul. WE20 ist meine Spielwiese für Pen and Paper. Du kannst sie gerne mitbenutzen.
-Auf Instagram [https://www.instagram.com/we20_official/] und Facebook [https://www.facebook.com/people/WE20/61573737657126/] teile ich Spielideen und Geschichten vom Spieltisch.
+Auf Instagram [https://www.instagram.com/we20_pnp/] und Facebook [https://www.facebook.com/people/WE20/61573737657126/] teile ich Spielideen und Geschichten vom Spieltisch.
 WE20 Discord
 Jetzt beitreten [https://discord.gg/we21]
 Entdecken
@@ -83,9 +83,9 @@ Spielen
 Spielrunden [https://www.we20.de/gruppe-finden]
 Runde anbieten [https://www.we20.de/pen-and-paper-spielleiten]
 WE20 Orakel [https://www.we20.de/orakel]
-Want to Play [https://www.we20.de/want-to-play]
 Treffpunkte
 Pen and Paper vor Ort [https://www.we20.de/pen-and-paper-vor-ort]
+Vereine und Treffs [https://www.we20.de/pen-and-paper-communities]
 Conventions [https://www.we20.de/events]
 Pen and Paper Discords [https://www.we20.de/pen-and-paper-discord-server]
 Pen and Paper Foren [https://www.we20.de/foren]
@@ -100,7 +100,7 @@ Login [https://www.we20.de/login]
 Termin eintragen [https://www.we20.de/intern/neuer-termin]
 Sprechstunde [https://www.we20.de/pen-and-paper-sprechstunde]
 Über WE20 [https://www.we20.de/ueber-uns]
-[https://discord.gg/we21] [https://bsky.app/profile/we20community.bsky.social] [https://www.facebook.com/people/WE20/61573737657126/] [https://www.instagram.com/we20_official/] [https://www.youtube.com/@WE20_official]
+[https://discord.gg/we21] [https://bsky.app/profile/we20community.bsky.social] [https://www.facebook.com/people/WE20/61573737657126/] [https://www.instagram.com/we20_pnp/] [https://www.youtube.com/@WE20_official]
 &copy; WE20 Impressum [https://www.we20.de/impressum] Datenschutz [https://www.we20.de/datenschutz] Datenschutzeinstellungen [https://www.we20.de/datenschutz#matomo] Nutzungsbedingungen [https://www.we20.de/nutzungsbedingungen]
 Hilfe
 Hilfe zur aktuellen Seite
