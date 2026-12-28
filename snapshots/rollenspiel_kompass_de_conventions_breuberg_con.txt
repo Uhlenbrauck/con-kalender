@@ -1,8 +1,8 @@
-QUELLE: https://rollenspiel-kompass.de/conventions/feencon/
-ABGERUFEN: 2026-12-27T11:05:26.072Z
+QUELLE: https://rollenspiel-kompass.de/conventions/breuberg-con/
+ABGERUFEN: 2026-12-28T12:57:54.548Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
-Skip to content [https://rollenspiel-kompass.de/conventions/feencon/#content]
+Skip to content [https://rollenspiel-kompass.de/conventions/breuberg-con/#content]
 [https://rollenspiel-kompass.de/]
 Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
@@ -21,67 +21,48 @@ Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Start [https://rollenspiel-kompass.de/]
 › Conventions [https://rollenspiel-kompass.de/conventions/]
-› FeenCon
-FeenCon
-Eine etablierte Rollenspiel-Convention mit starkem Fokus [https://rollenspiel-kompass.de/glossar/spotlight/] auf offene Spielrunden und Community-Aktivität.
-Von Janosch · Zuletzt aktualisiert am 14. August 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/feencon/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/feencon/#mitgebaut]
+› Breuberg-Con
+Breuberg-Con
+Die Con richtet sich an Midgard-Spielende und feiert 2027 ihre 25. Ausgabe.
+Von Janosch mit Verdammnis · Zuletzt aktualisiert am 8. Dezember 2026 · 1 Min. Lesezeit
+Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/breuberg-con/#bewertungen] V Von euch mitgebaut · 1 Beitrag [https://rollenspiel-kompass.de/conventions/breuberg-con/#mitgebaut]
 Nächster Termin
-Termin noch offen
-Meist Jährlich im Juni oder Juli, Samstag und Sonntag
-Anreise [https://rollenspiel-kompass.de/conventions/feencon/#anreise]
-Einordnung [https://rollenspiel-kompass.de/conventions/feencon/#einordnung]
-Gut zu wissen [https://rollenspiel-kompass.de/conventions/feencon/#gut-zu-wissen]
-Programm [https://rollenspiel-kompass.de/conventions/feencon/#programm]
-Anreise & Karte [https://rollenspiel-kompass.de/conventions/feencon/#anreise]
-Historie [https://rollenspiel-kompass.de/conventions/feencon/#historie]
-Passend dazu [https://rollenspiel-kompass.de/conventions/feencon/#passend-dazu]
-Bewertungen [https://rollenspiel-kompass.de/conventions/feencon/#bewertungen]
+28
+Juli
+28. Juli – 1. August 2027
+Mi–So · in 212 Tagen
+Bestätigt
+Anreise [https://rollenspiel-kompass.de/conventions/breuberg-con/#anreise]
+Einordnung [https://rollenspiel-kompass.de/conventions/breuberg-con/#einordnung]
+Gut zu wissen [https://rollenspiel-kompass.de/conventions/breuberg-con/#gut-zu-wissen]
+Programm [https://rollenspiel-kompass.de/conventions/breuberg-con/#programm]
+Anreise & Karte [https://rollenspiel-kompass.de/conventions/breuberg-con/#anreise]
+Historie [https://rollenspiel-kompass.de/conventions/breuberg-con/#historie]
+Passend dazu [https://rollenspiel-kompass.de/conventions/breuberg-con/#passend-dazu]
+Bewertungen [https://rollenspiel-kompass.de/conventions/breuberg-con/#bewertungen]
 Einordnung
-Die FeenCon gehört zu den bekannten Rollenspiel-Conventions im deutschsprachigen Raum und legt ihren Schwerpunkt klar auf aktive Teilnahme statt reines Zuschauen.
-Besucher:innen kommen vor allem, um spontan Spielrunden zu finden, neue Systeme kennenzulernen und sich mit der Szene zu vernetzen. Gleichzeitig sind kleinere Verlage und Community-Projekte stark präsent.
-Gut zu wissen
-Rundenanmeldung
-Vorab-Anmeldung zu Spielrunden über Conservices; während der Veranstaltung zusätzlich vor Ort am Spielrundenaushang.
-Zur Anmeldung ↗ [https://conservices.de/event/64a33344-3604-4e8b-abda-5269c880ca7d]
-Eintritt
-Tagesticket 12,50 €
-Kinder unter 12 Jahren, Mitglieder der Gilde und vorangemeldete Spielleitungen haben freien Eintritt.
-Übernachtung
-Camping / Zeltplatz · Kein Schlafplatz am Veranstaltungsort
-Keine offiziellen Übernachtungsmöglichkeiten. Zelten auf dem Gelände hinter den Turnhallen wurde bisher von der Stadt geduldet – keine Zusage.
+Als Veranstalter nennt midgard-cons.info das Midgard-Konzil.
+Gespielt wird ausschließlich Midgard. Die Teilnahme setzt allerdings eine Anmeldung voraus.
+Die Con läuft von Mittwoch bis Sonntag in der Jugendherberge auf Burg Breuberg.
 Programm
 Pen & Paper Runden
-Brettspiele
-LARP
-Workshops
-Vorträge
-Händlerbereich
-Cosplay
-Tabletop / Miniaturen
-Spielrunden-Organisation: gemischt
-Organisator: Gilde der Fantasy-Rollenspieler e. V.
+Spielrunden-Organisation: spontan vor Ort
+Organisator: Midgard-Konzil
 Anreise & Karte
-IGS Bonn-Beuel, Bonn (Beuel)
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.75013&mlon=7.148603#map=14/50.75013/7.148603]
+Jugendherberge Burg Breuberg, Breuberg
+In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=49.820341&mlon=9.040049#map=14/49.820341/9.040049]
 Historie
-Die FeenCon geht auf die frühen 1990er zurück – bereits 1994 fand sie in der Stadthalle Bonn-Bad Godesberg statt, die bis 2019 Gastgeberin blieb. 2020 lief die Con pandemiebedingt nur online als FeenConline, 2021 gemeinsam mit der KrähenCon unter dem Namen KrähenFee. Seit 2022 wird sie unter neuer Vereinsführung der Gilde der Fantasy-Rollenspieler e. V. an der IGS Bonn-Beuel ausgerichtet.
-2026
-11.–12.07.2026 · IGS Bonn-Beuel, Bonn
-2025
-05.–07.07.2025 · IGS Bonn-Beuel, Bonn
-2024
-29.–30.06.2024 · IGS Bonn-Beuel, Bonn
-2023
-17.–18.06.2023 · IGS Bonn-Beuel, Bonn
-2022
-25.–26.06.2022 · IGS Bonn-Beuel, Bonn
+Die Ausgabe 2027 ist als 25. Breuberg-Con und Jubiläums-Con angekündigt.
 Impressionen
+Passend dazu
+Regelwerke
+Midgard [https://rollenspiel-kompass.de/regelwerk/midgard/]
+Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
 Bewertungen
 Noch nicht bewertet
-Warst du schon bei FeenCon? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Warst du schon bei Breuberg-Con? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
 Als Erste:r bewerten
-FeenCon bewerten
+Breuberg-Con bewerten
 Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
 Organisation
 1,0 Würfel
@@ -146,36 +127,33 @@ Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-ko
 Abbrechen
 Bewertung senden
 Diese Convention bewerten
-Auf einen Blick Termin offen
+Auf einen Blick Bestätigt
+Nächster Termin
+28.07.–01.08.2027
 Typ / Fokus
-Gemischt
+Pen & Paper
 Größe
-500-2000
-Zielgruppe
-Einsteiger · Veteranen
+<200
 Häufigkeit
 Jährlich
 Rhythmus
-Jährlich im Juni oder Juli, Samstag und Sonntag
+Jährlich seit 2004 im Sommer (Ende Juli oder August); 2027 Mittwoch bis Sonntag
 Ort
-Bonn (Beuel), Nordrhein-Westfalen
-Tagesticket
-12,50 € · Kinder unter 12 Jahren, Mitglieder der Gilde und vorangemeldete Spielleitungen haben freien Eintritt.
+Breuberg, Hessen
 Orga
-gemischt
-Übernachtung
-Camping · Keine
+spontan vor Ort
 Aktualisiert
-14.08.2026
-Webseite ↗ [https://www.feencon.de/]
-Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
+08.12.2026
+Webseite ↗ [https://www.midgard-cons.info/]
+V 1 mitgebaut · Wer? [https://rollenspiel-kompass.de/conventions/breuberg-con/#mitgebaut] · mithelfen → [https://rollenspiel-kompass.de/mitmachen/]
 Von euch mitgebaut
-Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
+V 1 Beitrag
+Ergänzt von Verdammnis · geprüft vom Team
 Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
 Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
-Erfahrung teilen [https://rollenspiel-kompass.de/conventions/feencon/#bewertungen]
-Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Erfahrung teilen [https://rollenspiel-kompass.de/conventions/breuberg-con/#bewertungen]
+Mitbauen [https://rollenspiel-kompass.de/mitmachen/]
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
 [https://www.instagram.com/rollenspiel.kompass/]
 Datenbank
@@ -191,7 +169,7 @@ Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
 Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
 Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
-Page load link [https://rollenspiel-kompass.de/conventions/feencon/#]
+Page load link [https://rollenspiel-kompass.de/conventions/breuberg-con/#]
 Newsletter
 Kompass-Newsletter
 Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
@@ -218,18 +196,18 @@ Die technische Speicherung oder der Zugriff, der ausschließlich zu anonymen sta
 Marketing
 Marketing
 Die technische Speicherung oder der Zugriff ist erforderlich, um Nutzerprofile zu erstellen, um Werbung zu versenden oder um den Nutzer auf einer Website oder über mehrere Websites hinweg zu ähnlichen Marketingzwecken zu verfolgen.
-Optionen verwalten [https://rollenspiel-kompass.de/conventions/feencon/#]
-Dienste verwalten [https://rollenspiel-kompass.de/conventions/feencon/#]
-Verwalten von {vendor_count}-Lieferanten [https://rollenspiel-kompass.de/conventions/feencon/#]
+Optionen verwalten [https://rollenspiel-kompass.de/conventions/breuberg-con/#]
+Dienste verwalten [https://rollenspiel-kompass.de/conventions/breuberg-con/#]
+Verwalten von {vendor_count}-Lieferanten [https://rollenspiel-kompass.de/conventions/breuberg-con/#]
 Lese mehr über diese Zwecke [https://cookiedatabase.org/tcf/purposes/]
 Akzeptieren
 Ablehnen
 Einstellungen ansehen
 Einstellungen speichern
-Einstellungen ansehen [https://rollenspiel-kompass.de/conventions/feencon/#]
-{title} [https://rollenspiel-kompass.de/conventions/feencon/#]
-{title} [https://rollenspiel-kompass.de/conventions/feencon/#]
-{title} [https://rollenspiel-kompass.de/conventions/feencon/#]
+Einstellungen ansehen [https://rollenspiel-kompass.de/conventions/breuberg-con/#]
+{title} [https://rollenspiel-kompass.de/conventions/breuberg-con/#]
+{title} [https://rollenspiel-kompass.de/conventions/breuberg-con/#]
+{title} [https://rollenspiel-kompass.de/conventions/breuberg-con/#]
 Einwilligung verwalten
 Go to Top
-[https://rollenspiel-kompass.de/conventions/feencon/#]
+[https://rollenspiel-kompass.de/conventions/breuberg-con/#]

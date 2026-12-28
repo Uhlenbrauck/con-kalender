@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/
-ABGERUFEN: 2026-12-27T11:04:34.000Z
+ABGERUFEN: 2026-12-28T12:57:16.940Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/#content]
@@ -32,7 +32,7 @@ Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/]
 Hackenheim · Rheinland-Pfalz · 8.–10. Januar 2027
 Tabletop- und Wargaming-Convention im Bonnheimer Hof in Hackenheim bei Bad Kreuznach, mit Präsentationstischen, Workshops und Händlern.
 Mehr erfahren → [https://rollenspiel-kompass.de/conventions/szenario-con/]
-46
+48
 Conventions gelistet
 8
 Bundesländer
@@ -54,7 +54,7 @@ Bring & Buy
 Cosplay
 Tabletop / Miniaturen
 Filter
-46 Conventions
+48 Conventions
 Suche
 In deiner Nähe Wieder da
 25 km 50 km 100 km 150 km
@@ -104,9 +104,9 @@ Cosplay
 Tabletop / Miniaturen
 Zurücksetzen [https://rollenspiel-kompass.de/conventions/]
 Ergebnisse anzeigen
-46 Conventions · 36 mit Termin
+48 Conventions · 38 mit Termin
 Liste Liste + Karte
-Januar 2027 2 Conventions
+Januar 2027 3 Conventions
 8
 Jan.
 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/]
@@ -130,6 +130,19 @@ Workshops
 Kleine, community-getriebene Pen-&-Paper-Convention mit Fokus auf Spielrunden und Austausch
 Baden-Württemberg
 WO Von euch mitgebaut · 1
+15
+Jan.
+FR
+F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/]
+Freudenstadt · 15.–17. Januar 2027
+<200
+Pen & Paper
+Brettspiele
+Tabletop
++1
+Der F.R.O.S.T. ist das Rollenspieltreffen der Runde der Ringgeister in der Turn- und Festhalle Freudenstadt.
+Baden-Württemberg
+V Von euch mitgebaut · 1
 Februar 2027 4 Conventions
 6
 Feb.
@@ -444,7 +457,7 @@ Workshops
 Die LindenCon in Leipzig zählt zu den etablierten Pen-&-Paper-Conventions Mitteldeutschlands und verbindet Rollenspiel mit weiteren Brettspielhobbys.
 Sachsen
 Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-Juli 2027 1 Convention
+Juli 2027 2 Conventions
 24
 Juli
 Krönchen Con [https://rollenspiel-kompass.de/conventions/kroenchen-con/]
@@ -458,6 +471,16 @@ Convention in Siegen mit Fokus auf Pen & Paper, Gaming, Tabletop und Popkultur.
 Nordrhein-Westfalen
 4,9 · 7
 A MD M +4 Von euch mitgebaut · 7
+28
+Juli
+BC
+Breuberg-Con [https://rollenspiel-kompass.de/conventions/breuberg-con/]
+Breuberg · 28. Juli – 1. August 2027
+<200
+Pen & Paper
+Die Breuberg-Con ist eine mehrtägige Midgard-Convention in der Jugendherberge Burg Breuberg im Odenwald.
+Hessen
+V Von euch mitgebaut · 1
 August 2027 3 Conventions
 6
 Aug.
@@ -525,18 +548,18 @@ Termin folgt 10 Conventions
 Kennst du den nächsten Termin? Trag ihn ein [https://rollenspiel-kompass.de/mitmachen/] und hilf allen bei der Planung.
 Aschentage Ludwigshafen am Rhein Mitbauen [https://rollenspiel-kompass.de/conventions/aschentage/] Council of Dragons Göttingen Mitbauen [https://rollenspiel-kompass.de/conventions/council-of-dragons/] FeenCon Bonn (Beuel) Mitbauen [https://rollenspiel-kompass.de/conventions/feencon/] HamsterCon Mörfelden-Walldorf Mitbauen [https://rollenspiel-kompass.de/conventions/hamstercon/] Kamin-CON Münster Mitbauen [https://rollenspiel-kompass.de/conventions/kamin-con/] Pen & Paper Con Karben Karben Mitbauen [https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/] SagaCon Osnabrück Osnabrück Mitbauen [https://rollenspiel-kompass.de/conventions/sagacon-osnabrueck/] SommerCon Osnabrück Osnabrück Mitbauen [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/] Vienna Fantasy Gaming & Roleplay Convention Wien Mitbauen [https://rollenspiel-kompass.de/conventions/vienna-fantasy-gaming-roleplay-convention/] WinterCon Osnabrück Osnabrück Mitbauen [https://rollenspiel-kompass.de/conventions/wintercon-osnabrueck/]
 Fragen & Antworten
-Was kostet eine Pen-&-Paper-Convention?
-[https://rollenspiel-kompass.de/conventions/#collapse-1-1001967]
-Das hängt vom Veranstalter ab. Neben kostenlosen Vereinstreffen gibt es auch mehrtägige Veranstaltungen mit Eintritt.
 Gibt es auch Conventions für Einsteiger?
 [https://rollenspiel-kompass.de/conventions/#collapse-1-1001965]
 Ja. Viele Veranstaltungen bieten offene Spielrunden und unterstützen Besucher ohne Vorkenntnisse.
-Wie finde ich neue Conventions in diesem Bundesland?
-[https://rollenspiel-kompass.de/conventions/#collapse-1-1001969]
-Diese Übersichtsseite wird regelmäßig erweitert. Ein Blick lohnt sich daher auch vor der nächsten Rollenspiel-Saison.
 Wann finden Pen-&-Paper-Conventions in diesem Bundesland statt?
 [https://rollenspiel-kompass.de/conventions/#collapse-1-1001963]
 Die meisten Veranstaltungen verteilen sich über das gesamte Jahr. Viele größere Conventions finden an Wochenenden statt.
+Was kostet eine Pen-&-Paper-Convention?
+[https://rollenspiel-kompass.de/conventions/#collapse-1-1001967]
+Das hängt vom Veranstalter ab. Neben kostenlosen Vereinstreffen gibt es auch mehrtägige Veranstaltungen mit Eintritt.
+Wie finde ich neue Conventions in diesem Bundesland?
+[https://rollenspiel-kompass.de/conventions/#collapse-1-1001969]
+Diese Übersichtsseite wird regelmäßig erweitert. Ein Blick lohnt sich daher auch vor der nächsten Rollenspiel-Saison.
 Mitmachen
 Mitmachen beim Rollenspiel-Kompass
 Rollenspiel-Kompass ist ein redaktionell gepflegtes Wiki rund um Pen-&-Paper-Rollenspiele: Regelwerke, Schnellstarter, Conventions und Verlage – strukturiert erfasst, eingeordnet und verständlich aufbereitet. Kein fertiges Produkt, sondern ein wachsendes Projekt, das von Menschen lebt, die das Hobby kennen und mögen.

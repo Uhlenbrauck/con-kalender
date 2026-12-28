@@ -1,5 +1,5 @@
 QUELLE: https://www.pelmke.de/veranstaltungen/
-ABGERUFEN: 2026-12-27T11:06:27.568Z
+ABGERUFEN: 2026-12-28T12:59:03.173Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.pelmke.de/veranstaltungen/#content]
@@ -83,10 +83,6 @@ Pelmke bei Insta [https://www.instagram.com/kulturzentrumpelmke/]
 Kino Babylon bei Insta [https://www.instagram.com/kinobabylon/]
 Home [https://www.pelmke.de/] // Veranstaltungen
 Veranstaltungen
-Mi. 23.12., 22:00 Uhr
-Blau unterm Baum [https://www.pelmke.de/veranstaltungen/blau-unterm-baum/]
-So. 27.12., 15:00 Uhr
-Leselounge im Kinocafé [https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6/]
 Mo. 28.12., 19:30 Uhr
 DRECKSACK – musikalische Lesung mit Damian Copp & Sven Söhnchen [https://www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-copp-sven-soehnchen/]
 Do. 31.12., 22:00 Uhr
@@ -115,18 +111,16 @@ Fr. 29.01.2027, 20:00 Uhr
 FRANK’S WHITE CANVAS // Support: Neue Paranoia [https://www.pelmke.de/veranstaltungen/franks-white-canvas-support-neue-paranoia/]
 Sa. 30.01.2027, 19:00 Uhr
 Kleidertauschbörse [https://www.pelmke.de/veranstaltungen/kleidertauschboerse-4/]
+Sa. 30.01.2027, 19:30 Uhr
+Musikvideokino [https://www.pelmke.de/veranstaltungen/musikvideokino/]
+So. 31.01.2027, 15:00 Uhr
+Leselounge im Kinocafé [https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-9/]
 1 Vor [https://www.pelmke.de/veranstaltungen/page/2/]
 Nächstes Event
-Mi. 23.12., 22:00 Uhr
-Blau unterm Baum [https://www.pelmke.de/veranstaltungen/blau-unterm-baum/]
-[https://www.pelmke.de/veranstaltungen/blau-unterm-baum/]
-weitere Highlights
-So. 27.12., 15:00 Uhr
-Leselounge im Kinocafé [https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6/]
-[https://www.pelmke.de/veranstaltungen/leselounge-im-kinocafe-6/]
 Mo. 28.12., 19:30 Uhr
 DRECKSACK – musikalische Lesung mit Damian Copp & Sven Söhnchen [https://www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-copp-sven-soehnchen/]
 [https://www.pelmke.de/veranstaltungen/drecksack-musikalische-lesung-mit-damian-copp-sven-soehnchen/]
+weitere Highlights
 Do. 31.12., 22:00 Uhr
 Nevermind 2026 – here’s 2027 [https://www.pelmke.de/veranstaltungen/nevermind-2026-heres-2027/]
 [https://www.pelmke.de/veranstaltungen/nevermind-2026-heres-2027/]
@@ -137,6 +131,12 @@ Opener: Stefan Otto (Hagen) [https://www.pelmke.de/veranstaltungen/der-klangtepp
 Fr. 15.01.2027, 20:00 Uhr
 Poetry Slam – moderiert von Jan Schmidt [https://www.pelmke.de/veranstaltungen/poetry-slam-moderiert-von-jan-schmidt-2/]
 [https://www.pelmke.de/veranstaltungen/poetry-slam-moderiert-von-jan-schmidt-2/]
+Sa. 16.01.2027, 20:00 Uhr
+DAS GROßE LOS – Kneipenkonzert [https://www.pelmke.de/veranstaltungen/das-grosse-los-kneipenkonzert/]
+[https://www.pelmke.de/veranstaltungen/das-grosse-los-kneipenkonzert/]
+So. 17.01.2027, 18:00 Uhr
+Mit »Pelmke kulinarisch« um die Welt – Winterküche [https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-winterkueche/]
+[https://www.pelmke.de/veranstaltungen/mit-pelmke-kulinarisch-um-die-welt-winterkueche/]
 Toggle Navigation Impressum [https://www.pelmke.de/impressum/]
 Datenschutzerklärung [https://www.pelmke.de/datenschutzerklaerung/]
 Kino-Programm [https://www.pelmke.de/kino/kino-programm/]
