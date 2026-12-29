@@ -348,7 +348,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-25"
+    "checked_at": "2026-12-29"
   },
   {
     "slug": "heinzcon-2027",
@@ -1040,7 +1040,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-25"
+    "checked_at": "2026-12-29"
   },
   {
     "slug": "aschentage-2027",
@@ -1084,7 +1084,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-29"
   },
   {
     "slug": "polaris-hamburg-2027",
@@ -1106,7 +1106,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-11-28"
+    "checked_at": "2026-12-29"
   },
   {
     "slug": "templecon-of-darkness-2027",
@@ -1700,7 +1700,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-25",
+    "checked_at": "2026-12-29",
     "slug": "pelmke-rollenspielabend-naechster",
     "name": "Der Rollenspielabend (Pelmke)",
     "start_date": null,
