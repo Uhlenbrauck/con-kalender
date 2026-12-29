@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/breuberg-con/
-ABGERUFEN: 2026-12-28T12:57:54.548Z
+ABGERUFEN: 2026-12-29T12:20:38.886Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/breuberg-con/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 28
 Juli
 28. Juli – 1. August 2027
-Mi–So · in 212 Tagen
+Mi–So · in 211 Tagen
 Bestätigt
 Anreise [https://rollenspiel-kompass.de/conventions/breuberg-con/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/breuberg-con/#einordnung]

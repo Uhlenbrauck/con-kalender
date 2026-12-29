@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events/saarcon-2027-244
-ABGERUFEN: 2026-12-28T12:59:49.522Z
+ABGERUFEN: 2026-12-29T12:22:28.832Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events/saarcon#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -107,7 +107,7 @@ Termin eintragen [https://www.we20.de/intern/neuer-termin]
 Sprechstunde [https://www.we20.de/pen-and-paper-sprechstunde]
 Über WE20 [https://www.we20.de/ueber-uns]
 [https://discord.gg/we21] [https://bsky.app/profile/we20community.bsky.social] [https://www.facebook.com/people/WE20/61573737657126/] [https://www.instagram.com/we20_pnp/] [https://www.youtube.com/@WE20_official]
-&copy; WE20 Impressum [https://www.we20.de/impressum] Datenschutz [https://www.we20.de/datenschutz] Datenschutzeinstellungen [https://www.we20.de/datenschutz#matomo] Nutzungsbedingungen [https://www.we20.de/nutzungsbedingungen]
+&copy; WE20 Impressum [https://www.we20.de/impressum] Datenschutz [https://www.we20.de/datenschutz] Nutzungsbedingungen [https://www.we20.de/nutzungsbedingungen]
 Hilfe
 Hilfe zur aktuellen Seite
 Kurze Orientierung zur aktuellen Seite.
@@ -124,11 +124,3 @@ Schließen
 Website Art der Meldung Inhalt melden User melden Technisches Problem Sonstiges Kurzinfo optional Beschreibung
 Abbrechen Meldung senden
 ↑
-&times; Cookies und Webanalyse
-WE20 nutzt notwendige Cookies. Wenn du zustimmst, zählt Matomo mit Analyse-Cookies, welche Seiten und Funktionen genutzt werden, damit wir WE20 verbessern können. Deine Wahl kannst du jederzeit ändern.
-Mehr dazu WE20 nutzt notwendige Cookies für den Betrieb der Website. Wenn du zustimmst, zählt Matomo mit Analyse-Cookies Seitenaufrufe in allen Bereichen von WE20. Öffentliche Artikel werden einzeln gezählt. Bei Nutzerprofilen, privaten Runden, Suchergebnissen und internen Seiten erfassen wir nur den Bereich. Namen, Suchbegriffe und Formulareingaben bleiben außen vor. Wir werten auch ausgewählte Klicks, Downloads, Filter, Werkzeuge und Schritte bei Registrierung und Rundenanmeldung aus.
-Deine IP-Adresse sowie Browser- und Gerätedaten werden an die WE20-Instanz mtmo.we20.de bei ALL-INKL übermittelt. Ohne Zustimmung startet die Analyse nicht.
-Deine Entscheidung wird für 180 Tage in diesem Browser gespeichert. Du kannst sie jederzeit über „Datenschutzeinstellungen“ ändern. Externe Videos aktivierst du unabhängig davon direkt am jeweiligen Video.
-Datenschutzerklärung [https://www.we20.de/datenschutz#matomo] Impressum [https://www.we20.de/impressum]
-Ablehnen Akzeptieren
-Datenschutzeinstellungen [https://www.we20.de/datenschutz#matomo]

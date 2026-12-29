@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/cave-con/
-ABGERUFEN: 2026-12-28T12:57:23.297Z
+ABGERUFEN: 2026-12-29T12:20:03.668Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/cave-con/#content]
@@ -30,7 +30,7 @@ Nächster Termin
 12
 Feb.
 12.–14. Februar 2027
-Fr–So · in 46 Tagen
+Fr–So · in 45 Tagen
 Bestätigt
 Anreise [https://rollenspiel-kompass.de/conventions/cave-con/#anreise]
 Einordnung [https://rollenspiel-kompass.de/conventions/cave-con/#einordnung]
