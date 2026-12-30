@@ -1,152 +1,73 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/eternal-convention/
-ABGERUFEN: 2026-12-29T12:20:27.883Z
+ABGERUFEN: 2026-12-30T11:46:43.999Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/eternal-convention/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› Eternal Convention
+Conventions [https://rollenspiel-kompass.de/conventions/]
 Eternal Convention
-Die Con läuft über das Pfingstwochenende in einer Burg-Jugendherberge und zieht laut Veranstalter Gäste aus mehr als einem Dutzend Ländern an.
-Von Janosch mit Verdammnis · Zuletzt aktualisiert am 1. Dezember 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/eternal-convention/#bewertungen] V Von euch mitgebaut · 1 Beitrag [https://rollenspiel-kompass.de/conventions/eternal-convention/#mitgebaut]
-Nächster Termin
-14
-Mai
-14.–17. Mai 2027
-Fr–Mo · in 136 Tagen
-Bestätigt
-Anreise [https://rollenspiel-kompass.de/conventions/eternal-convention/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Eternal Convention
+Bestätigter Termin
+14.–17. Mai 2027 14.–17. Mai 2027
+Fr–Mo · in 135 Tagen
+Jugendherberge Burg Stahleck, Bacharach · Alle Conventions in Rheinland-Pfalz [https://rollenspiel-kompass.de/conventions/bundesland/rheinland-pfalz/]
+Webseite (externe Seite, neuer Tab) [https://eternal-con.de/de/home]Anreise [https://rollenspiel-kompass.de/conventions/eternal-convention/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=Eternal%20Convention&dates=20270514/20270518&details=Die%20Eternal%20Convention%20ist%20eine%20familienfreundliche%20Rollenspiel-Convention%20des%20Eternal%20Convention%20e.V.%20auf%20Burg%20Stahleck%20in%20Bacharach.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Feternal-convention%2F&location=Jugendherberge%20Burg%20Stahleck%2C%20Burg%20Stahleck%2C%2055422%20Bacharach%2C%20Bacharach]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=Eternal%20Convention&startdt=2027-05-13T22%3A00%3A00Z&enddt=2027-05-17T22%3A00%3A00Z&body=Die%20Eternal%20Convention%20ist%20eine%20familienfreundliche%20Rollenspiel-Convention%20des%20Eternal%20Convention%20e.V.%20auf%20Burg%20Stahleck%20in%20Bacharach.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Feternal-convention%2F&location=Jugendherberge%20Burg%20Stahleck%2C%20Burg%20Stahleck%2C%2055422%20Bacharach%2C%20Bacharach]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=Eternal%20Convention&st=20270513T220000Z&et=20270517T220000Z&desc=Die%20Eternal%20Convention%20ist%20eine%20familienfreundliche%20Rollenspiel-Convention%20des%20Eternal%20Convention%20e.V.%20auf%20Burg%20Stahleck%20in%20Bacharach.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Feternal-convention%2F&in_loc=Jugendherberge%20Burg%20Stahleck%2C%20Burg%20Stahleck%2C%2055422%20Bacharach%2C%20Bacharach]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/eternal-convention/?rspk_convention_ics=1010118]
+Die Eternal Convention ist eine familienfreundliche Rollenspiel-Convention des Eternal Convention e.V. auf Burg Stahleck in Bacharach.
+Von Janosch und Verdammnis
+Zuletzt aktualisiert am 1. Dezember 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/eternal-convention/#bewertungen]
+1 Beitrag zur Seite [https://rollenspiel-kompass.de/conventions/eternal-convention/#mitgebaut]
+Größe unter 200 Gäste
+Zielgruppe Familien
 Einordnung [https://rollenspiel-kompass.de/conventions/eternal-convention/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/eternal-convention/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/eternal-convention/#programm]
 Anreise & Karte [https://rollenspiel-kompass.de/conventions/eternal-convention/#anreise]
-Historie [https://rollenspiel-kompass.de/conventions/eternal-convention/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/eternal-convention/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/eternal-convention/#bewertungen]
 Einordnung
+Die Con läuft über das Pfingstwochenende in einer Burg-Jugendherberge und zieht laut Veranstalter Gäste aus mehr als einem Dutzend Ländern an.
 Veranstalter ist der Eternal Convention e.V. Die Ausgabe 2027 steht unter dem Motto „Forgotten Cults“.
 Gespielt werden Rollenspielrunden über vier Tage. Die Anmeldung öffnet am 1. Januar 2027.
 Austragungsort ist die mittelalterliche Burg Stahleck über dem Rhein. Sie dient heute als Jugendherberge.
+Auf einen Blick
+Typ / Fokus Pen & Paper
+Häufigkeit Jährlich
+Rhythmus Pfingsten
+Orga spontan vor Ort
+Webseite (externe Seite, neuer Tab) [https://eternal-con.de/de/home]
 Gut zu wissen
-Rundenanmeldung
-Noch nicht offen · ab 01.01.2027, 00:00
-Programm
-Pen & Paper Runden
-Spielrunden-Organisation: spontan vor Ort
-Organisator: The Eternal Convention e.V.
-Anreise & Karte
-Jugendherberge Burg Stahleck, Bacharach
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.05857&mlon=7.766055#map=14/50.05857/7.766055]
-Impressionen
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei Eternal Convention? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-Eternal Convention bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-14.–17.05.2027
-Anmeldung ab
-01.01.2027
-Typ / Fokus
-Pen & Paper
-Größe
-<200
-Zielgruppe
-Familien
-Häufigkeit
-Jährlich
-Rhythmus
-Pfingsten
-Ort
-Bacharach, Rheinland-Pfalz
-Orga
-spontan vor Ort
-Aktualisiert
-01.12.2026
-Webseite ↗ [https://eternal-con.de/de/home]
-V 1 mitgebaut · Wer? [https://rollenspiel-kompass.de/conventions/eternal-convention/#mitgebaut] · mithelfen → [https://rollenspiel-kompass.de/mitmachen/]
+Rundenanmeldung Noch nicht offen · ab 01.01.2027, 00:00
 Von euch mitgebaut
 V 1 Beitrag
 Ergänzt von Verdammnis · geprüft vom Team
@@ -155,21 +76,75 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/eternal-convention/#bewertungen]
 Mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Pen & Paper Runden
+Organisator: The Eternal Convention e.V.
+Anreise & Karte
+Burg Stahleck, 55422 Bacharach
+Jugendherberge Burg Stahleck, Bacharach
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=50.05857&mlon=7.766055#map=14/50.05857/7.766055]
+Passend dazu
+Weitere Conventions in Rheinland-Pfalz
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+10.–11. April 2027 Altdorfer Brett- & Rollenspiel-Con [https://rollenspiel-kompass.de/conventions/altdorfer-brett-rollenspiel-con/] Altdorf (Pfalz) · Rheinland-Pfalz
+4.–6. Juni 2027 WolperCon [https://rollenspiel-kompass.de/conventions/wolpercon/] Kirchen (Sieg) · Rheinland-Pfalz
+Als Nächstes
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+12.–14. Februar 2027 Cave-Con [https://rollenspiel-kompass.de/conventions/cave-con/] Aschaffenburg · Bayern
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei Eternal Convention? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/eternal-convention/#rk2-bw-neu-1010118]
+Eternal Convention bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/eternal-convention/#]
 Newsletter
 Kompass-Newsletter

@@ -1,39 +1,55 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/bavariacon/
-ABGERUFEN: 2026-12-29T12:20:02.488Z
+ABGERUFEN: 2026-12-30T11:46:20.582Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/bavariacon/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› BavariaCon
+Conventions [https://rollenspiel-kompass.de/conventions/]
 BavariaCon
-Regionale bis überregionale Rollenspiel-Convention im Großraum München mit Fokus [https://rollenspiel-kompass.de/glossar/spotlight/] auf Spielrunden und begleitendem Markt-/Rahmenprogramm.
-Von Janosch · Zuletzt aktualisiert am 22. Oktober 2026 · 1 Min. Lesezeit
-4,6 / 5 · 1 Bewertung [https://rollenspiel-kompass.de/conventions/bavariacon/#bewertungen] C Von euch mitgebaut · 1 Beitrag [https://rollenspiel-kompass.de/conventions/bavariacon/#mitgebaut]
-Nächster Termin
-6
-Feb.
-6.–7. Februar 2027
-Sa–So · in 39 Tagen
-Bestätigt
-Ticket-Shop ↗ [https://pretix.eu/bavariacon/2027/]
-Anreise [https://rollenspiel-kompass.de/conventions/bavariacon/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+BavariaCon
+Bestätigter Termin
+6.–7. Februar 2027 6.–7. Februar 2027
+Sa–So · in 38 Tagen
+Stadthalle Germering, Germering · Alle Conventions in Bayern [https://rollenspiel-kompass.de/conventions/bundesland/bayern/]
+Ticket-Shop (externe Seite, neuer Tab) [https://pretix.eu/bavariacon/2027/]Anreise [https://rollenspiel-kompass.de/conventions/bavariacon/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=BavariaCon&dates=20270206T090000Z/20270207T170000Z&details=Zweit%C3%A4gige%20Rollenspiel-Convention%20bei%20M%C3%BCnchen%20mit%20Pen-%26-Paper-Runden%2C%20Brettspielen%2C%20Tabletop%20sowie%20Marktplatz%20mit%20H%C3%A4ndler%3Ainnen%20und%20K%C3%BCnstler%3Ainnen.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fbavariacon%2F&location=Stadthalle%20Germering%2C%20Landsberger%20Str.%2039%2C%2082110%20Germering%2C%20Germering]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=BavariaCon&startdt=2027-02-06T09%3A00%3A00Z&enddt=2027-02-07T17%3A00%3A00Z&body=Zweit%C3%A4gige%20Rollenspiel-Convention%20bei%20M%C3%BCnchen%20mit%20Pen-%26-Paper-Runden%2C%20Brettspielen%2C%20Tabletop%20sowie%20Marktplatz%20mit%20H%C3%A4ndler%3Ainnen%20und%20K%C3%BCnstler%3Ainnen.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fbavariacon%2F&location=Stadthalle%20Germering%2C%20Landsberger%20Str.%2039%2C%2082110%20Germering%2C%20Germering]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=BavariaCon&st=20270206T090000Z&et=20270207T170000Z&desc=Zweit%C3%A4gige%20Rollenspiel-Convention%20bei%20M%C3%BCnchen%20mit%20Pen-%26-Paper-Runden%2C%20Brettspielen%2C%20Tabletop%20sowie%20Marktplatz%20mit%20H%C3%A4ndler%3Ainnen%20und%20K%C3%BCnstler%3Ainnen.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fbavariacon%2F&in_loc=Stadthalle%20Germering%2C%20Landsberger%20Str.%2039%2C%2082110%20Germering%2C%20Germering]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/bavariacon/?rspk_convention_ics=1000414]
+Zweitägige Rollenspiel-Convention bei München mit Pen-&-Paper-Runden, Brettspielen, Tabletop sowie Marktplatz mit Händler:innen und Künstler:innen.
+Von Janosch
+Zuletzt aktualisiert am 22. Oktober 2026
+1 Min. Lesezeit
+1 Bewertung [https://rollenspiel-kompass.de/conventions/bavariacon/#bewertungen]
+1 Beitrag zur Seite [https://rollenspiel-kompass.de/conventions/bavariacon/#mitgebaut]
+Eintritt 14,17 €
+Größe 200 bis 500 Gäste
+Zielgruppe Einsteiger, Familien, Veteranen, Kinderfreundlich
 Einordnung [https://rollenspiel-kompass.de/conventions/bavariacon/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/bavariacon/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/bavariacon/#programm]
@@ -42,160 +58,22 @@ Historie [https://rollenspiel-kompass.de/conventions/bavariacon/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/bavariacon/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/bavariacon/#bewertungen]
 Einordnung
+Regionale bis überregionale Rollenspiel-Convention im Großraum München mit Fokus [https://rollenspiel-kompass.de/glossar/spotlight/] auf Spielrunden und begleitendem Markt-/Rahmenprogramm.
 Die BavariaCon wird vom Nerds United e.V. getragen und ist 2026 in ihrer 7. Auflage erstmals als Zwei-Tage-Format angekündigt.
 Inhaltlich steht das aktive Mitspielen im Zentrum: Spielrunden werden von Spielleiter*innen angeboten, parallel wird ein Rahmenprogramm inklusive Händler- und Künstlerbereich angekündigt.
 Für die Rundeplanung setzt die Con auf Conservices : Runden können eingetragen werden; die Anmeldung für Spieler*innen wird „wenige Tage vor der Con“ freigeschaltet.
-Gut zu wissen
-Rundenanmeldung
-Noch nicht offen · Spielleitungen tragen Runden über Conservices ein. Für Spielende wird die Anmeldung wenige Tage vor der Con freigeschaltet, zusätzlich Eintragen vor Ort möglich.
-Zur Anmeldung ↗ [https://nerds-united-ev.de/bavariacon/rollenspielrunden/]
-Eintritt
-14,17 €
-Verpflegung
-Gastronomie / Catering vor Ort · Umgebung fußläufig
-Caterer der Stadthalle Germering. Eigene Speisen und Getränke dürfen nicht mitgebracht werden. In der Umgebung weitere Angebote.
-Programm
-Pen & Paper Runden
-Brettspiele
-Workshops
-Vorträge
-Händlerbereich
-Artist Alley
-Tabletop / Miniaturen
-Spielrunden-Organisation: gemischt
-Organisator: Nerds United e.V. (in Kooperation mit Würfel und Schwert e.V.)
-Anreise & Karte
-ÖPNV: S-Bahn S8 bis Germering-Unterpfaffenhofen, von dort laut Stadthalle ca. 2 Minuten zu Fuß.
-Auto: Anfahrt über A96 (Ausfahrt Germering Süd) bzw. A99 (Ausfahrt München-Freiham-Mitte); Details sind auf der Stadthallen-Anfahrtsseite beschrieben.
-Parken: Tiefgarage der Stadthalle (Preisstaffelung je Stunde); außerdem Parkplatz vor der Stadthalle (tagsüber teils mit Parkscheibe, abends gebührenpflichtig; insgesamt ca. 200 Plätze laut Stadthalle).
-ÖPNV
-S-Bahn S8 bis Germering-Unterpfaffenhofen, von dort laut Stadthalle ca. 2 Minuten zu Fuß.
-Auto
-Anfahrt über A96 (Ausfahrt Germering Süd) bzw. A99 (Ausfahrt München-Freiham-Mitte); Details sind auf der Stadthallen-Anfahrtsseite beschrieben.
-Parken
-Tiefgarage der Stadthalle (Preisstaffelung je Stunde); außerdem Parkplatz vor der Stadthalle (tagsüber teils mit Parkscheibe, abends gebührenpflichtig; insgesamt ca. 200 Plätze laut Stadthalle).
-Stadthalle Germering, Germering
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=48.131156&mlon=11.36743#map=14/48.131156/11.36743]
-Historie
-Getragen vom Nerds United e.V. aus München in Kooperation mit Würfel und Schwert e.V. Die siebte Ausgabe fand 2026 statt, erstmals über zwei Tage und erstmals in der Stadthalle Germering; zuvor lag der Standort im Münchner Raum. Für die Rundenverwaltung nutzt die Con das Conservices-Portal der DreieichCon. Die Ausgabe 2026 war vollständig ausverkauft.
-2026
-14.–15.02.2026 · Stadthalle Germering, Germering
-Impressionen
-Passend dazu
-Regelwerke
-Das Schwarze Auge [https://rollenspiel-kompass.de/regelwerk/das-schwarze-auge/]
-Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
-Bewertungen
-C
-Cookie
-25. Oktober 2026
-4,6
-O 4,0
-P 5,0
-A 5,0
-L 5,0
-Pr 4,0
-Ich war 2026 auf der Bavaria Con. Es ist eine wunderschöne Halle, mit Kaffee Flatrate und Spielrunden. Schön ist das die Verlage / Händler, in einer Halle untergekommen sind. Man hat die Möglichkeit sich Mal zu unterhalten ohne das man "Kuschelt".
-Insgesamt sehr angenehme Atmosphäre, schöne Spielrunden und auch das Hotel ist Fußläufig zur Convention zu erreichen.
-Weiterlesen
-Keine Bewertung mit dieser Würfelzahl.
-O = Organisation · P = Programmangebot · A = Atmosphäre · L = Location & Erreichbarkeit · Pr = Preis-Leistung
-Neueste zuerst · Bewertungen werden vor der Freigabe geprüft
-Diese Convention bewerten
-BavariaCon bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Auf einen Blick Bestätigt
-Nächster Termin
-06.–07.02.2027
-Typ / Fokus
-Gemischt
-Größe
-200-500
-Zielgruppe
-Einsteiger · Familien · Veteranen · Kinderfreundlich
-Häufigkeit
-Jährlich
-Rhythmus
-Jährlich im Februar, Samstag und Sonntag
-Ort
-Germering, Bayern
-Eintritt
-14,17 €
-Orga
-gemischt
-Verpflegung
-Vor Ort · Umgebung
-Aktualisiert
-22.10.2026
-Ticket-Shop [https://pretix.eu/bavariacon/2027/]
-Webseite ↗ [https://nerds-united-ev.de/bavariacon/]
-Discord ↗ [https://discord.com/invite/QstzhSnEjD]
-Instagram ↗ [https://www.instagram.com/nerds_united_ev/]
-Facebook ↗ [https://www.facebook.com/events/stadthalle-germering/bavariacon-2026-s%C3%BCddeutschlands-gr%C3%B6%C3%9Fte-rollenspiel-convention/1010283427908423/]
+Auf einen Blick
+Typ / Fokus Gemischt
+Rhythmus Jährlich im Februar, Samstag und Sonntag
+Orga gemischt
+Webseite (externe Seite, neuer Tab) [https://nerds-united-ev.de/bavariacon/]
+Discord (externe Seite, neuer Tab) [https://discord.com/invite/QstzhSnEjD]
+Instagram (externe Seite, neuer Tab) [https://www.instagram.com/nerds_united_ev/]
+Facebook (externe Seite, neuer Tab) [https://www.facebook.com/events/stadthalle-germering/bavariacon-2026-s%C3%BCddeutschlands-gr%C3%B6%C3%9Fte-rollenspiel-convention/1010283427908423/]
 E-Mail [mailto:kontakt@bavariacon.de]
-C 1 mitgebaut · Wer? [https://rollenspiel-kompass.de/conventions/bavariacon/#mitgebaut] · mithelfen → [https://rollenspiel-kompass.de/mitmachen/]
+Gut zu wissen
+Rundenanmeldung Noch nicht offen · Spielleitungen tragen Runden über Conservices ein. Für Spielende wird die Anmeldung wenige Tage vor der Con freigeschaltet, zusätzlich Eintragen vor Ort möglich. Zur Anmeldung [https://nerds-united-ev.de/bavariacon/rollenspielrunden/]
+Verpflegung Gastronomie / Catering vor Ort · Umgebung fußläufig Caterer der Stadthalle Germering. Eigene Speisen und Getränke dürfen nicht mitgebracht werden. In der Umgebung weitere Angebote.
 Von euch mitgebaut
 C 1 Beitrag
 Bewertet von Cookie · geprüft vom Team
@@ -204,21 +82,117 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/bavariacon/#bewertungen]
 Mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Pen & Paper Runden
+Brettspiele
+Workshops
+Vorträge
+Händlerbereich
+Artist Alley
+Tabletop / Miniaturen
+Organisator: Nerds United e.V. (in Kooperation mit Würfel und Schwert e.V.)
+Anreise & Karte
+ÖPNV
+S-Bahn S8 bis Germering-Unterpfaffenhofen, von dort laut Stadthalle ca. 2 Minuten zu Fuß.
+Auto
+Anfahrt über A96 (Ausfahrt Germering Süd) bzw. A99 (Ausfahrt München-Freiham-Mitte); Details sind auf der Stadthallen-Anfahrtsseite beschrieben.
+Parken
+Tiefgarage der Stadthalle (Preisstaffelung je Stunde); außerdem Parkplatz vor der Stadthalle (tagsüber teils mit Parkscheibe, abends gebührenpflichtig; insgesamt ca. 200 Plätze laut Stadthalle).
+Landsberger Str. 39, 82110 Germering
+Stadthalle Germering, Germering
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=48.131156&mlon=11.36743#map=14/48.131156/11.36743]
+Impressionen
+[https://rollenspiel-kompass.de/wp-content/uploads/2025/12/bavariacom-impression-1.webp]
+[https://rollenspiel-kompass.de/wp-content/uploads/2025/12/bavariacom-impression-2.webp]
+[https://rollenspiel-kompass.de/wp-content/uploads/2025/12/bavariacom-impression-3.webp]
+Historie
+Getragen vom Nerds United e.V. aus München in Kooperation mit Würfel und Schwert e.V. Die siebte Ausgabe fand 2026 statt, erstmals über zwei Tage und erstmals in der Stadthalle Germering; zuvor lag der Standort im Münchner Raum. Für die Rundenverwaltung nutzt die Con das Conservices-Portal der DreieichCon. Die Ausgabe 2026 war vollständig ausverkauft.
+2026 14.–15.02.2026 · Stadthalle Germering, Germering
+Passend dazu
+Weitere Conventions in Bayern
+12.–14. Februar 2027 Cave-Con [https://rollenspiel-kompass.de/conventions/cave-con/] Aschaffenburg · Bayern
+3. April 2027 Dungeon, Decks und Drachenblut [https://rollenspiel-kompass.de/conventions/dungeon-decks-und-drachenblut/] Unterföhring · Bayern
+21.–25. April 2027 Con der langen Schatten [https://rollenspiel-kompass.de/conventions/con-der-langen-schatten/] Weiltingen · Bayern
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+20. Februar 2027 TempleCon of Darkness [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/] Gießen · Hessen
+Regelwerke
+Das Schwarze Auge [https://rollenspiel-kompass.de/regelwerk/das-schwarze-auge/]
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Gesamtwertung der Community
+4,6 von 5
+aus 1 Bewertung
+Selbst bewerten [https://rollenspiel-kompass.de/conventions/bavariacon/#rk2-bw-neu-1000414]
+Organisation 4,0
+Programmangebot 5,0
+Atmosphäre 5,0
+Location & Erreichbarkeit 5,0
+Preis-Leistung 4,0
+Gesamtwertung ist der Durchschnitt der fünf Kategorien.
+1 Bewertung
+Filter aufheben Cookie
+25. Oktober 2026
+4,6
+Ich war 2026 auf der Bavaria Con. Es ist eine wunderschöne Halle, mit Kaffee Flatrate und Spielrunden. Schön ist das die Verlage / Händler, in einer Halle untergekommen sind. Man hat die Möglichkeit sich Mal zu unterhalten ohne das man "Kuschelt".
+Insgesamt sehr angenehme Atmosphäre, schöne Spielrunden und auch das Hotel ist Fußläufig zur Convention zu erreichen.
+Weiterlesen Organisation 4,0
+Programmangebot 5,0
+Atmosphäre 5,0
+Location & Erreichbarkeit 5,0
+Preis-Leistung 4,0
+Keine Bewertung mit dieser Würfelzahl.
+Alle 1 Bewertungen anzeigen
+Bewertungen werden vor der Freigabe geprüft.
+BavariaCon bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/bavariacon/#]
 Newsletter
 Kompass-Newsletter

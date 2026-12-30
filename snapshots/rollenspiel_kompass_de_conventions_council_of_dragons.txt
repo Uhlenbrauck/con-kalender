@@ -1,36 +1,49 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/council-of-dragons/
-ABGERUFEN: 2026-12-29T12:20:47.125Z
+ABGERUFEN: 2026-12-30T11:47:02.671Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/council-of-dragons/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› Council of Dragons
+Conventions [https://rollenspiel-kompass.de/conventions/]
 Council of Dragons
-Community-orientierte Rollenspiel-Convention in Göttingen mit Spielrunden, Workshops und Bildungsangeboten rund um Pen & Paper.
-Von Janosch · Zuletzt aktualisiert am 7. September 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/council-of-dragons/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/council-of-dragons/#mitgebaut]
-Nächster Termin
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Council of Dragons
 Termin noch offen
-Meist Erstmals im September 2026, Freitag bis Sonntag; Rhythmus noch offen
-Ticket-Shop ↗ [https://councilofdragons.online/p/about-tickets]
-Anreise [https://rollenspiel-kompass.de/conventions/council-of-dragons/#anreise]
+Erstmals im September 2026, Freitag bis Sonntag; Rhythmus noch offen. Zuletzt: 11.–13.09.2026 · Georg-Christoph-Lichtenberg-Gesamtschule.
+Georg-Christoph-Lichtenberg-Gesamtschule, Göttingen · Alle Conventions in Niedersachsen [https://rollenspiel-kompass.de/conventions/bundesland/niedersachsen/]
+Webseite (externe Seite, neuer Tab) [https://councilofdragons.online/]Termin melden [https://rollenspiel-kompass.de/mitmachen/]Ticket-Shop (externe Seite, neuer Tab) [https://councilofdragons.online/p/about-tickets]
+Merken
+Council of Dragons beschreibt sich als Pen-&-Paper-Rollenspiel-Convention für alle Interessierten. Geplant wird ein Wochenende mit Rollenspielrunden und Community-Aktivitäten.
+Von Janosch
+Zuletzt aktualisiert am 7. September 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/council-of-dragons/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/conventions/council-of-dragons/#mitgebaut]
+Tagesticket 25 €
+Größe unter 200 Gäste
 Einordnung [https://rollenspiel-kompass.de/conventions/council-of-dragons/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/council-of-dragons/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/council-of-dragons/#programm]
@@ -39,130 +52,18 @@ Historie [https://rollenspiel-kompass.de/conventions/council-of-dragons/#histori
 Passend dazu [https://rollenspiel-kompass.de/conventions/council-of-dragons/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/council-of-dragons/#bewertungen]
 Einordnung
+Community-orientierte Rollenspiel-Convention in Göttingen mit Spielrunden, Workshops und Bildungsangeboten rund um Pen & Paper.
 Council of Dragons positioniert sich weniger als klassische Verkaufs- oder Messeveranstaltung. Stattdessen steht gemeinsames Spielen, Lernen und Vernetzen im Mittelpunkt.
 Die Convention verbindet Pen-&-Paper-Rollenspiel mit Workshops, Vorträgen und Community-Angeboten. Dadurch spricht sie sowohl neue Interessierte als auch erfahrene Spielende an.
 Im deutschsprachigen Con-Kalender nimmt Council of Dragons damit eher die Rolle einer gemeinschaftsorientierten Bildungs- und Mitmachveranstaltung ein als die einer klassischen Händler- oder Messe-Convention.
+Auf einen Blick
+Typ / Fokus Pen & Paper
+Häufigkeit Jährlich
+Orga Voranmeldung
+Webseite (externe Seite, neuer Tab) [https://councilofdragons.online/]
+Instagram (externe Seite, neuer Tab) [https://www.instagram.com/councilofdragons]
 Gut zu wissen
-Eintritt
-Tagesticket 25 €
-Übernachtung
-Schlafhalle / Turnhalle (Isomatte)
-5€ pro Nacht
-Programm
-Pen & Paper Runden
-Workshops
-Vorträge
-Spielrunden-Organisation: Voranmeldung
-Organisator: Council of Dragons e.V.
-Anreise & Karte
-Georg-Christoph-Lichtenberg-Gesamtschule, Göttingen
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=51.5170443&mlon=9.9491382#map=14/51.5170443/9.9491382]
-Historie
-brandneue Convention von einer neuen Generation.
-2026
-11.–13.09.2026 · Georg-Christoph-Lichtenberg-Gesamtschule
-Impressionen
-Passend dazu
-Verlage vor Ort
-Green Gorilla [https://rollenspiel-kompass.de/verlage/green-gorilla/]
-Uhrwerk Verlag [https://rollenspiel-kompass.de/verlage/uhrwerk/]
-System Matters [https://rollenspiel-kompass.de/verlage/system-matters/]
-Ulisses Spiele [https://rollenspiel-kompass.de/verlage/ulisses-spiele/]
-Regelwerke
-Das Schwarze Auge [https://rollenspiel-kompass.de/regelwerk/das-schwarze-auge/]
-Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei Council of Dragons? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-Council of Dragons bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Termin offen
-Typ / Fokus
-Pen & Paper
-Größe
-<200
-Häufigkeit
-Jährlich
-Rhythmus
-Erstmals im September 2026, Freitag bis Sonntag; Rhythmus noch offen
-Ort
-Göttingen, Niedersachsen
-Tagesticket
-25 €
-Orga
-Voranmeldung
-Übernachtung
-Halle
-Aktualisiert
-07.09.2026
-Ticket-Shop [https://councilofdragons.online/p/about-tickets]
-Webseite ↗ [https://councilofdragons.online/]
-Instagram ↗ [https://www.instagram.com/councilofdragons]
-Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
+Übernachtung Schlafhalle / Turnhalle (Isomatte) 5€ pro Nacht
 Von euch mitgebaut
 Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
 Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
@@ -170,21 +71,85 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/council-of-dragons/#bewertungen]
 Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Pen & Paper Runden
+Workshops
+Vorträge
+Organisator: Council of Dragons e.V.
+Anreise & Karte
+Schulweg 22 37083 Göttingen
+Georg-Christoph-Lichtenberg-Gesamtschule, Göttingen
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=51.5170443&mlon=9.9491382#map=14/51.5170443/9.9491382]
+Historie
+brandneue Convention von einer neuen Generation.
+2026 11.–13.09.2026 · Georg-Christoph-Lichtenberg-Gesamtschule
+Passend dazu
+Weitere Conventions in Niedersachsen
+20.–21. März 2027 KeksCon Hannover [https://rollenspiel-kompass.de/conventions/kekscon-hannover/] Hannover · Niedersachsen
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+Verlage vor Ort
+Green Gorilla [https://rollenspiel-kompass.de/verlage/green-gorilla/]
+Uhrwerk Verlag [https://rollenspiel-kompass.de/verlage/uhrwerk/]
+System Matters [https://rollenspiel-kompass.de/verlage/system-matters/]
+Ulisses Spiele [https://rollenspiel-kompass.de/verlage/ulisses-spiele/]
+Regelwerke
+Das Schwarze Auge [https://rollenspiel-kompass.de/regelwerk/das-schwarze-auge/]
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei Council of Dragons? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/council-of-dragons/#rk2-bw-neu-1001698]
+Council of Dragons bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/council-of-dragons/#]
 Newsletter
 Kompass-Newsletter

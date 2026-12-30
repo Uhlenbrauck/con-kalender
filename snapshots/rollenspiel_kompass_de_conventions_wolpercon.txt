@@ -1,162 +1,76 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/wolpercon/
-ABGERUFEN: 2026-12-29T12:20:32.952Z
+ABGERUFEN: 2026-12-30T11:46:48.672Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/wolpercon/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› WolperCon
+Conventions [https://rollenspiel-kompass.de/conventions/]
 WolperCon
-Die Con bündelt ein Rollenspielwochenende mit Unterkunft und Verpflegung zu einem Paketpreis.
-Von Janosch mit Verdammnis · Zuletzt aktualisiert am 1. Dezember 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/wolpercon/#bewertungen] V Von euch mitgebaut · 1 Beitrag [https://rollenspiel-kompass.de/conventions/wolpercon/#mitgebaut]
-Nächster Termin
-4
-Juni
-4.–6. Juni 2027
-Fr–So · in 157 Tagen
-Bestätigt
-Anreise [https://rollenspiel-kompass.de/conventions/wolpercon/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+WolperCon
+Bestätigter Termin
+4.–6. Juni 2027 4.–6. Juni 2027
+Fr–So · in 156 Tagen
+Jugendherberge Freusburg, Kirchen (Sieg) · Alle Conventions in Rheinland-Pfalz [https://rollenspiel-kompass.de/conventions/bundesland/rheinland-pfalz/]
+Webseite (externe Seite, neuer Tab) [https://keks.social/wolpercon/]Anreise [https://rollenspiel-kompass.de/conventions/wolpercon/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=WolperCon&dates=20270604/20270607&details=Die%20WolperCon%20ist%20eine%20Pen-%26-Paper-Convention%20des%20K.E.K.S.%20e.V.%20mit%20%C3%9Cbernachtung%20und%20Vollpension%20in%20der%20Jugendherberge%20Freusburg.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fwolpercon%2F&location=Jugendherberge%20Freusburg%2C%20Burgstra%C3%9Fe%2046%2C%2057548%20Kirchen%20%28Sieg%29%2C%20Kirchen%20%28Sieg%29]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=WolperCon&startdt=2027-06-03T22%3A00%3A00Z&enddt=2027-06-06T22%3A00%3A00Z&body=Die%20WolperCon%20ist%20eine%20Pen-%26-Paper-Convention%20des%20K.E.K.S.%20e.V.%20mit%20%C3%9Cbernachtung%20und%20Vollpension%20in%20der%20Jugendherberge%20Freusburg.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fwolpercon%2F&location=Jugendherberge%20Freusburg%2C%20Burgstra%C3%9Fe%2046%2C%2057548%20Kirchen%20%28Sieg%29%2C%20Kirchen%20%28Sieg%29]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=WolperCon&st=20270603T220000Z&et=20270606T220000Z&desc=Die%20WolperCon%20ist%20eine%20Pen-%26-Paper-Convention%20des%20K.E.K.S.%20e.V.%20mit%20%C3%9Cbernachtung%20und%20Vollpension%20in%20der%20Jugendherberge%20Freusburg.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fwolpercon%2F&in_loc=Jugendherberge%20Freusburg%2C%20Burgstra%C3%9Fe%2046%2C%2057548%20Kirchen%20%28Sieg%29%2C%20Kirchen%20%28Sieg%29]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/wolpercon/?rspk_convention_ics=1010120]
+Die WolperCon ist eine Pen-&-Paper-Convention des K.E.K.S. e.V. mit Übernachtung und Vollpension in der Jugendherberge Freusburg.
+Von Janosch und Verdammnis
+Zuletzt aktualisiert am 1. Dezember 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/wolpercon/#bewertungen]
+1 Beitrag zur Seite [https://rollenspiel-kompass.de/conventions/wolpercon/#mitgebaut]
+Tagesticket 50 €
+Größe unter 200 Gäste
 Einordnung [https://rollenspiel-kompass.de/conventions/wolpercon/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/wolpercon/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/wolpercon/#programm]
 Anreise & Karte [https://rollenspiel-kompass.de/conventions/wolpercon/#anreise]
-Historie [https://rollenspiel-kompass.de/conventions/wolpercon/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/wolpercon/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/wolpercon/#bewertungen]
 Einordnung
+Die Con bündelt ein Rollenspielwochenende mit Unterkunft und Verpflegung zu einem Paketpreis.
 Veranstalter ist der K.E.K.S. e.V. Die Rundenplanung läuft über conservices.de, wo sich Spielleitungen und Spielende vorab registrieren.
 Übernachtungsgäste buchen zwei Nächte mit Vollpension und Getränkepauschale. Tagesgäste sind ebenfalls willkommen und erhalten Mittag- und Abendessen.
 Zudem unterstützt der Verein über einen Community-Fonds Gäste, denen der Beitrag schwerfällt. Alternativ sind Ratenzahlung oder ein späterer Zahlungstermin möglich.
+Auf einen Blick
+Typ / Fokus Pen & Paper
+Häufigkeit Jährlich
+Orga Voranmeldung
+Webseite (externe Seite, neuer Tab) [https://keks.social/wolpercon/]
+Discord (externe Seite, neuer Tab) [https://donnerhaus.eu/discord]
 Gut zu wissen
-Rundenanmeldung
-Noch nicht offen · Runden laufen über conservices.de nach Registrierung; der Link folgt auf der Con-Seite. Zuschuss aus dem Community-Fonds, Ratenzahlung oder späterer Zahlungstermin auf Anfrage.
-Eintritt
-Tagesticket 50 €
-Stand 2027: Einbettzimmer 195 €, Mehrbettzimmer 155 € pro Person für zwei Nächte mit Vollpension und Getränkepauschale. Tagesticket 50 € für das ganze Wochenende inklusive Mittag- und Abendessen.
-Übernachtung
-Zimmer am Veranstaltungsort buchbar
-Ein- und Mehrbettzimmer in der Jugendherberge; Zweibettzimmer waren im November 2026 ausgebucht.
-Verpflegung
-Gastronomie / Catering vor Ort
-Vollpension mit Getränkepauschale für Übernachtungsgäste, Mittag- und Abendessen für Tagesgäste.
-Programm
-Pen & Paper Runden
-Spielrunden-Organisation: Voranmeldung
-Organisator: K.E.K.S. e.V.
-Anreise & Karte
-Jugendherberge Freusburg, Kirchen (Sieg)
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.826543&mlon=7.881234#map=14/50.826543/7.881234]
-Impressionen
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei WolperCon? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-WolperCon bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-04.–06.06.2027
-Typ / Fokus
-Pen & Paper
-Größe
-<200
-Häufigkeit
-Jährlich
-Ort
-Kirchen (Sieg), Rheinland-Pfalz
-Tagesticket
-50 € · Stand 2027: Einbettzimmer 195 €, Mehrbettzimmer 155 € pro Person für zwei Nächte mit Vollpension und Getränkepauschale. Tagesticket 50 € für das ganze Wochenende inklusive Mittag- und Abendessen.
-Orga
-Voranmeldung
-Übernachtung
-Zimmer
-Verpflegung
-Vor Ort
-Aktualisiert
-01.12.2026
-Webseite ↗ [https://keks.social/wolpercon/]
-Discord ↗ [https://donnerhaus.eu/discord]
-V 1 mitgebaut · Wer? [https://rollenspiel-kompass.de/conventions/wolpercon/#mitgebaut] · mithelfen → [https://rollenspiel-kompass.de/mitmachen/]
+Rundenanmeldung Noch nicht offen · Runden laufen über conservices.de nach Registrierung; der Link folgt auf der Con-Seite. Zuschuss aus dem Community-Fonds, Ratenzahlung oder späterer Zahlungstermin auf Anfrage.
+Eintritt Stand 2027: Einbettzimmer 195 €, Mehrbettzimmer 155 € pro Person für zwei Nächte mit Vollpension und Getränkepauschale. Tagesticket 50 € für das ganze Wochenende inklusive Mittag- und Abendessen.
+Übernachtung Zimmer am Veranstaltungsort buchbar Ein- und Mehrbettzimmer in der Jugendherberge; Zweibettzimmer waren im November 2026 ausgebucht.
+Verpflegung Gastronomie / Catering vor Ort Vollpension mit Getränkepauschale für Übernachtungsgäste, Mittag- und Abendessen für Tagesgäste.
 Von euch mitgebaut
 V 1 Beitrag
 Ergänzt von Verdammnis · geprüft vom Team
@@ -165,21 +79,75 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/wolpercon/#bewertungen]
 Mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Pen & Paper Runden
+Organisator: K.E.K.S. e.V.
+Anreise & Karte
+Burgstraße 46, 57548 Kirchen (Sieg)
+Jugendherberge Freusburg, Kirchen (Sieg)
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=50.826543&mlon=7.881234#map=14/50.826543/7.881234]
+Passend dazu
+Weitere Conventions in Rheinland-Pfalz
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+10.–11. April 2027 Altdorfer Brett- & Rollenspiel-Con [https://rollenspiel-kompass.de/conventions/altdorfer-brett-rollenspiel-con/] Altdorf (Pfalz) · Rheinland-Pfalz
+14.–17. Mai 2027 Eternal Convention [https://rollenspiel-kompass.de/conventions/eternal-convention/] Bacharach · Rheinland-Pfalz
+Als Nächstes
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+12.–14. Februar 2027 Cave-Con [https://rollenspiel-kompass.de/conventions/cave-con/] Aschaffenburg · Bayern
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei WolperCon? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/wolpercon/#rk2-bw-neu-1010120]
+WolperCon bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/wolpercon/#]
 Newsletter
 Kompass-Newsletter

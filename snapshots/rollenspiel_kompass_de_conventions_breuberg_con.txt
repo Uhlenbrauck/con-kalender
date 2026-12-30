@@ -1,151 +1,69 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/breuberg-con/
-ABGERUFEN: 2026-12-29T12:20:38.886Z
+ABGERUFEN: 2026-12-30T11:46:54.453Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/breuberg-con/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› Breuberg-Con
+Conventions [https://rollenspiel-kompass.de/conventions/]
 Breuberg-Con
-Die Con richtet sich an Midgard-Spielende und feiert 2027 ihre 25. Ausgabe.
-Von Janosch mit Verdammnis · Zuletzt aktualisiert am 8. Dezember 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/breuberg-con/#bewertungen] V Von euch mitgebaut · 1 Beitrag [https://rollenspiel-kompass.de/conventions/breuberg-con/#mitgebaut]
-Nächster Termin
-28
-Juli
-28. Juli – 1. August 2027
-Mi–So · in 211 Tagen
-Bestätigt
-Anreise [https://rollenspiel-kompass.de/conventions/breuberg-con/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Breuberg-Con
+Bestätigter Termin
+28.–1. Juli – Aug. 2027 28. Juli – 1. August 2027
+Mi–So · in 210 Tagen
+Jugendherberge Burg Breuberg, Breuberg · Alle Conventions in Hessen [https://rollenspiel-kompass.de/conventions/bundesland/hessen/]
+Webseite (externe Seite, neuer Tab) [https://www.midgard-cons.info/]Anreise [https://rollenspiel-kompass.de/conventions/breuberg-con/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=Breuberg-Con&dates=20270728/20270802&details=Die%20Breuberg-Con%20ist%20eine%20mehrt%C3%A4gige%20Midgard-Convention%20in%20der%20Jugendherberge%20Burg%20Breuberg%20im%20Odenwald.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fbreuberg-con%2F&location=Jugendherberge%20Burg%20Breuberg%2C%20Burg%20Breuberg%2C%2064747%20Breuberg%2C%20Breuberg]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=Breuberg-Con&startdt=2027-07-27T22%3A00%3A00Z&enddt=2027-08-01T22%3A00%3A00Z&body=Die%20Breuberg-Con%20ist%20eine%20mehrt%C3%A4gige%20Midgard-Convention%20in%20der%20Jugendherberge%20Burg%20Breuberg%20im%20Odenwald.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fbreuberg-con%2F&location=Jugendherberge%20Burg%20Breuberg%2C%20Burg%20Breuberg%2C%2064747%20Breuberg%2C%20Breuberg]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=Breuberg-Con&st=20270727T220000Z&et=20270801T220000Z&desc=Die%20Breuberg-Con%20ist%20eine%20mehrt%C3%A4gige%20Midgard-Convention%20in%20der%20Jugendherberge%20Burg%20Breuberg%20im%20Odenwald.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fbreuberg-con%2F&in_loc=Jugendherberge%20Burg%20Breuberg%2C%20Burg%20Breuberg%2C%2064747%20Breuberg%2C%20Breuberg]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/breuberg-con/?rspk_convention_ics=1010125]
+Die Breuberg-Con ist eine mehrtägige Midgard-Convention in der Jugendherberge Burg Breuberg im Odenwald.
+Von Janosch und Verdammnis
+Zuletzt aktualisiert am 8. Dezember 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/breuberg-con/#bewertungen]
+1 Beitrag zur Seite [https://rollenspiel-kompass.de/conventions/breuberg-con/#mitgebaut]
+Größe unter 200 Gäste
 Einordnung [https://rollenspiel-kompass.de/conventions/breuberg-con/#einordnung]
-Gut zu wissen [https://rollenspiel-kompass.de/conventions/breuberg-con/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/breuberg-con/#programm]
 Anreise & Karte [https://rollenspiel-kompass.de/conventions/breuberg-con/#anreise]
 Historie [https://rollenspiel-kompass.de/conventions/breuberg-con/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/breuberg-con/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/breuberg-con/#bewertungen]
 Einordnung
+Die Con richtet sich an Midgard-Spielende und feiert 2027 ihre 25. Ausgabe.
 Als Veranstalter nennt midgard-cons.info das Midgard-Konzil.
 Gespielt wird ausschließlich Midgard. Die Teilnahme setzt allerdings eine Anmeldung voraus.
 Die Con läuft von Mittwoch bis Sonntag in der Jugendherberge auf Burg Breuberg.
-Programm
-Pen & Paper Runden
-Spielrunden-Organisation: spontan vor Ort
-Organisator: Midgard-Konzil
-Anreise & Karte
-Jugendherberge Burg Breuberg, Breuberg
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=49.820341&mlon=9.040049#map=14/49.820341/9.040049]
-Historie
-Die Ausgabe 2027 ist als 25. Breuberg-Con und Jubiläums-Con angekündigt.
-Impressionen
-Passend dazu
-Regelwerke
-Midgard [https://rollenspiel-kompass.de/regelwerk/midgard/]
-Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei Breuberg-Con? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-Breuberg-Con bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-28.07.–01.08.2027
-Typ / Fokus
-Pen & Paper
-Größe
-<200
-Häufigkeit
-Jährlich
-Rhythmus
-Jährlich seit 2004 im Sommer (Ende Juli oder August); 2027 Mittwoch bis Sonntag
-Ort
-Breuberg, Hessen
-Orga
-spontan vor Ort
-Aktualisiert
-08.12.2026
-Webseite ↗ [https://www.midgard-cons.info/]
-V 1 mitgebaut · Wer? [https://rollenspiel-kompass.de/conventions/breuberg-con/#mitgebaut] · mithelfen → [https://rollenspiel-kompass.de/mitmachen/]
+Auf einen Blick
+Typ / Fokus Pen & Paper
+Rhythmus Jährlich seit 2004 im Sommer (Ende Juli oder August); 2027 Mittwoch bis Sonntag
+Orga spontan vor Ort
+Webseite (externe Seite, neuer Tab) [https://www.midgard-cons.info/]
 Von euch mitgebaut
 V 1 Beitrag
 Ergänzt von Verdammnis · geprüft vom Team
@@ -154,21 +72,80 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/breuberg-con/#bewertungen]
 Mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Pen & Paper Runden
+Organisator: Midgard-Konzil
+Anreise & Karte
+Burg Breuberg, 64747 Breuberg
+Jugendherberge Burg Breuberg, Breuberg
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=49.820341&mlon=9.040049#map=14/49.820341/9.040049]
+Historie
+Die Ausgabe 2027 ist als 25. Breuberg-Con und Jubiläums-Con angekündigt.
+Passend dazu
+Weitere Conventions in Hessen
+20. Februar 2027 TempleCon of Darkness [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/] Gießen · Hessen
+13. März 2027 KinzigTALE [https://rollenspiel-kompass.de/conventions/kinzigtale/] Schlüchtern · Hessen
+9.–11. April 2027 Prinz Brin Konvent [https://rollenspiel-kompass.de/conventions/prinz-brin-konvent/] Staufenberg · Hessen
+8. Mai 2027 Marburg-Con [https://rollenspiel-kompass.de/conventions/marburg-con/] Weimar (Lahn) · Hessen
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+Regelwerke
+Midgard [https://rollenspiel-kompass.de/regelwerk/midgard/]
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei Breuberg-Con? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/breuberg-con/#rk2-bw-neu-1010125]
+Breuberg-Con bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/breuberg-con/#]
 Newsletter
 Kompass-Newsletter

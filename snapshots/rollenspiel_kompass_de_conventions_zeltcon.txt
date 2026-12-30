@@ -1,38 +1,55 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/zeltcon/
-ABGERUFEN: 2026-12-29T12:20:30.418Z
+ABGERUFEN: 2026-12-30T11:46:46.367Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/zeltcon/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› ZeltCON
+Conventions [https://rollenspiel-kompass.de/conventions/]
 ZeltCON
-Die Con verbindet Pen-&-Paper-Runden und das Briefspiel Erkenfara mit einer Campingwoche.
-Von Janosch mit Verdammnis · Zuletzt aktualisiert am 2. Dezember 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/zeltcon/#bewertungen] V Von euch mitgebaut · 1 Beitrag [https://rollenspiel-kompass.de/conventions/zeltcon/#mitgebaut]
-Nächster Termin
-22
-Mai
-22.–30. Mai 2027
-Sa–So · in 144 Tagen
-Bestätigt
-Anreise [https://rollenspiel-kompass.de/conventions/zeltcon/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+ZeltCON
+Bestätigter Termin
+22.–30. Mai 2027 22.–30. Mai 2027
+Sa–So · in 143 Tagen
+CVJM Feriendorf Herbstein, Herbstein · Alle Conventions in Hessen [https://rollenspiel-kompass.de/conventions/bundesland/hessen/]
+Webseite (externe Seite, neuer Tab) [https://www.zeltcon.de/]Anreise [https://rollenspiel-kompass.de/conventions/zeltcon/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=ZeltCON&dates=20270522T130000Z/20270530T130000Z&details=Der%20ZeltCON%20ist%20ein%20einw%C3%B6chiges%20Rollenspiel-Zeltlager%20des%20VFBS%20e.V.%20im%20CVJM%20Feriendorf%20Herbstein.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fzeltcon%2F&location=CVJM%20Feriendorf%20Herbstein%2C%20Ernst-Klotz-Weg%201%2C%2036358%20Herbstein%2C%20Herbstein]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=ZeltCON&startdt=2027-05-22T13%3A00%3A00Z&enddt=2027-05-30T13%3A00%3A00Z&body=Der%20ZeltCON%20ist%20ein%20einw%C3%B6chiges%20Rollenspiel-Zeltlager%20des%20VFBS%20e.V.%20im%20CVJM%20Feriendorf%20Herbstein.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fzeltcon%2F&location=CVJM%20Feriendorf%20Herbstein%2C%20Ernst-Klotz-Weg%201%2C%2036358%20Herbstein%2C%20Herbstein]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=ZeltCON&st=20270522T130000Z&et=20270530T130000Z&desc=Der%20ZeltCON%20ist%20ein%20einw%C3%B6chiges%20Rollenspiel-Zeltlager%20des%20VFBS%20e.V.%20im%20CVJM%20Feriendorf%20Herbstein.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fzeltcon%2F&in_loc=CVJM%20Feriendorf%20Herbstein%2C%20Ernst-Klotz-Weg%201%2C%2036358%20Herbstein%2C%20Herbstein]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/zeltcon/?rspk_convention_ics=1010119]
+Der ZeltCON ist ein einwöchiges Rollenspiel-Zeltlager des VFBS e.V. im CVJM Feriendorf Herbstein.
+Von Janosch und Verdammnis
+Zuletzt aktualisiert am 2. Dezember 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/zeltcon/#bewertungen]
+1 Beitrag zur Seite [https://rollenspiel-kompass.de/conventions/zeltcon/#mitgebaut]
+Tagesticket 16 €
+Größe unter 200 Gäste
+Zielgruppe Familien
 Einordnung [https://rollenspiel-kompass.de/conventions/zeltcon/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/zeltcon/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/zeltcon/#programm]
@@ -41,127 +58,20 @@ Historie [https://rollenspiel-kompass.de/conventions/zeltcon/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/zeltcon/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/zeltcon/#bewertungen]
 Einordnung
+Die Con verbindet Pen-&-Paper-Runden und das Briefspiel Erkenfara mit einer Campingwoche.
 Veranstalter ist der VFBS e.V.
 Gespielt werden vor allem Rollenspiele und die Phönix-Welt Erkenfara. Zudem gibt es einige Brettspiele.
 Gespielt wird in gestellten Zelten oder unter freiem Himmel. Daher eignet sich die Con gut für Familien mit Campingerfahrung.
+Auf einen Blick
+Typ / Fokus Pen & Paper
+Häufigkeit Jährlich
+Rhythmus rund um Fronleichnam, Samstag bis Sonntag der Folgewoche
+Orga spontan vor Ort
+Webseite (externe Seite, neuer Tab) [https://www.zeltcon.de/]
 Gut zu wissen
-Eintritt
-Tagesticket 16 €
-Stand 2026: 16 € pro Tag zuzüglich 2 € Kurtaxe.
-Übernachtung
-Camping / Zeltplatz
-Schlafzelte bringen die Gäste selbst mit.
-Verpflegung
-Selbstversorgung nötig
-Programm
-Pen & Paper Runden
-Brettspiele
-Spielrunden-Organisation: spontan vor Ort
-Organisator: VFBS e.V. (Verein zur Förderung von Brief- und Simulationsspielen)
-Anreise & Karte
-CVJM Feriendorf Herbstein, Herbstein
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.546036&mlon=9.320257#map=14/50.546036/9.320257]
-Historie
-Der ZeltCON fand mit einer Ausnahme stets zu Fronleichnam statt. Die 35. Ausgabe lief vom 30. Mai bis 7. Juni 2026.
-2026
-30.05.–07.06.2026 · CVJM Feriendorf Herbstein
-Impressionen
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei ZeltCON? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-ZeltCON bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-22.–30.05.2027
-Typ / Fokus
-Pen & Paper
-Größe
-<200
-Zielgruppe
-Familien
-Häufigkeit
-Jährlich
-Rhythmus
-rund um Fronleichnam, Samstag bis Sonntag der Folgewoche
-Ort
-Herbstein, Hessen
-Tagesticket
-16 € · Stand 2026: 16 € pro Tag zuzüglich 2 € Kurtaxe.
-Orga
-spontan vor Ort
-Übernachtung
-Camping
-Verpflegung
-Selbstversorgung
-Aktualisiert
-02.12.2026
-Webseite ↗ [https://www.zeltcon.de/]
-V 1 mitgebaut · Wer? [https://rollenspiel-kompass.de/conventions/zeltcon/#mitgebaut] · mithelfen → [https://rollenspiel-kompass.de/mitmachen/]
+Eintritt Stand 2026: 16 € pro Tag zuzüglich 2 € Kurtaxe.
+Übernachtung Camping / Zeltplatz Schlafzelte bringen die Gäste selbst mit.
+Verpflegung Selbstversorgung nötig
 Von euch mitgebaut
 V 1 Beitrag
 Ergänzt von Verdammnis · geprüft vom Team
@@ -170,21 +80,80 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/zeltcon/#bewertungen]
 Mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Pen & Paper Runden
+Brettspiele
+Organisator: VFBS e.V. (Verein zur Förderung von Brief- und Simulationsspielen)
+Anreise & Karte
+Ernst-Klotz-Weg 1, 36358 Herbstein
+CVJM Feriendorf Herbstein, Herbstein
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=50.546036&mlon=9.320257#map=14/50.546036/9.320257]
+Historie
+Der ZeltCON fand mit einer Ausnahme stets zu Fronleichnam statt. Die 35. Ausgabe lief vom 30. Mai bis 7. Juni 2026.
+2026 30.05.–07.06.2026 · CVJM Feriendorf Herbstein
+Passend dazu
+Weitere Conventions in Hessen
+20. Februar 2027 TempleCon of Darkness [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/] Gießen · Hessen
+13. März 2027 KinzigTALE [https://rollenspiel-kompass.de/conventions/kinzigtale/] Schlüchtern · Hessen
+9.–11. April 2027 Prinz Brin Konvent [https://rollenspiel-kompass.de/conventions/prinz-brin-konvent/] Staufenberg · Hessen
+8. Mai 2027 Marburg-Con [https://rollenspiel-kompass.de/conventions/marburg-con/] Weimar (Lahn) · Hessen
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei ZeltCON? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/zeltcon/#rk2-bw-neu-1010119]
+ZeltCON bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/zeltcon/#]
 Newsletter
 Kompass-Newsletter

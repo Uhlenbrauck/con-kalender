@@ -1,38 +1,55 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/conteck/
-ABGERUFEN: 2026-12-29T12:20:12.903Z
+ABGERUFEN: 2026-12-30T11:46:31.170Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/conteck/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› ConTeck
+Conventions [https://rollenspiel-kompass.de/conventions/]
 ConTeck
-Die ConTeck knüpft an die frühere Teck-Con an, ist aber als Spieltag deutlich kleiner angelegt.
-Von Janosch mit Verdammnis · Zuletzt aktualisiert am 27. November 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/conteck/#bewertungen] V Von euch mitgebaut · 1 Beitrag [https://rollenspiel-kompass.de/conventions/conteck/#mitgebaut]
-Nächster Termin
-3
-Apr.
-3. April 2027
-Sa · in 95 Tagen
-Bestätigt
-Anreise [https://rollenspiel-kompass.de/conventions/conteck/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+ConTeck
+Bestätigter Termin
+3. April 2027 3. April 2027
+Sa · in 94 Tagen
+Mehrgenerationenhaus Linde, Kirchheim unter Teck · Alle Conventions in Baden-Württemberg [https://rollenspiel-kompass.de/conventions/bundesland/baden-wuerttemberg/]
+Webseite (externe Seite, neuer Tab) [https://rsct.clubdesk.com/rsct/conteck]Anreise [https://rollenspiel-kompass.de/conventions/conteck/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=ConTeck&dates=20270403/20270404&details=Die%20ConTeck%20ist%20ein%20Brett-%20und%20Rollenspieltag%20des%20RSCT%20im%20Kirchheimer%20Mehrgenerationenhaus%20Linde.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fconteck%2F&location=Mehrgenerationenhaus%20Linde%2C%20Alleenstra%C3%9Fe%2090%2C%2073230%20Kirchheim%20unter%20Teck%2C%20Kirchheim%20unter%20Teck]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=ConTeck&startdt=2027-04-02T22%3A00%3A00Z&enddt=2027-04-03T22%3A00%3A00Z&body=Die%20ConTeck%20ist%20ein%20Brett-%20und%20Rollenspieltag%20des%20RSCT%20im%20Kirchheimer%20Mehrgenerationenhaus%20Linde.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fconteck%2F&location=Mehrgenerationenhaus%20Linde%2C%20Alleenstra%C3%9Fe%2090%2C%2073230%20Kirchheim%20unter%20Teck%2C%20Kirchheim%20unter%20Teck]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=ConTeck&st=20270402T220000Z&et=20270403T220000Z&desc=Die%20ConTeck%20ist%20ein%20Brett-%20und%20Rollenspieltag%20des%20RSCT%20im%20Kirchheimer%20Mehrgenerationenhaus%20Linde.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fconteck%2F&in_loc=Mehrgenerationenhaus%20Linde%2C%20Alleenstra%C3%9Fe%2090%2C%2073230%20Kirchheim%20unter%20Teck%2C%20Kirchheim%20unter%20Teck]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/conteck/?rspk_convention_ics=1010109]
+Die ConTeck ist ein Brett- und Rollenspieltag des RSCT im Kirchheimer Mehrgenerationenhaus Linde.
+Von Janosch und Verdammnis
+Zuletzt aktualisiert am 27. November 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/conteck/#bewertungen]
+1 Beitrag zur Seite [https://rollenspiel-kompass.de/conventions/conteck/#mitgebaut]
+Eintritt frei
+Größe unter 200 Gäste
+Zielgruppe Einsteiger, Kinderfreundlich
 Einordnung [https://rollenspiel-kompass.de/conventions/conteck/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/conteck/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/conteck/#programm]
@@ -41,118 +58,18 @@ Historie [https://rollenspiel-kompass.de/conventions/conteck/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/conteck/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/conteck/#bewertungen]
 Einordnung
+Die ConTeck knüpft an die frühere Teck-Con an, ist aber als Spieltag deutlich kleiner angelegt.
 Veranstalter ist der Rollen- und Simulationsspiele Club Teck.
 Gespielt werden Brett- und Rollenspiele. Die Runden werden erst vor Ort vergeben, sodass keine Voranmeldung nötig ist.
+Auf einen Blick
+Typ / Fokus Gemischt
+Häufigkeit Jährlich
+Rhythmus Bisher eine Ausgabe im Oktober 2026, die zweite ist für April 2027 angekündigt. Eintägig, samstags.
+Orga spontan vor Ort
+Webseite (externe Seite, neuer Tab) [https://rsct.clubdesk.com/rsct/conteck]
 Gut zu wissen
-Rundenanmeldung
-Keine Anmeldung · Runden werden vor Ort vergeben.
-Zur Anmeldung ↗ [https://rsct.clubdesk.com/rsct/conteck/anmeldung_spielleiter_-erklaerer]
-Eintritt
-Eintritt frei
-Stand 2026: Eintritt frei. Spielleitungen erhalten einen Verzehrgutschein.
-Programm
-Spielrunden-Organisation: spontan vor Ort
-Organisator: Rollen- und Simulationsspiele Club Teck (RSCT) e.V.
-Anreise & Karte
-Mehrgenerationenhaus Linde, Kirchheim unter Teck
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=48.647527&mlon=9.454097#map=14/48.647527/9.454097]
-Historie
-Seit Mai 1992 richtete der RSCT 45 Teck-Cons aus, davor vier kleinere Vereins-Cons. Die ConTeck setzt diese Tradition in kleinerem Format fort.
-2026
-03.10.2026 · Mehrgenerationenhaus Linde, Kirchheim unter Teck
-Impressionen
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei ConTeck? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-ConTeck bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-03.04.2027
-Typ / Fokus
-Gemischt
-Größe
-<200
-Zielgruppe
-Einsteiger · Kinderfreundlich
-Häufigkeit
-Jährlich
-Rhythmus
-Bisher eine Ausgabe im Oktober 2026, die zweite ist für April 2027 angekündigt. Eintägig, samstags.
-Ort
-Kirchheim unter Teck, Baden-Württemberg
-Eintritt
-Eintritt frei · Stand 2026: Eintritt frei. Spielleitungen erhalten einen Verzehrgutschein.
-Orga
-spontan vor Ort
-Aktualisiert
-27.11.2026
-Webseite ↗ [https://rsct.clubdesk.com/rsct/conteck]
-V 1 mitgebaut · Wer? [https://rollenspiel-kompass.de/conventions/conteck/#mitgebaut] · mithelfen → [https://rollenspiel-kompass.de/mitmachen/]
+Rundenanmeldung Keine Anmeldung · Runden werden vor Ort vergeben. Zur Anmeldung [https://rsct.clubdesk.com/rsct/conteck/anmeldung_spielleiter_-erklaerer]
+Eintritt Stand 2026: Eintritt frei. Spielleitungen erhalten einen Verzehrgutschein.
 Von euch mitgebaut
 V 1 Beitrag
 Ergänzt von Verdammnis · geprüft vom Team
@@ -161,21 +78,78 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/conteck/#bewertungen]
 Mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Organisator: Rollen- und Simulationsspiele Club Teck (RSCT) e.V.
+Anreise & Karte
+Alleenstraße 90, 73230 Kirchheim unter Teck
+Mehrgenerationenhaus Linde, Kirchheim unter Teck
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=48.647527&mlon=9.454097#map=14/48.647527/9.454097]
+Historie
+Seit Mai 1992 richtete der RSCT 45 Teck-Cons aus, davor vier kleinere Vereins-Cons. Die ConTeck setzt diese Tradition in kleinerem Format fort.
+2026 03.10.2026 · Mehrgenerationenhaus Linde, Kirchheim unter Teck
+Passend dazu
+Weitere Conventions in Baden-Württemberg
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+19.–21. März 2027 V-Con [https://rollenspiel-kompass.de/conventions/v-con/] Villingen-Schwenningen · Baden-Württemberg
+23.–25. April 2027 CATCon [https://rollenspiel-kompass.de/conventions/catcon/] Ulm · Baden-Württemberg
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+12.–14. Februar 2027 Cave-Con [https://rollenspiel-kompass.de/conventions/cave-con/] Aschaffenburg · Bayern
+20. Februar 2027 TempleCon of Darkness [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/] Gießen · Hessen
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei ConTeck? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/conteck/#rk2-bw-neu-1010109]
+ConTeck bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/conteck/#]
 Newsletter
 Kompass-Newsletter

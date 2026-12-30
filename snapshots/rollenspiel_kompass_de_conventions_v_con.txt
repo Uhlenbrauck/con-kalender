@@ -1,38 +1,54 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/v-con/
-ABGERUFEN: 2026-12-29T12:20:09.376Z
+ABGERUFEN: 2026-12-30T11:46:27.615Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/v-con/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› V-Con
+Conventions [https://rollenspiel-kompass.de/conventions/]
 V-Con
-Die zweimal jährlich stattfindende Con verbindet Pen-&-Paper-Runden mit einem Warhammer-40k-Turnier.
-Von Janosch mit Verdammnis · Zuletzt aktualisiert am 25. November 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/v-con/#bewertungen] V Von euch mitgebaut · 1 Beitrag [https://rollenspiel-kompass.de/conventions/v-con/#mitgebaut]
-Nächster Termin
-19
-März
-19.–21. März 2027
-Fr–So · in 80 Tagen
-Angekündigt · Datum ohne Gewähr
-Anreise [https://rollenspiel-kompass.de/conventions/v-con/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+V-Con
+Angekündigter Termin
+19.–21. März 2027 19.–21. März 2027
+Fr–So · in 79 Tagen · Datum ohne Gewähr
+Kulturzentrum Klosterhof, Villingen-Schwenningen · Alle Conventions in Baden-Württemberg [https://rollenspiel-kompass.de/conventions/bundesland/baden-wuerttemberg/]
+Webseite (externe Seite, neuer Tab) [https://www.v-con.info/]Anreise [https://rollenspiel-kompass.de/conventions/v-con/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=V-Con&dates=20270319T170000Z/20270321T150000Z&details=Die%20V-Con%20ist%20ein%20Rollenspieltreffen%20des%20Vereins%20Fallende%20W%C3%BCrfel%20im%20Kulturzentrum%20Klosterhof%20in%20Villingen-Schwenningen.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fv-con%2F&location=Kulturzentrum%20Klosterhof%2C%20Am%20Klosterhof%203%2C%2078052%20Villingen-Schwenningen%2C%20Villingen-Schwenningen]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=V-Con&startdt=2027-03-19T17%3A00%3A00Z&enddt=2027-03-21T15%3A00%3A00Z&body=Die%20V-Con%20ist%20ein%20Rollenspieltreffen%20des%20Vereins%20Fallende%20W%C3%BCrfel%20im%20Kulturzentrum%20Klosterhof%20in%20Villingen-Schwenningen.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fv-con%2F&location=Kulturzentrum%20Klosterhof%2C%20Am%20Klosterhof%203%2C%2078052%20Villingen-Schwenningen%2C%20Villingen-Schwenningen]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=V-Con&st=20270319T170000Z&et=20270321T150000Z&desc=Die%20V-Con%20ist%20ein%20Rollenspieltreffen%20des%20Vereins%20Fallende%20W%C3%BCrfel%20im%20Kulturzentrum%20Klosterhof%20in%20Villingen-Schwenningen.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fv-con%2F&in_loc=Kulturzentrum%20Klosterhof%2C%20Am%20Klosterhof%203%2C%2078052%20Villingen-Schwenningen%2C%20Villingen-Schwenningen]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/v-con/?rspk_convention_ics=1010108]
+Die V-Con ist ein Rollenspieltreffen des Vereins Fallende Würfel im Kulturzentrum Klosterhof in Villingen-Schwenningen.
+Von Janosch und Verdammnis
+Zuletzt aktualisiert am 25. November 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/v-con/#bewertungen]
+1 Beitrag zur Seite [https://rollenspiel-kompass.de/conventions/v-con/#mitgebaut]
+Größe unter 200 Gäste
+Zielgruppe Einsteiger, Wettbewerbsorientiert
 Einordnung [https://rollenspiel-kompass.de/conventions/v-con/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/v-con/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/v-con/#programm]
@@ -41,124 +57,20 @@ Historie [https://rollenspiel-kompass.de/conventions/v-con/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/v-con/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/v-con/#bewertungen]
 Einordnung
+Die zweimal jährlich stattfindende Con verbindet Pen-&-Paper-Runden mit einem Warhammer-40k-Turnier.
 Veranstalter ist der Verein Fallende Würfel.
 Neben vielen Rollenspielrunden gibt es das Turnier V-CONquest, ein Nerd-Quiz und eine Spieleauktion am Sonntag.
 Neulinge sind ausdrücklich willkommen, denn Vorwissen ist laut Orga nicht nötig.
-Gut zu wissen
-Verpflegung
-Imbiss, Grill, Kiosk oder Automaten
-Verpflegung laut Veranstalter rund um die Uhr.
-Programm
-Pen & Paper Runden
-Turniere
-Tabletop / Miniaturen
-Spielrunden-Organisation: spontan vor Ort
-Organisator: Fallende Würfel e.V.
-Anreise & Karte
-Auto: Parkplätze direkt vor Ort.
-Auto
-Parkplätze direkt vor Ort.
-Kulturzentrum Klosterhof, Villingen-Schwenningen
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=48.075209&mlon=8.493423#map=14/48.075209/8.493423]
-Historie
-Die Frühjahrsausgabe 26.1 im März 2026 entfiel wegen einer Doppelbelegung der Halle. Im November 2026 fand die Ausgabe 26.2 statt.
-2026
-20.–22.11.2026 · Kulturzentrum Klosterhof, Villingen-Schwenningen
-Impressionen
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei V-Con? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-V-Con bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Angekündigt · Datum ohne Gewähr
-Nächster Termin
-19.–21.03.2027
-Typ / Fokus
-Pen & Paper
-Größe
-<200
-Zielgruppe
-Einsteiger · Wettbewerbsorientiert
-Häufigkeit
-Halbjährlich
-Rhythmus
-März und November, Freitag 18 Uhr bis Sonntag 16 Uhr
-Ort
-Villingen-Schwenningen, Baden-Württemberg
-Orga
-spontan vor Ort
-Verpflegung
-Imbiss
-Aktualisiert
-25.11.2026
-Webseite ↗ [https://www.v-con.info/]
-Facebook ↗ [https://www.facebook.com/VillingerCon/]
+Auf einen Blick
+Typ / Fokus Pen & Paper
+Häufigkeit Halbjährlich
+Rhythmus März und November, Freitag 18 Uhr bis Sonntag 16 Uhr
+Orga spontan vor Ort
+Webseite (externe Seite, neuer Tab) [https://www.v-con.info/]
+Facebook (externe Seite, neuer Tab) [https://www.facebook.com/VillingerCon/]
 E-Mail [mailto:v-con-orga@gmx.net]
-V 1 mitgebaut · Wer? [https://rollenspiel-kompass.de/conventions/v-con/#mitgebaut] · mithelfen → [https://rollenspiel-kompass.de/mitmachen/]
+Gut zu wissen
+Verpflegung Imbiss, Grill, Kiosk oder Automaten Verpflegung laut Veranstalter rund um die Uhr.
 Von euch mitgebaut
 V 1 Beitrag
 Ergänzt von Verdammnis · geprüft vom Team
@@ -167,21 +79,83 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/v-con/#bewertungen]
 Mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Pen & Paper Runden
+Turniere
+Tabletop / Miniaturen
+Organisator: Fallende Würfel e.V.
+Anreise & Karte
+Auto
+Parkplätze direkt vor Ort.
+Am Klosterhof 3, 78052 Villingen-Schwenningen
+Kulturzentrum Klosterhof, Villingen-Schwenningen
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=48.075209&mlon=8.493423#map=14/48.075209/8.493423]
+Historie
+Die Frühjahrsausgabe 26.1 im März 2026 entfiel wegen einer Doppelbelegung der Halle. Im November 2026 fand die Ausgabe 26.2 statt.
+2026 20.–22.11.2026 · Kulturzentrum Klosterhof, Villingen-Schwenningen
+Passend dazu
+Weitere Conventions in Baden-Württemberg
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+3. April 2027 ConTeck [https://rollenspiel-kompass.de/conventions/conteck/] Kirchheim unter Teck · Baden-Württemberg
+23.–25. April 2027 CATCon [https://rollenspiel-kompass.de/conventions/catcon/] Ulm · Baden-Württemberg
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+12.–14. Februar 2027 Cave-Con [https://rollenspiel-kompass.de/conventions/cave-con/] Aschaffenburg · Bayern
+20. Februar 2027 TempleCon of Darkness [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/] Gießen · Hessen
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei V-Con? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/v-con/#rk2-bw-neu-1010108]
+V-Con bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/v-con/#]
 Newsletter
 Kompass-Newsletter

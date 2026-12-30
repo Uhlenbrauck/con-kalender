@@ -1,39 +1,54 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/eulencon/
-ABGERUFEN: 2026-12-29T12:20:31.683Z
+ABGERUFEN: 2026-12-30T11:46:47.486Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/eulencon/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› EulenCon
+Conventions [https://rollenspiel-kompass.de/conventions/]
 EulenCon
-Jahres-Pen-&-Paper-Convention in Köln mit Schwerpunkt auf Spielrunden, Workshops und Community-Atmosphäre.
-Von Janosch · Zuletzt aktualisiert am 14. Dezember 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/eulencon/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/eulencon/#mitgebaut]
-Nächster Termin
-29
-Mai
-29.–30. Mai 2027
-Sa–So · in 151 Tagen
-Bestätigt
-Ticket-Shop ↗ [https://pretix.eu/Eulencon/Eulencon2027/]
-Anreise [https://rollenspiel-kompass.de/conventions/eulencon/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+EulenCon
+Bestätigter Termin
+29.–30. Mai 2027 29.–30. Mai 2027
+Sa–So · in 150 Tagen
+Bürger- und Kulturzentrum Engelshof, Köln · Alle Conventions in Nordrhein-Westfalen [https://rollenspiel-kompass.de/conventions/bundesland/nordrhein-westfalen/]
+Ticket-Shop (externe Seite, neuer Tab) [https://pretix.eu/Eulencon/Eulencon2027/]Anreise [https://rollenspiel-kompass.de/conventions/eulencon/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=EulenCon&dates=20270529T080000Z/20270530T160000Z&details=Die%20EulenCon%20ist%20eine%20mehrt%C3%A4gige%20Pen-%26-Paper-Rollenspiel-Convention%20in%20K%C3%B6ln%20mit%20Spielrunden%2C%20Workshops%2C%20H%C3%A4ndlerst%C3%A4nden%20und%20Community-Programm.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Feulencon%2F&location=B%C3%BCrger-%20und%20Kulturzentrum%20Engelshof%2C%20Oberstra%C3%9Fe%2096%2C%2051149%20K%C3%B6ln%2C%20K%C3%B6ln]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=EulenCon&startdt=2027-05-29T08%3A00%3A00Z&enddt=2027-05-30T16%3A00%3A00Z&body=Die%20EulenCon%20ist%20eine%20mehrt%C3%A4gige%20Pen-%26-Paper-Rollenspiel-Convention%20in%20K%C3%B6ln%20mit%20Spielrunden%2C%20Workshops%2C%20H%C3%A4ndlerst%C3%A4nden%20und%20Community-Programm.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Feulencon%2F&location=B%C3%BCrger-%20und%20Kulturzentrum%20Engelshof%2C%20Oberstra%C3%9Fe%2096%2C%2051149%20K%C3%B6ln%2C%20K%C3%B6ln]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=EulenCon&st=20270529T080000Z&et=20270530T160000Z&desc=Die%20EulenCon%20ist%20eine%20mehrt%C3%A4gige%20Pen-%26-Paper-Rollenspiel-Convention%20in%20K%C3%B6ln%20mit%20Spielrunden%2C%20Workshops%2C%20H%C3%A4ndlerst%C3%A4nden%20und%20Community-Programm.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Feulencon%2F&in_loc=B%C3%BCrger-%20und%20Kulturzentrum%20Engelshof%2C%20Oberstra%C3%9Fe%2096%2C%2051149%20K%C3%B6ln%2C%20K%C3%B6ln]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/eulencon/?rspk_convention_ics=1000420]
+Die EulenCon ist eine mehrtägige Pen-&-Paper-Rollenspiel-Convention in Köln mit Spielrunden, Workshops, Händlerständen und Community-Programm.
+Von Janosch
+Zuletzt aktualisiert am 14. Dezember 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/eulencon/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/conventions/eulencon/#mitgebaut]
+Größe 500 bis 2000 Gäste
+Zielgruppe Einsteiger, Familien, Veteranen
 Einordnung [https://rollenspiel-kompass.de/conventions/eulencon/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/eulencon/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/eulencon/#programm]
@@ -42,143 +57,21 @@ Historie [https://rollenspiel-kompass.de/conventions/eulencon/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/eulencon/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/eulencon/#bewertungen]
 Einordnung
+Jahres-Pen-&-Paper-Convention in Köln mit Schwerpunkt auf Spielrunden, Workshops und Community-Atmosphäre.
 Die EulenCon ist – organisatorisch aus dem Uhrwerk Verlag hervorgegangen – eine deutschsprachige Rollenspiel-Convention mit Fokus [https://rollenspiel-kompass.de/glossar/spotlight/] auf Pen-&-Paper-Spielrunden verschiedenster Systeme, Workshops, Panels (z. B. Systemeinführungen oder Publikations-Talks) sowie Aussteller- und Künstler-Bereich. Die Veranstaltung lebt vom aktiven Mitspielen, vom Erfahrungsaustausch und vom Community-Gedanken; sie richtet sich sowohl an Neueinsteiger wie erfahrene Spielleiter*innen.
-Gut zu wissen
-Verpflegung
-Gastronomie / Catering vor Ort
-Angeschlossenes Café des Bürgerzentrums sowie Biergarten auf dem Gutshofgelände.
-Barrierefreiheit
-Ebenerdig / stufenloser Zugang · Barrierefreies WC · Nur bedingt barrierefrei
-Veranstaltungsräume im Erdgeschoss laut Betreiber grundsätzlich barrierefrei; Eingangsbereich und Toiletten für Rollstuhlfahrende voll zugänglich. Hörschleifen für Hörbehinderte vorhanden. Obergeschosse nicht abgedeckt.
-Safety & Verhaltenskodex
-Verhaltenskodex öffentlich einsehbar · Safety-Tools im Einsatz · Awareness-Team vor Ort · ansehen ↗ [https://eulencon.de/anti-harassment-policy-verhaltensrichtlinie/]
-Programm
-Pen & Paper Runden
-Workshops
-Vorträge
-Bring & Buy
-Spielrunden-Organisation: gemischt
-Organisator: Uhrwerk Verlag (Träger der EulenCon) in Kooperation mit der Community.
-Anreise & Karte
-ÖPNV: Der Engelshof in Köln-Westhoven ist öffentlich über die KVB-Linie 7 erreichbar (Haltestelle Berliner Straße), von dort ca. 750 m zu Fuß.
-Auto: Parkplätze rund um das Bürgerzentrum sind begrenzt; viele Besucher*innen nutzen daher den ÖPNV.
-ÖPNV
-Der Engelshof in Köln-Westhoven ist öffentlich über die KVB-Linie 7 erreichbar (Haltestelle Berliner Straße), von dort ca. 750 m zu Fuß.
-Auto
-Parkplätze rund um das Bürgerzentrum sind begrenzt; viele Besucher*innen nutzen daher den ÖPNV.
-Bürger- und Kulturzentrum Engelshof, Köln
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.900181&mlon=7.02132#map=14/50.900181/7.02132]
-Historie
-Hervorgegangen aus der HeinzCon des Uhrwerk Verlags und später in EulenCon umbenannt. Seit 2023 findet sie jährlich im Frühjahr im Bürgerzentrum Engelshof in Köln-Westhoven statt, einem zum Bürgerzentrum umgebauten Gutshof. 2025 bespielte die Con erstmals das komplette Gelände; organisiert wird sie von Patrick Götz, Inhaber des Uhrwerk Verlags, gemeinsam mit der Community.
-2026
-02.–03.05.2026 · Bürgerzentrum Engelshof, Köln
-2025
-10.–11.05.2025 · Bürgerzentrum Engelshof, Köln
-2024
-04.–05.05.2024 · Bürgerzentrum Engelshof, Köln
-Impressionen
-Passend dazu
-Verlage vor Ort
-Uhrwerk Verlag [https://rollenspiel-kompass.de/verlage/uhrwerk/]
-Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei EulenCon? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-EulenCon bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-29.–30.05.2027
-Typ / Fokus
-Pen & Paper
-Größe
-500-2000
-Zielgruppe
-Einsteiger · Familien · Veteranen
-Häufigkeit
-Jährlich
-Rhythmus
-Jährlich im Mai, Samstag und Sonntag
-Ort
-Köln, Nordrhein-Westfalen
-Orga
-gemischt
-Barrierefrei
-Bedingt
-Verpflegung
-Vor Ort
-Aktualisiert
-14.12.2026
-Ticket-Shop [https://pretix.eu/Eulencon/Eulencon2027/]
-Webseite ↗ [https://eulencon.de/]
-Discord ↗ [https://discord.gg/KPWugxVEMC]
-Facebook ↗ [https://www.facebook.com/EulenCon]
+Auf einen Blick
+Typ / Fokus Pen & Paper
+Rhythmus Jährlich im Mai, Samstag und Sonntag
+Orga gemischt
+Barrierefrei Bedingt
+Webseite (externe Seite, neuer Tab) [https://eulencon.de/]
+Discord (externe Seite, neuer Tab) [https://discord.gg/KPWugxVEMC]
+Facebook (externe Seite, neuer Tab) [https://www.facebook.com/EulenCon]
 E-Mail [mailto:kontakt@eulencon.de]
-Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
+Gut zu wissen
+Verpflegung Gastronomie / Catering vor Ort Angeschlossenes Café des Bürgerzentrums sowie Biergarten auf dem Gutshofgelände.
+Barrierefreiheit Ebenerdig / stufenloser Zugang · Barrierefreies WC · Nur bedingt barrierefrei Veranstaltungsräume im Erdgeschoss laut Betreiber grundsätzlich barrierefrei; Eingangsbereich und Toiletten für Rollstuhlfahrende voll zugänglich. Hörschleifen für Hörbehinderte vorhanden. Obergeschosse nicht abgedeckt.
+Safety & Verhaltenskodex Verhaltenskodex öffentlich einsehbar · Safety-Tools im Einsatz · Awareness-Team vor Ort ansehen [https://eulencon.de/anti-harassment-policy-verhaltensrichtlinie/]
 Von euch mitgebaut
 Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
 Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
@@ -186,21 +79,90 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/eulencon/#bewertungen]
 Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Pen & Paper Runden
+Workshops
+Vorträge
+Bring & Buy
+Organisator: Uhrwerk Verlag (Träger der EulenCon) in Kooperation mit der Community.
+Anreise & Karte
+ÖPNV
+Der Engelshof in Köln-Westhoven ist öffentlich über die KVB-Linie 7 erreichbar (Haltestelle Berliner Straße), von dort ca. 750 m zu Fuß.
+Auto
+Parkplätze rund um das Bürgerzentrum sind begrenzt; viele Besucher*innen nutzen daher den ÖPNV.
+Oberstraße 96, 51149 Köln
+Bürger- und Kulturzentrum Engelshof, Köln
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=50.900181&mlon=7.02132#map=14/50.900181/7.02132]
+Historie
+Hervorgegangen aus der HeinzCon des Uhrwerk Verlags und später in EulenCon umbenannt. Seit 2023 findet sie jährlich im Frühjahr im Bürgerzentrum Engelshof in Köln-Westhoven statt, einem zum Bürgerzentrum umgebauten Gutshof. 2025 bespielte die Con erstmals das komplette Gelände; organisiert wird sie von Patrick Götz, Inhaber des Uhrwerk Verlags, gemeinsam mit der Community.
+2026 02.–03.05.2026 · Bürgerzentrum Engelshof, Köln
+2025 10.–11.05.2025 · Bürgerzentrum Engelshof, Köln
+2024 04.–05.05.2024 · Bürgerzentrum Engelshof, Köln
+Passend dazu
+Weitere Conventions in Nordrhein-Westfalen
+22.–23. Mai 2027 NiederrheinCon [https://rollenspiel-kompass.de/conventions/niederrheincon/] Dinslaken · Nordrhein-Westfalen
+24.–25. Juli 2027 Krönchen Con [https://rollenspiel-kompass.de/conventions/kroenchen-con/] Siegen · Nordrhein-Westfalen
+7.–8. August 2027 KrähenFee [https://rollenspiel-kompass.de/conventions/kraehenfee/] Krefeld · Nordrhein-Westfalen
+21. August 2027 OctoCon Rheine [https://rollenspiel-kompass.de/conventions/octocon-rheine/] Rheine · Nordrhein-Westfalen
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+Verlage vor Ort
+Uhrwerk Verlag [https://rollenspiel-kompass.de/verlage/uhrwerk/]
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei EulenCon? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/eulencon/#rk2-bw-neu-1000420]
+EulenCon bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/eulencon/#]
 Newsletter
 Kompass-Newsletter

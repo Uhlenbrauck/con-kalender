@@ -1,38 +1,56 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/cave-con/
-ABGERUFEN: 2026-12-29T12:20:03.668Z
+ABGERUFEN: 2026-12-30T11:46:21.769Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/cave-con/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› Cave-Con
+Conventions [https://rollenspiel-kompass.de/conventions/]
 Cave-Con
-Die Con zählt mit 30 Ausgaben zu den traditionsreichen Pen-&-Paper-Treffen in Unterfranken.
-Von Janosch mit Verdammnis · Zuletzt aktualisiert am 25. November 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/cave-con/#bewertungen] V Von euch mitgebaut · 1 Beitrag [https://rollenspiel-kompass.de/conventions/cave-con/#mitgebaut]
-Nächster Termin
-12
-Feb.
-12.–14. Februar 2027
-Fr–So · in 45 Tagen
-Bestätigt
-Anreise [https://rollenspiel-kompass.de/conventions/cave-con/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Cave-Con
+Bestätigter Termin
+12.–14. Februar 2027 12.–14. Februar 2027
+Fr–So · in 44 Tagen
+Jugendkulturzentrum (JUKUZ), Aschaffenburg · Alle Conventions in Bayern [https://rollenspiel-kompass.de/conventions/bundesland/bayern/]
+Webseite (externe Seite, neuer Tab) [https://cavecon.de/]Anreise [https://rollenspiel-kompass.de/conventions/cave-con/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cave-Con&dates=20270212T150000Z/20270214T150000Z&details=Die%20Cave-Con%20ist%20eine%20Rollenspiel-Convention%20des%20Cave-Con%20e.V.%20im%20Aschaffenburger%20Jugendkulturzentrum.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fcave-con%2F&location=Jugendkulturzentrum%20%28JUKUZ%29%2C%20Kirchhofweg%202%2C%2063739%20Aschaffenburg%2C%20Aschaffenburg]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=Cave-Con&startdt=2027-02-12T15%3A00%3A00Z&enddt=2027-02-14T15%3A00%3A00Z&body=Die%20Cave-Con%20ist%20eine%20Rollenspiel-Convention%20des%20Cave-Con%20e.V.%20im%20Aschaffenburger%20Jugendkulturzentrum.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fcave-con%2F&location=Jugendkulturzentrum%20%28JUKUZ%29%2C%20Kirchhofweg%202%2C%2063739%20Aschaffenburg%2C%20Aschaffenburg]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=Cave-Con&st=20270212T150000Z&et=20270214T150000Z&desc=Die%20Cave-Con%20ist%20eine%20Rollenspiel-Convention%20des%20Cave-Con%20e.V.%20im%20Aschaffenburger%20Jugendkulturzentrum.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fcave-con%2F&in_loc=Jugendkulturzentrum%20%28JUKUZ%29%2C%20Kirchhofweg%202%2C%2063739%20Aschaffenburg%2C%20Aschaffenburg]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/cave-con/?rspk_convention_ics=1010104]
+Die Cave-Con ist eine Rollenspiel-Convention des Cave-Con e.V. im Aschaffenburger Jugendkulturzentrum.
+Von Janosch und Verdammnis
+Zuletzt aktualisiert am 25. November 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/cave-con/#bewertungen]
+1 Beitrag zur Seite [https://rollenspiel-kompass.de/conventions/cave-con/#mitgebaut]
+Tagesticket 10 €
+Wochenende 15 €
+Größe unter 200 Gäste
+Zielgruppe Einsteiger, Kinderfreundlich
 Einordnung [https://rollenspiel-kompass.de/conventions/cave-con/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/cave-con/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/cave-con/#programm]
@@ -41,128 +59,21 @@ Historie [https://rollenspiel-kompass.de/conventions/cave-con/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/cave-con/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/cave-con/#bewertungen]
 Einordnung
+Die Con zählt mit 30 Ausgaben zu den traditionsreichen Pen-&-Paper-Treffen in Unterfranken.
 Veranstalter ist der Cave-Con e.V., der in Aschaffenburg auch regelmäßige Spielrunden anbietet.
 Im Mittelpunkt stehen Pen-&-Paper-Runden. Allerdings gehören auch Tabletop und Familienspiele dazu, 2026 zudem Kinderrunden wie Mausritter.
 Die vielen Einzelräume des JUKUZ sorgen für eine ruhige Atmosphäre. Eine Übernachtung vor Ort gibt es allerdings nicht.
-Gut zu wissen
-Rundenanmeldung
-Spielleitungen melden ihre Runden vorab an. Etwa die Hälfte der Plätze bleibt laut Orga für Spontanspielende frei.
-Eintritt
-Tagesticket 10 € · Wochenende 15 €
-Stand 2027: Freitag 5 €, Samstag 10 €, Sonntag 5 €, ganze Con 15 € (ermäßigt 3/7/3/10 €).
-Übernachtung
-Kein Schlafplatz am Veranstaltungsort
-Programm
-Pen & Paper Runden
-Brettspiele
-Tabletop / Miniaturen
-Spielrunden-Organisation: gemischt
-Organisator: Cave-Con e.V.
-Anreise & Karte
-Jugendkulturzentrum (JUKUZ), Aschaffenburg
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=49.971326&mlon=9.148185#map=14/49.971326/9.148185]
-Historie
-Die 30. Cave-Con fand vom 20. bis 22. Februar 2026 im JUKUZ statt. Damit besteht die Reihe seit rund drei Jahrzehnten.
-2026
-20.–22.02.2026 · Jugendkulturzentrum, Aschaffenburg
-Impressionen
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei Cave-Con? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-Cave-Con bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-12.–14.02.2027
-Typ / Fokus
-Pen & Paper
-Größe
-<200
-Zielgruppe
-Einsteiger · Kinderfreundlich
-Häufigkeit
-Jährlich
-Rhythmus
-Februar, Freitagnachmittag bis Sonntagnachmittag
-Ort
-Aschaffenburg, Bayern
-Tagesticket
-10 €
-Wochenende
-15 € · Stand 2027: Freitag 5 €, Samstag 10 €, Sonntag 5 €, ganze Con 15 € (ermäßigt 3/7/3/10 €).
-Orga
-gemischt
-Übernachtung
-Keine
-Aktualisiert
-25.11.2026
-Webseite ↗ [https://cavecon.de/]
+Auf einen Blick
+Typ / Fokus Pen & Paper
+Häufigkeit Jährlich
+Rhythmus Februar, Freitagnachmittag bis Sonntagnachmittag
+Orga gemischt
+Webseite (externe Seite, neuer Tab) [https://cavecon.de/]
 E-Mail [mailto:info@cave-con.de]
-V 1 mitgebaut · Wer? [https://rollenspiel-kompass.de/conventions/cave-con/#mitgebaut] · mithelfen → [https://rollenspiel-kompass.de/mitmachen/]
+Gut zu wissen
+Rundenanmeldung Spielleitungen melden ihre Runden vorab an. Etwa die Hälfte der Plätze bleibt laut Orga für Spontanspielende frei.
+Eintritt Stand 2027: Freitag 5 €, Samstag 10 €, Sonntag 5 €, ganze Con 15 € (ermäßigt 3/7/3/10 €).
+Übernachtung Kein Schlafplatz am Veranstaltungsort
 Von euch mitgebaut
 V 1 Beitrag
 Ergänzt von Verdammnis · geprüft vom Team
@@ -171,21 +82,80 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/cave-con/#bewertungen]
 Mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Pen & Paper Runden
+Brettspiele
+Tabletop / Miniaturen
+Organisator: Cave-Con e.V.
+Anreise & Karte
+Kirchhofweg 2, 63739 Aschaffenburg
+Jugendkulturzentrum (JUKUZ), Aschaffenburg
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=49.971326&mlon=9.148185#map=14/49.971326/9.148185]
+Historie
+Die 30. Cave-Con fand vom 20. bis 22. Februar 2026 im JUKUZ statt. Damit besteht die Reihe seit rund drei Jahrzehnten.
+2026 20.–22.02.2026 · Jugendkulturzentrum, Aschaffenburg
+Passend dazu
+Weitere Conventions in Bayern
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+3. April 2027 Dungeon, Decks und Drachenblut [https://rollenspiel-kompass.de/conventions/dungeon-decks-und-drachenblut/] Unterföhring · Bayern
+21.–25. April 2027 Con der langen Schatten [https://rollenspiel-kompass.de/conventions/con-der-langen-schatten/] Weiltingen · Bayern
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+20. Februar 2027 TempleCon of Darkness [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/] Gießen · Hessen
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei Cave-Con? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/cave-con/#rk2-bw-neu-1010104]
+Cave-Con bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/cave-con/#]
 Newsletter
 Kompass-Newsletter

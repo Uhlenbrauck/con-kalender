@@ -1,39 +1,55 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/octocon-rheine/
-ABGERUFEN: 2026-12-29T12:20:42.419Z
+ABGERUFEN: 2026-12-30T11:46:57.939Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/octocon-rheine/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› OctoCon Rheine
+Conventions [https://rollenspiel-kompass.de/conventions/]
 OctoCon Rheine
-Regionale Nerd-Convention mit Pen-&-Paper-Schwerpunkt und vielfältigem Programm für unterschiedliche Hobbybereiche.
-Von Janosch · Zuletzt aktualisiert am 3. Dezember 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/octocon-rheine/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/octocon-rheine/#mitgebaut]
-Nächster Termin
-21
-Aug.
-21. August 2027
-Sa · in 235 Tagen
-Bestätigt
-Ticket-Shop ↗ [https://www.octocon.wuerfelwaechter.de/tickets]
-Anreise [https://rollenspiel-kompass.de/conventions/octocon-rheine/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+OctoCon Rheine
+Bestätigter Termin
+21. August 2027 21. August 2027
+Sa · in 234 Tagen
+Stadthalle Rheine, Rheine · Alle Conventions in Nordrhein-Westfalen [https://rollenspiel-kompass.de/conventions/bundesland/nordrhein-westfalen/]
+Ticket-Shop (externe Seite, neuer Tab) [https://www.octocon.wuerfelwaechter.de/tickets]Anreise [https://rollenspiel-kompass.de/conventions/octocon-rheine/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=OctoCon%20Rheine&dates=20270821T071400Z/20270821T081400Z&details=Die%20Octo%27Con%20in%20Rheine%20verbindet%20Pen%20%26%20Paper%2C%20Trading%20Card%20Games%2C%20Gaming%2C%20Cosplay%20und%20weitere%20Bereiche%20der%20Nerdkultur%20unter%20einem%20Dach.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Foctocon-rheine%2F&location=Stadthalle%20Rheine%2C%20Humboldtplatz%2010%2C%2048429%20Rheine%2C%20Rheine]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=OctoCon%20Rheine&startdt=2027-08-21T07%3A14%3A00Z&enddt=2027-08-21T08%3A14%3A00Z&body=Die%20Octo%27Con%20in%20Rheine%20verbindet%20Pen%20%26%20Paper%2C%20Trading%20Card%20Games%2C%20Gaming%2C%20Cosplay%20und%20weitere%20Bereiche%20der%20Nerdkultur%20unter%20einem%20Dach.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Foctocon-rheine%2F&location=Stadthalle%20Rheine%2C%20Humboldtplatz%2010%2C%2048429%20Rheine%2C%20Rheine]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=OctoCon%20Rheine&st=20270821T071400Z&et=20270821T081400Z&desc=Die%20Octo%27Con%20in%20Rheine%20verbindet%20Pen%20%26%20Paper%2C%20Trading%20Card%20Games%2C%20Gaming%2C%20Cosplay%20und%20weitere%20Bereiche%20der%20Nerdkultur%20unter%20einem%20Dach.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Foctocon-rheine%2F&in_loc=Stadthalle%20Rheine%2C%20Humboldtplatz%2010%2C%2048429%20Rheine%2C%20Rheine]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/octocon-rheine/?rspk_convention_ics=1001901]
+Die Octo'Con in Rheine verbindet Pen & Paper, Trading Card Games, Gaming, Cosplay und weitere Bereiche der Nerdkultur unter einem Dach.
+Von Janosch
+Zuletzt aktualisiert am 3. Dezember 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/octocon-rheine/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/conventions/octocon-rheine/#mitgebaut]
+Tagesticket 5 €
+Größe 200 bis 500 Gäste
+Zielgruppe Einsteiger, Familien
 Einordnung [https://rollenspiel-kompass.de/conventions/octocon-rheine/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/octocon-rheine/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/octocon-rheine/#programm]
@@ -42,139 +58,22 @@ Historie [https://rollenspiel-kompass.de/conventions/octocon-rheine/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/octocon-rheine/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/octocon-rheine/#bewertungen]
 Einordnung
+Regionale Nerd-Convention mit Pen-&-Paper-Schwerpunkt und vielfältigem Programm für unterschiedliche Hobbybereiche.
 Die Octo’Con gehört zu einer neuen Generation von Nerd-Conventions, die unterschiedliche Hobbys an einem gemeinsamen Veranstaltungsort zusammenbringen. Neben Pen & Paper gehören auch Trading Card Games, Cosplay, Gaming, Anime & Manga sowie ein Händler- und Künstlerbereich zum festen Bestandteil des Programms. Dadurch spricht die Veranstaltung nicht nur einzelne Communities an, sondern schafft Begegnungen zwischen verschiedenen Interessengruppen.
 Für Rollenspielerinnen und Rollenspieler bilden vor allem die angebotenen Spielrunden und Mitmachangebote einen guten Einstieg. Gleichzeitig bietet die Convention genügend Abwechslung, sodass auch Begleitpersonen oder Besucher mit mehreren Hobbys den gesamten Tag abwechslungsreich verbringen können.
 Innerhalb der Convention-Landschaft in Nordrhein-Westfalen nimmt die Octo’Con damit die Rolle einer regionalen Community-Veranstaltung ein, deren Schwerpunkt auf Begegnung [https://rollenspiel-kompass.de/glossar/encounter/], Ausprobieren und gemeinsamer Freizeitgestaltung liegt.
-Gut zu wissen
-Eintritt
-Tagesticket 5 €
-Übernachtung
-Kein Schlafplatz am Veranstaltungsort
-Eintägige Veranstaltung von 11 bis 19 Uhr.
-Verpflegung
-Gastronomie / Catering vor Ort · Imbiss, Grill, Kiosk oder Automaten
-Safety & Verhaltenskodex
-Verhaltenskodex öffentlich einsehbar · Awareness-Team vor Ort · ansehen ↗ [https://www.octocon.wuerfelwaechter.de/faq/awarenesskonzept]
-Programm
-Pen & Paper Runden
-Workshops
-Händlerbereich
-Artist Alley
-Turniere
-Cosplay
-Spielrunden-Organisation: unbekannt
-Organisator: Dice Guardians GbR (Würfelwächter), in Kooperation mit Stadtkultur Rheine
-Anreise & Karte
-Die Stadthalle Rheine liegt fußläufig vom Bahnhof entfernt und kann sowohl mit öffentlichen Verkehrsmitteln als auch mit dem Auto gut erreicht werden. Parkmöglichkeiten befinden sich in der Umgebung der Stadthalle.
-Anreise
-Die Stadthalle Rheine liegt fußläufig vom Bahnhof entfernt und kann sowohl mit öffentlichen Verkehrsmitteln als auch mit dem Auto gut erreicht werden. Parkmöglichkeiten befinden sich in der Umgebung der Stadthalle.
-Stadthalle Rheine, Rheine
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=52.280804&mlon=7.44099#map=14/52.280804/7.44099]
-Historie
-Die Octo'Con entstand als gemeinsames Projekt der Dice Guardians GbR und der Stadtkultur Rheine. Ziel der Veranstaltung bildet eine Convention, die verschiedene Bereiche der Nerdkultur zusammenführt und dabei sowohl lokale Communities als auch neue Besucher anspricht.
-2026
-18.07.2026 · Stadthalle Rheine, Rheine
-Impressionen
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei OctoCon Rheine? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-OctoCon Rheine bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-21.08.2027
-Typ / Fokus
-Gemischt
-Größe
-200-500
-Zielgruppe
-Einsteiger · Familien
-Häufigkeit
-Jährlich
-Rhythmus
-Eintägig an einem Samstag im Juli.
-Ort
-Rheine, Nordrhein-Westfalen
-Tagesticket
-5 €
-Orga
-unbekannt
-Übernachtung
-Keine
-Verpflegung
-Vor Ort · Imbiss
-Aktualisiert
-03.12.2026
-Ticket-Shop [https://www.octocon.wuerfelwaechter.de/tickets]
-Webseite ↗ [https://www.octocon.wuerfelwaechter.de/]
-Instagram ↗ [https://www.instagram.com/octocongermany/]
-Facebook ↗ [https://www.facebook.com/octocongermany]
+Auf einen Blick
+Typ / Fokus Gemischt
+Häufigkeit Jährlich
+Rhythmus Eintägig an einem Samstag im Juli.
+Webseite (externe Seite, neuer Tab) [https://www.octocon.wuerfelwaechter.de/]
+Instagram (externe Seite, neuer Tab) [https://www.instagram.com/octocongermany/]
+Facebook (externe Seite, neuer Tab) [https://www.facebook.com/octocongermany]
 E-Mail [mailto:octocon@wuerfelwaechter.de]
-Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
+Gut zu wissen
+Übernachtung Kein Schlafplatz am Veranstaltungsort Eintägige Veranstaltung von 11 bis 19 Uhr.
+Verpflegung Gastronomie / Catering vor Ort · Imbiss, Grill, Kiosk oder Automaten
+Safety & Verhaltenskodex Verhaltenskodex öffentlich einsehbar · Awareness-Team vor Ort ansehen [https://www.octocon.wuerfelwaechter.de/faq/awarenesskonzept]
 Von euch mitgebaut
 Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
 Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
@@ -182,21 +81,86 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/octocon-rheine/#bewertungen]
 Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Pen & Paper Runden
+Workshops
+Händlerbereich
+Artist Alley
+Turniere
+Cosplay
+Organisator: Dice Guardians GbR (Würfelwächter), in Kooperation mit Stadtkultur Rheine
+Anreise & Karte
+Anreise
+Die Stadthalle Rheine liegt fußläufig vom Bahnhof entfernt und kann sowohl mit öffentlichen Verkehrsmitteln als auch mit dem Auto gut erreicht werden. Parkmöglichkeiten befinden sich in der Umgebung der Stadthalle.
+Humboldtplatz 10, 48429 Rheine
+Stadthalle Rheine, Rheine
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=52.280804&mlon=7.44099#map=14/52.280804/7.44099]
+Historie
+Die Octo'Con entstand als gemeinsames Projekt der Dice Guardians GbR und der Stadtkultur Rheine. Ziel der Veranstaltung bildet eine Convention, die verschiedene Bereiche der Nerdkultur zusammenführt und dabei sowohl lokale Communities als auch neue Besucher anspricht.
+2026 18.07.2026 · Stadthalle Rheine, Rheine
+Passend dazu
+Weitere Conventions in Nordrhein-Westfalen
+22.–23. Mai 2027 NiederrheinCon [https://rollenspiel-kompass.de/conventions/niederrheincon/] Dinslaken · Nordrhein-Westfalen
+29.–30. Mai 2027 EulenCon [https://rollenspiel-kompass.de/conventions/eulencon/] Köln · Nordrhein-Westfalen
+24.–25. Juli 2027 Krönchen Con [https://rollenspiel-kompass.de/conventions/kroenchen-con/] Siegen · Nordrhein-Westfalen
+7.–8. August 2027 KrähenFee [https://rollenspiel-kompass.de/conventions/kraehenfee/] Krefeld · Nordrhein-Westfalen
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei OctoCon Rheine? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/octocon-rheine/#rk2-bw-neu-1001901]
+OctoCon Rheine bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/octocon-rheine/#]
 Newsletter
 Kompass-Newsletter

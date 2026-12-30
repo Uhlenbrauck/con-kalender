@@ -1,40 +1,56 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/lindencon/
-ABGERUFEN: 2026-12-29T12:20:36.529Z
+ABGERUFEN: 2026-12-30T11:46:52.086Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/lindencon/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› LindenCon
-✓ Verifiziert
+Conventions [https://rollenspiel-kompass.de/conventions/]
 LindenCon
-Etablierte Pen-&-Paper-Convention in Leipzig mit Fokus [https://rollenspiel-kompass.de/glossar/spotlight/] auf offene Spielrunden.
-Von Janosch · Zuletzt aktualisiert am 2. Dezember 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/lindencon/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/lindencon/#mitgebaut]
-Nächster Termin
-18
-Juni
-18.–20. Juni 2027
-Fr–So · in 171 Tagen
-Bestätigt
-Ticket-Shop ↗ [https://lindencon.de/]
-Anreise [https://rollenspiel-kompass.de/conventions/lindencon/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+LindenCon
+Bestätigter Termin
+18.–20. Juni 2027 18.–20. Juni 2027
+Fr–So · in 170 Tagen
+Rosa-Parks-Schule, Leipzig · Alle Conventions in Sachsen [https://rollenspiel-kompass.de/conventions/bundesland/sachsen/]
+Ticket-Shop (externe Seite, neuer Tab) [https://lindencon.de/]Anreise [https://rollenspiel-kompass.de/conventions/lindencon/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=LindenCon&dates=20270618/20270621&details=Die%20LindenCon%20in%20Leipzig%20z%C3%A4hlt%20zu%20den%20etablierten%20Pen-%26-Paper-Conventions%20Mitteldeutschlands%20und%20verbindet%20Rollenspiel%20mit%20weiteren%20Brettspielhobbys.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Flindencon%2F&location=Rosa-Parks-Schule%2C%20B%C3%A4stleinstra%C3%9Fe%2014%2C%2004347%20Leipzig%2C%20Leipzig]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=LindenCon&startdt=2027-06-17T22%3A00%3A00Z&enddt=2027-06-20T22%3A00%3A00Z&body=Die%20LindenCon%20in%20Leipzig%20z%C3%A4hlt%20zu%20den%20etablierten%20Pen-%26-Paper-Conventions%20Mitteldeutschlands%20und%20verbindet%20Rollenspiel%20mit%20weiteren%20Brettspielhobbys.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Flindencon%2F&location=Rosa-Parks-Schule%2C%20B%C3%A4stleinstra%C3%9Fe%2014%2C%2004347%20Leipzig%2C%20Leipzig]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=LindenCon&st=20270617T220000Z&et=20270620T220000Z&desc=Die%20LindenCon%20in%20Leipzig%20z%C3%A4hlt%20zu%20den%20etablierten%20Pen-%26-Paper-Conventions%20Mitteldeutschlands%20und%20verbindet%20Rollenspiel%20mit%20weiteren%20Brettspielhobbys.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Flindencon%2F&in_loc=Rosa-Parks-Schule%2C%20B%C3%A4stleinstra%C3%9Fe%2014%2C%2004347%20Leipzig%2C%20Leipzig]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/lindencon/?rspk_convention_ics=1001906]
+Die LindenCon in Leipzig zählt zu den etablierten Pen-&-Paper-Conventions Mitteldeutschlands und verbindet Rollenspiel mit weiteren Brettspielhobbys.
+Von Janosch
+Zuletzt aktualisiert am 2. Dezember 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/lindencon/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/conventions/lindencon/#mitgebaut]
+Tagesticket 9 €
+Wochenende 12 €
+Größe unter 200 Gäste
+Zielgruppe Einsteiger, Familien, Veteranen
 Einordnung [https://rollenspiel-kompass.de/conventions/lindencon/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/lindencon/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/lindencon/#programm]
@@ -43,144 +59,23 @@ Historie [https://rollenspiel-kompass.de/conventions/lindencon/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/lindencon/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/lindencon/#bewertungen]
 Einordnung
+Etablierte Pen-&-Paper-Convention in Leipzig mit Fokus [https://rollenspiel-kompass.de/glossar/spotlight/] auf offene Spielrunden.
 Die LindenCon gehört zu den etablierten Pen-&-Paper-Conventions in Mitteldeutschland. Rollenspiel bildet den Schwerpunkt, ergänzt durch Brettspiele, Tabletop und Workshops.
 Offene Spielrunden und Workshops bieten sowohl Einsteigern als auch erfahrenen Spielenden zahlreiche Möglichkeiten, neue Systeme kennenzulernen.
 Innerhalb der deutschen Convention-Landschaft steht die LindenCon für eine ehrenamtlich organisierte Community-Convention mit klarem Rollenspielfokus.
-Gut zu wissen
-Rundenanmeldung
-Noch nicht offen · Voranmeldung über Easy-Con. Das Eintragen in Spielrunden ist erst nach Überweisung des Teilnahmebeitrags möglich.
-Eintritt
-Tagesticket 9 € · Wochenende 12 €
-Stand 2025: Wochenendticket im Vorverkauf 12 €. Seit 2025 gibt es im Vorverkauf auch Tagestickets.
-Übernachtung
-Kein Schlafplatz am Veranstaltungsort
-2026 keine Übernachtung und deshalb auch kein Frühstücksbuffet. In früheren Jahren wurde beides angeboten.
-Verpflegung
-Imbiss, Grill, Kiosk oder Automaten
-Barrierefreiheit
-Nur bedingt barrierefrei
-Stand 2026: Gelände größtenteils barrierefrei erreichbar; an schwierigen Stellen helfen Helfende.
-Programm
-Pen & Paper Runden
-Brettspiele
-Workshops
-Bring & Buy
-Tabletop / Miniaturen
-Spielrunden-Organisation: Voranmeldung
-Organisator: Spielraum LE e.V.
-Anreise & Karte
-Die Rosa-Parks-Schule ist gut mit öffentlichen Verkehrsmitteln erreichbar.
-Anreise
-Die Rosa-Parks-Schule ist gut mit öffentlichen Verkehrsmitteln erreichbar.
-Rosa-Parks-Schule, Leipzig
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=51.354856&mlon=12.426136#map=14/51.354856/12.426136]
-Historie
-Organisiert vom Spielraum LE e.V. als ehrenamtliche Leipziger Rollenspiel-Convention. 2026 zog die Con in die Rosa-Parks-Oberschule in Leipzig-Schönefeld um und verzichtete in diesem Jahr erstmals auf das sonst übliche Übernachtungsangebot samt Frühstücksbuffet.
-2026
-19.–21.06.2026 · Rosa-Parks-Schule, Leipzig
-Impressionen
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei LindenCon? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-LindenCon bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-18.–20.06.2027
-Typ / Fokus
-Pen & Paper
-Größe
-<200
-Zielgruppe
-Einsteiger · Familien · Veteranen
-Häufigkeit
-Jährlich
-Rhythmus
-Jährlich im Juni, Freitag bis Sonntag
-Ort
-Leipzig, Sachsen
-Tagesticket
-9 €
-Wochenende
-12 € · Stand 2025: Wochenendticket im Vorverkauf 12 €. Seit 2025 gibt es im Vorverkauf auch Tagestickets.
-Orga
-Voranmeldung
-Barrierefrei
-Bedingt
-Übernachtung
-Keine
-Verpflegung
-Imbiss
-Aktualisiert
-02.12.2026
-Ticket-Shop [https://lindencon.de/]
-Webseite ↗ [https://lindencon.de/]
+Auf einen Blick
+Typ / Fokus Pen & Paper
+Rhythmus Jährlich im Juni, Freitag bis Sonntag
+Orga Voranmeldung
+Barrierefrei Bedingt
+Webseite (externe Seite, neuer Tab) [https://lindencon.de/]
 E-Mail [mailto:orga@lindencon.de]
-Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
+Gut zu wissen
+Rundenanmeldung Noch nicht offen · Voranmeldung über Easy-Con. Das Eintragen in Spielrunden ist erst nach Überweisung des Teilnahmebeitrags möglich.
+Eintritt Stand 2025: Wochenendticket im Vorverkauf 12 €. Seit 2025 gibt es im Vorverkauf auch Tagestickets.
+Übernachtung Kein Schlafplatz am Veranstaltungsort 2026 keine Übernachtung und deshalb auch kein Frühstücksbuffet. In früheren Jahren wurde beides angeboten.
+Verpflegung Imbiss, Grill, Kiosk oder Automaten
+Barrierefreiheit Nur bedingt barrierefrei Stand 2026: Gelände größtenteils barrierefrei erreichbar; an schwierigen Stellen helfen Helfende.
 Von euch mitgebaut
 Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
 Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
@@ -188,21 +83,80 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/lindencon/#bewertungen]
 Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Pen & Paper Runden
+Brettspiele
+Workshops
+Bring & Buy
+Tabletop / Miniaturen
+Organisator: Spielraum LE e.V.
+Anreise & Karte
+Anreise
+Die Rosa-Parks-Schule ist gut mit öffentlichen Verkehrsmitteln erreichbar.
+Bästleinstraße 14, 04347 Leipzig
+Rosa-Parks-Schule, Leipzig
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=51.354856&mlon=12.426136#map=14/51.354856/12.426136]
+Historie
+Organisiert vom Spielraum LE e.V. als ehrenamtliche Leipziger Rollenspiel-Convention. 2026 zog die Con in die Rosa-Parks-Oberschule in Leipzig-Schönefeld um und verzichtete in diesem Jahr erstmals auf das sonst übliche Übernachtungsangebot samt Frühstücksbuffet.
+2026 19.–21.06.2026 · Rosa-Parks-Schule, Leipzig
+Passend dazu
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei LindenCon? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/lindencon/#rk2-bw-neu-1001906]
+LindenCon bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/lindencon/#]
 Newsletter
 Kompass-Newsletter

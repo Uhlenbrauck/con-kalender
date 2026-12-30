@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events/saarcon-2027-244
-ABGERUFEN: 2026-12-29T12:22:28.832Z
+ABGERUFEN: 2026-12-30T11:48:43.839Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events/saarcon#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -50,6 +50,9 @@ Veranstalterlinks
 Webseite : saarcon.info [https://saarcon.info/]
 Dein Besuch
 Öffnungszeiten Die SaarCon läuft durchgehend von Samstag um 9 Uhr bis Sonntag um 19 Uhr. Eintritt Eine Tageskarte kostet 5 €, das Wochenende 8 €. Kinder bis einschließlich 12 Jahren und Spielleitungen haben freien Eintritt. An der Tageskasse kannst du bar oder mit Karte zahlen. Anmeldung Du kannst vorab Plätze in Spielrunden reservieren. Freie Plätze werden vor Ort vergeben. Weitere Angaben der Veranstalter [https://saarcon.info/infos-tickets.html]
+Erfahrungsberichte
+Warst du schon einmal dabei? Erzähl, wie du an einen Platz gekommen bist und was du vor dem Besuch gern gewusst hättest.
+Einloggen und eigenen Bericht schreiben [https://www.we20.de/login]
 Bisherige Termine
 SaarCon 2026
 17.–18. Oktober 2026 · Saarbrücken
@@ -58,7 +61,7 @@ SaarCon 2025
 Auf WE20
 Einloggen [https://www.we20.de/login], um der Convention zu folgen oder deine Teilnahme anzukündigen.
 Weitere Conventions
-Deutschland [https://www.we20.de/events/deutschland] Alle Termine ab 2027 [https://www.we20.de/events]
+Conventions von A bis Z [https://www.we20.de/events/a-z] Deutschland [https://www.we20.de/events/deutschland] Alle Termine ab 2027 [https://www.we20.de/events]
 Spielrunden auf WE20
 Bisher hat hier niemand eine Runde für diese Convention veröffentlicht. Schau auch ins Programm der Veranstalter.
 So bietest du eine Runde an [https://www.we20.de/pen-and-paper-spielleiten] Alle Spielrunden finden [https://www.we20.de/gruppe-finden]

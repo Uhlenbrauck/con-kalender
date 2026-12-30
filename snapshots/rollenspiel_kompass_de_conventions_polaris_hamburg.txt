@@ -1,39 +1,56 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/polaris-hamburg/
-ABGERUFEN: 2026-12-29T12:20:43.597Z
+ABGERUFEN: 2026-12-30T11:46:59.122Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› Polaris Hamburg
+Conventions [https://rollenspiel-kompass.de/conventions/]
 Polaris Hamburg
-Community-orientierte Gaming- und Popkultur-Convention mit Schnittstelle zu Pen & Paper
-Von Janosch · Zuletzt aktualisiert am 24. April 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#mitgebaut]
-Nächster Termin
-8
-Okt.
-8.–10. Oktober 2027
-Fr–So · in 283 Tagen
-Bestätigt
-Ticket-Shop ↗ [https://tickets.hamburg-messe.de/pc26]
-Anreise [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Polaris Hamburg
+Bestätigter Termin
+8.–10. Oktober 2027 8.–10. Oktober 2027
+Fr–So · in 282 Tagen
+Hamburg Messe, Alle Conventions in Hamburg [https://rollenspiel-kompass.de/conventions/bundesland/hamburg/]
+Ticket-Shop (externe Seite, neuer Tab) [https://tickets.hamburg-messe.de/pc26]Anreise [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=Polaris%20Hamburg&dates=20271008T080000Z/20271010T160000Z&details=Hybrid-Convention%20aus%20Gaming%2C%20Creator-Programm%20und%20Tabletop%20mit%20starkem%20Community-Fokushttps%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fpolaris-hamburg%2F&location=Hamburg%20Messe%2C%20Messeplatz%201%2C%2020357%20Hamburg%2C%20Hamburg]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=Polaris%20Hamburg&startdt=2027-10-08T08%3A00%3A00Z&enddt=2027-10-10T16%3A00%3A00Z&body=Hybrid-Convention%20aus%20Gaming%2C%20Creator-Programm%20und%20Tabletop%20mit%20starkem%20Community-Fokushttps%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fpolaris-hamburg%2F&location=Hamburg%20Messe%2C%20Messeplatz%201%2C%2020357%20Hamburg%2C%20Hamburg]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=Polaris%20Hamburg&st=20271008T080000Z&et=20271010T160000Z&desc=Hybrid-Convention%20aus%20Gaming%2C%20Creator-Programm%20und%20Tabletop%20mit%20starkem%20Community-Fokushttps%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fpolaris-hamburg%2F&in_loc=Hamburg%20Messe%2C%20Messeplatz%201%2C%2020357%20Hamburg%2C%20Hamburg]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/polaris-hamburg/?rspk_convention_ics=1001138]
+Hybrid-Convention aus Gaming, Creator-Programm und Tabletop mit starkem Community-Fokus [https://rollenspiel-kompass.de/glossar/spotlight/]
+Von Janosch
+Zuletzt aktualisiert am 24. April 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#mitgebaut]
+Tagesticket 42 €
+Wochenende 82 €
+Größe 2000+
+Zielgruppe Einsteiger, Familien, Veteranen
 Einordnung [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#programm]
@@ -42,15 +59,28 @@ Historie [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#bewertungen]
 Einordnung
+Community-orientierte Gaming- und Popkultur-Convention mit Schnittstelle zu Pen & Paper
 Polaris verbindet Gaming, Streaming-Kultur und Tabletop zu einem offenen Eventformat. Besucher bewegen sich zwischen Bühnenprogramm, Spielstationen und Community-Flächen, wodurch ein aktiver Messecharakter entsteht.
 Gleichzeitig entsteht Nähe zu Creatorn und Entwicklern, da viele Formate auf Interaktion ausgelegt sind. Klassische Rollenspielanteile bleiben vorhanden, stehen aber nicht im Zentrum.
 Im Vergleich zu großen Industriemessen wirkt Polaris zugänglicher und stärker communitygetrieben, wodurch sie besonders für neue Spielergruppen relevant wird.
+Auf einen Blick
+Typ / Fokus Gemischt
+Rhythmus Jährlich im Oktober, Freitag bis Sonntag
+Orga gemischt
+Webseite (externe Seite, neuer Tab) [https://polaris-con.de/]
+Discord (externe Seite, neuer Tab) [https://discord.com/invite/KbN5ENTxSj]
+Instagram (externe Seite, neuer Tab) [https://www.instagram.com/polarisconvention]
+E-Mail [mailto:polariscon@super-crowd.com]
 Gut zu wissen
-Rundenanmeldung
-Noch nicht offen
-Eintritt
-Tagesticket 42 € · Wochenende 82 €
-Stand 2026: Drei-Tages-Ticket 82 €. Tagesticket Freitag 39 €, Samstag 45 €, Sonntag 42 €. Das Ticket „Bring your Kids“ für Sonntag kostet 89 €.
+Rundenanmeldung Noch nicht offen
+Eintritt Stand 2026: Drei-Tages-Ticket 82 €. Tagesticket Freitag 39 €, Samstag 45 €, Sonntag 42 €. Das Ticket „Bring your Kids“ für Sonntag kostet 89 €.
+Von euch mitgebaut
+Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
+Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
+Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
+Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
+Erfahrung teilen [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
 Programm
 Pen & Paper Runden
 Workshops
@@ -60,141 +90,80 @@ Artist Alley
 Turniere
 Cosplay
 Tabletop / Miniaturen
-Spielrunden-Organisation: gemischt
 Organisator: Hamburg Messe und Congress GmbH und Super Crowd Entertainment GmbH
 Anreise & Karte
-Zentrale Lage nahe Bahnhof Dammtor; direkte Anbindung an S-Bahn, U-Bahn und Fernverkehr
 Anreise
 Zentrale Lage nahe Bahnhof Dammtor; direkte Anbindung an S-Bahn, U-Bahn und Fernverkehr
+Messeplatz 1, 20357 Hamburg
 Hamburg Messe, Hamburg
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=53.5639&mlon=9.9776#map=14/53.5639/9.9776]
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=53.5639&mlon=9.9776#map=14/53.5639/9.9776]
+Impressionen
+[https://rollenspiel-kompass.de/wp-content/uploads/2026/04/Polaris-Hamburg-Galerie-1.webp]
 Historie
 2024 gemeinsam von Hamburg Messe und Congress, Super Crowd Entertainment und dem RCADIA als neues Community-Format in den Hamburger Messehallen gestartet. Seither jährlich im Oktober, mit begleitendem Live-Stream und einem Programm aus Gaming, Creator-Kultur, japanischer Popkultur, Cosplay und Tabletop.
-2026
-09.–11.10.2026 · Hamburg Messe
-2025
-10.–12.10.2025 · Hamburg Messe, Hamburg
-Impressionen
+2026 09.–11.10.2026 · Hamburg Messe
+2025 10.–12.10.2025 · Hamburg Messe, Hamburg
+Passend dazu
+Weitere Conventions in Hamburg
+26.–28. Februar 2027 AdventureCon Hamburg [https://rollenspiel-kompass.de/conventions/adventurecon-hamburg/] Hamburg
+4.–6. Juni 2027 NordCon [https://rollenspiel-kompass.de/conventions/nordcon/] Hamburg
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
 Bewertungen
+Was Leute sagen, die dort waren.
 Noch nicht bewertet
 Warst du schon bei Polaris Hamburg? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#rk2-bw-neu-1001138]
 Polaris Hamburg bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
 Was sollten andere Runden wissen?
 Name (wird angezeigt)
 E-Mail (nicht öffentlich)
 Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-08.–10.10.2027
-Typ / Fokus
-Gemischt
-Größe
-2000+
-Zielgruppe
-Einsteiger · Familien · Veteranen
-Häufigkeit
-Jährlich
-Rhythmus
-Jährlich im Oktober, Freitag bis Sonntag
-Ort
-Hamburg, Hamburg
-Tagesticket
-42 €
-Wochenende
-82 € · Stand 2026: Drei-Tages-Ticket 82 €. Tagesticket Freitag 39 €, Samstag 45 €, Sonntag 42 €. Das Ticket „Bring your Kids“ für Sonntag kostet 89 €.
-Orga
-gemischt
-Aktualisiert
-24.04.2026
-Ticket-Shop [https://tickets.hamburg-messe.de/pc26]
-Webseite ↗ [https://polaris-con.de/]
-Discord ↗ [https://discord.com/invite/KbN5ENTxSj]
-Instagram ↗ [https://www.instagram.com/polarisconvention]
-E-Mail [mailto:polariscon@super-crowd.com]
-Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
-Von euch mitgebaut
-Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
-Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
-Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
-Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
-Erfahrung teilen [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#bewertungen]
-Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/polaris-hamburg/#]
 Newsletter
 Kompass-Newsletter

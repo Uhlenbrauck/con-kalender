@@ -1,39 +1,55 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/nordcon/
-ABGERUFEN: 2026-12-29T12:20:34.161Z
+ABGERUFEN: 2026-12-30T11:46:49.789Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/nordcon/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› NordCon
+Conventions [https://rollenspiel-kompass.de/conventions/]
 NordCon
-Eine der größten norddeutschen Conventions für Rollenspiele, Brettspiele, Tabletop und Fantasyliteratur mit ergänzendem Rahmenprogramm.
-Von Janosch · Zuletzt aktualisiert am 28. Juni 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/nordcon/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/nordcon/#mitgebaut]
-Nächster Termin
-4
-Juni
-4.–6. Juni 2027
-Fr–So · in 157 Tagen
-Bestätigt
-Ticket-Shop ↗ [https://www.nordcon.de/]
-Anreise [https://rollenspiel-kompass.de/conventions/nordcon/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+NordCon
+Bestätigter Termin
+4.–6. Juni 2027 4.–6. Juni 2027
+Fr–So · in 156 Tagen
+Brüder-Grimm-Schule Hamburg, Alle Conventions in Hamburg [https://rollenspiel-kompass.de/conventions/bundesland/hamburg/]
+Ticket-Shop (externe Seite, neuer Tab) [https://www.nordcon.de/]Anreise [https://rollenspiel-kompass.de/conventions/nordcon/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=NordCon&dates=20270604T180000Z/20270606T180000Z&details=Die%20NordCon%20ist%20Deutschlands%20gr%C3%B6%C3%9Fte%20unabh%C3%A4ngige%20Fantasy-%20und%20Rollenspiel-Convention%20mit%20Fokus%20auf%20Pen%20%26%20Paper%2C%20Brettspiele%2C%20LARP%20und%20Community-Erlebnisse.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fnordcon%2F&location=Br%C3%BCder-Grimm-Schule%20Hamburg%2C%20Steinadlerweg%2026%2C%2022119%20Hamburg%2C%20Hamburg]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=NordCon&startdt=2027-06-04T18%3A00%3A00Z&enddt=2027-06-06T18%3A00%3A00Z&body=Die%20NordCon%20ist%20Deutschlands%20gr%C3%B6%C3%9Fte%20unabh%C3%A4ngige%20Fantasy-%20und%20Rollenspiel-Convention%20mit%20Fokus%20auf%20Pen%20%26%20Paper%2C%20Brettspiele%2C%20LARP%20und%20Community-Erlebnisse.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fnordcon%2F&location=Br%C3%BCder-Grimm-Schule%20Hamburg%2C%20Steinadlerweg%2026%2C%2022119%20Hamburg%2C%20Hamburg]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=NordCon&st=20270604T180000Z&et=20270606T180000Z&desc=Die%20NordCon%20ist%20Deutschlands%20gr%C3%B6%C3%9Fte%20unabh%C3%A4ngige%20Fantasy-%20und%20Rollenspiel-Convention%20mit%20Fokus%20auf%20Pen%20%26%20Paper%2C%20Brettspiele%2C%20LARP%20und%20Community-Erlebnisse.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fnordcon%2F&in_loc=Br%C3%BCder-Grimm-Schule%20Hamburg%2C%20Steinadlerweg%2026%2C%2022119%20Hamburg%2C%20Hamburg]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/nordcon/?rspk_convention_ics=1000410]
+Die NordCon ist Deutschlands größte unabhängige Fantasy- und Rollenspiel-Convention mit Fokus [https://rollenspiel-kompass.de/glossar/spotlight/] auf Pen & Paper, Brettspiele, LARP [https://rollenspiel-kompass.de/glossar/larp/] und Community-Erlebnisse.
+Von Janosch
+Zuletzt aktualisiert am 28. Juni 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/nordcon/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/conventions/nordcon/#mitgebaut]
+Wochenende 10 €
+Größe 2000+
+Zielgruppe Einsteiger, Familien, Veteranen, Kinderfreundlich, Aussteller-Freundlich
 Einordnung [https://rollenspiel-kompass.de/conventions/nordcon/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/nordcon/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/nordcon/#programm]
@@ -42,20 +58,30 @@ Historie [https://rollenspiel-kompass.de/conventions/nordcon/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/nordcon/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/nordcon/#bewertungen]
 Einordnung
-Der NordCon ist seit den 1990er-Jahren etabliert und richtet sich an Fans phantastischer Spiele und Literatur. Das Event umfasst Pen-&-Paper-Runden, LARP [https://rollenspiel-kompass.de/glossar/larp/]-Flächen, Tabletop-Demorunden, Brettspielbereiche und ein Bühnen-/Lesungsprogramm. Thematisch deckt der NordCon klassische Fantasy, Science Fiction und verwandte Genres ab und gilt laut Veranstalter als eines der größten unabhängigen phantastischen Spiele-Events Europas.
+Eine der größten norddeutschen Conventions für Rollenspiele, Brettspiele, Tabletop und Fantasyliteratur mit ergänzendem Rahmenprogramm.
+Der NordCon ist seit den 1990er-Jahren etabliert und richtet sich an Fans phantastischer Spiele und Literatur. Das Event umfasst Pen-&-Paper-Runden, LARP-Flächen, Tabletop-Demorunden, Brettspielbereiche und ein Bühnen-/Lesungsprogramm. Thematisch deckt der NordCon klassische Fantasy, Science Fiction und verwandte Genres ab und gilt laut Veranstalter als eines der größten unabhängigen phantastischen Spiele-Events Europas.
+Auf einen Blick
+Typ / Fokus Gemischt
+Rhythmus Jährlich im Mai oder Juni, Freitagabend bis Sonntag
+Orga spontan vor Ort
+Barrierefrei Bedingt
+Webseite (externe Seite, neuer Tab) [https://www.nordcon.de/]
+Discord (externe Seite, neuer Tab) [https://discord.gg/nordcon]
+Instagram (externe Seite, neuer Tab) [https://www.instagram.com/nordcon_hamburg/]
+Facebook (externe Seite, neuer Tab) [https://www.facebook.com/NordCon/]
+E-Mail [mailto:orga@nordcon.de]
 Gut zu wissen
-Rundenanmeldung
-Keine Anmeldung
-Zur Anmeldung ↗ [https://www.nordcon-wizard.de/]
-Eintritt
-Wochenende 10 €
-Es gibt nur Dauerkarten: 10 €, ermäßigt 5 €. Sonntagskarte 5 €. Zahlung nur in bar.
-Übernachtung
-Schlafhalle / Turnhalle (Isomatte)
-Schlafplatz in einer der Turnhallen, eigene Isomatte und Schlafsack nötig. Halle muss morgens geräumt werden.
-Barrierefreiheit
-Nur bedingt barrierefrei
-Gelände der Brüder-Grimm-Schule laut Veranstalter nur bedingt barrierefrei; mit Rollstuhl oder Gehhilfe ist der Zugang zu Angeboten eingeschränkt.
+Rundenanmeldung Keine Anmeldung Zur Anmeldung [https://www.nordcon-wizard.de/]
+Eintritt Es gibt nur Dauerkarten: 10 €, ermäßigt 5 €. Sonntagskarte 5 €. Zahlung nur in bar.
+Übernachtung Schlafhalle / Turnhalle (Isomatte) Schlafplatz in einer der Turnhallen, eigene Isomatte und Schlafsack nötig. Halle muss morgens geräumt werden.
+Barrierefreiheit Nur bedingt barrierefrei Gelände der Brüder-Grimm-Schule laut Veranstalter nur bedingt barrierefrei; mit Rollstuhl oder Gehhilfe ist der Zugang zu Angeboten eingeschränkt.
+Von euch mitgebaut
+Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
+Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
+Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
+Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
+Erfahrung teilen [https://rollenspiel-kompass.de/conventions/nordcon/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
 Programm
 Pen & Paper Runden
 Brettspiele
@@ -67,154 +93,84 @@ Artist Alley
 Turniere
 Bring & Buy
 Tabletop / Miniaturen
-Spielrunden-Organisation: spontan vor Ort
 Organisator: Die Loge e.V. & Rollenspielclub Tornesch 94 e.V.
 Anreise & Karte
-ÖPNV: Gute Anbindung über den Hamburger Verkehrsverbund (HVV) – Haltestellen in Nähe (u. a. U-Bahn, S-Bahn + Bus-Verbindungen). Auto: Lokale Parkmöglichkeiten – nicht zentral auf der offiziellen Website angegeben (bitte vor Ort über HVV/Google Maps prüfen). (Anmerkung: offizielle Detailhinweise werden vom NordCon selbst nicht prominent veröffentlicht.)
 ÖPNV
 Gute Anbindung über den Hamburger Verkehrsverbund (HVV) – Haltestellen in Nähe (u. a. U-Bahn, S-Bahn + Bus-Verbindungen). Auto: Lokale Parkmöglichkeiten – nicht zentral auf der offiziellen Website angegeben (bitte vor Ort über HVV/Google Maps prüfen). (Anmerkung: offizielle Detailhinweise werden vom NordCon selbst nicht prominent veröffentlicht.)
+Steinadlerweg 26, 22119 Hamburg
 Brüder-Grimm-Schule Hamburg, Hamburg
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=53.551991&mlon=10.106851#map=14/53.551991/10.106851]
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=53.551991&mlon=10.106851#map=14/53.551991/10.106851]
 Historie
 Seit 1997 jährlich, ursprünglich in wechselnden Hamburger Orten, aktuell in Hamburg-Horn.
-2026
-12.–14.06.2026 · Brüder-Grimm-Schule, Hamburg
-2025
-13.–15.06.2025 · Brüder-Grimm-Schule, Hamburg
-2024
-14.–16.06.2024 · Brüder-Grimm-Schule, Hamburg
-2023
-02.–04.06.2023 · Brüder-Grimm-Schule, Hamburg
-Impressionen
+2026 12.–14.06.2026 · Brüder-Grimm-Schule, Hamburg
+2025 13.–15.06.2025 · Brüder-Grimm-Schule, Hamburg
+2024 14.–16.06.2024 · Brüder-Grimm-Schule, Hamburg
+2023 02.–04.06.2023 · Brüder-Grimm-Schule, Hamburg
 Passend dazu
+Weitere Conventions in Hamburg
+26.–28. Februar 2027 AdventureCon Hamburg [https://rollenspiel-kompass.de/conventions/adventurecon-hamburg/] Hamburg
+8.–10. Oktober 2027 Polaris Hamburg [https://rollenspiel-kompass.de/conventions/polaris-hamburg/] Hamburg
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
 Verlage vor Ort
 Storypunks [https://rollenspiel-kompass.de/verlage/storypunks/]
 Green Gorilla [https://rollenspiel-kompass.de/verlage/green-gorilla/]
 System Matters [https://rollenspiel-kompass.de/verlage/system-matters/]
-Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
 Bewertungen
+Was Leute sagen, die dort waren.
 Noch nicht bewertet
 Warst du schon bei NordCon? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/nordcon/#rk2-bw-neu-1000410]
 NordCon bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
 Was sollten andere Runden wissen?
 Name (wird angezeigt)
 E-Mail (nicht öffentlich)
 Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-04.–06.06.2027
-Typ / Fokus
-Gemischt
-Größe
-2000+
-Zielgruppe
-Einsteiger · Familien · Veteranen · Kinderfreundlich · Aussteller-Freundlich
-Häufigkeit
-Jährlich
-Rhythmus
-Jährlich im Mai oder Juni, Freitagabend bis Sonntag
-Ort
-Hamburg, Hamburg
-Wochenende
-10 € · Es gibt nur Dauerkarten: 10 €, ermäßigt 5 €. Sonntagskarte 5 €. Zahlung nur in bar.
-Orga
-spontan vor Ort
-Barrierefrei
-Bedingt
-Übernachtung
-Halle
-Aktualisiert
-28.06.2026
-Ticket-Shop [https://www.nordcon.de/]
-Webseite ↗ [https://www.nordcon.de/]
-Discord ↗ [https://discord.gg/nordcon]
-Instagram ↗ [https://www.instagram.com/nordcon_hamburg/]
-Facebook ↗ [https://www.facebook.com/NordCon/]
-E-Mail [mailto:orga@nordcon.de]
-Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
-Von euch mitgebaut
-Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
-Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
-Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
-Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
-Erfahrung teilen [https://rollenspiel-kompass.de/conventions/nordcon/#bewertungen]
-Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/nordcon/#]
 Newsletter
 Kompass-Newsletter

@@ -1,593 +1,387 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/
-ABGERUFEN: 2026-12-29T12:19:57.369Z
+ABGERUFEN: 2026-12-30T11:46:15.606Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions
-Der Con-Kalender
+Conventions
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Pen-&-Paper-Conventions 2027
-Alle Rollenspiel-Conventions im deutschsprachigen Raum – mit Termin, Ort, Größe und Fokus. Filtere nach Monat, Region und Programm und plane deinen nächsten Con-Besuch.
-Als Nächstes
-8
-Jan.
-2027
-Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/]
-Hackenheim · Rheinland-Pfalz · 8.–10. Januar 2027
+Alle Rollenspiel-Conventions im deutschsprachigen Raum mit Termin, Ort, Größe und Fokus. 48 sind in 8 Bundesländern gelistet, 38 davon mit Termin.
+8.–10. Januar 2027 8.–10. Januar 2027
+Als Nächstes: Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/]
+Hackenheim · Rheinland-Pfalz
 Tabletop- und Wargaming-Convention im Bonnheimer Hof in Hackenheim bei Bad Kreuznach, mit Präsentationstischen, Workshops und Händlern.
-Mehr erfahren → [https://rollenspiel-kompass.de/conventions/szenario-con/]
-48
-Conventions gelistet
-8
-Bundesländer
-2027
-Aktuelle Saison
-Zu den Cons [https://rollenspiel-kompass.de/conventions/#archiv]
-Fehlende Con melden [https://rollenspiel-kompass.de/mitmachen/]
-25 km 50 km 100 km 150 km
-Filter
-Pen & Paper Runden
-Brettspiele
-LARP
-Workshops
-Vorträge
-Händlerbereich
-Artist Alley
-Turniere
-Bring & Buy
-Cosplay
-Tabletop / Miniaturen
-Filter
-48 Conventions
+Jan. Januar 2027: 3 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-01]
+Feb. Februar 2027: 4 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-02]
+März März 2027: 4 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-03]
+Apr. April 2027: 10 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-04]
+Mai Mai 2027: 6 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-05]
+Juni Juni 2027: 4 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-06]
+Juli Juli 2027: 2 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-07]
+Aug. August 2027: 3 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-08]
+Sept. September 2027: 0 Conventions
+Okt. Oktober 2027: 1 Convention [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-10]
+Nov. November 2027: 1 Convention [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-11]
+Dez. Dezember 2027: 0 Conventions
 Suche
-In deiner Nähe Wieder da
-25 km 50 km 100 km 150 km
-Monat
-Alle Monate
-Januar 2027
-Februar 2027
-März 2027
-April 2027
-Mai 2027
-Juni 2027
-Juli 2027
-August 2027
-Oktober 2027
-November 2027
-Region
-Alle Bundesländer
-Baden-Württemberg
-Bayern
-Hamburg
-Hessen
-Niedersachsen
-Nordrhein-Westfalen
-Rheinland-Pfalz
-Sachsen
-Größe
-Alle
-<200
-200-500
-500-2000
-2000+
-Nur Conventions, bei denen das Rollenspiel-Kompass-Team vor Ort ist
-Sortieren
-Datum: früh → spät
-Datum: spät → früh
-Fokus
-Pen & Paper Runden
-Brettspiele
-LARP
-Workshops
-Vorträge
-Händlerbereich
-Artist Alley
-Turniere
-Bring & Buy
-Cosplay
-Tabletop / Miniaturen
-Zurücksetzen [https://rollenspiel-kompass.de/conventions/]
-Ergebnisse anzeigen
+Filter In deiner Nähe Postleitzahl Umkreis 25 km 50 km 100 km 150 km
+Region Alle Bundesländer Baden-Württemberg Bayern Hamburg Hessen Niedersachsen Nordrhein-Westfalen Rheinland-Pfalz Sachsen
+Weitere Filter Monat Alle Monate Januar 2027 Februar 2027 März 2027 April 2027 Mai 2027 Juni 2027 Juli 2027 August 2027 Oktober 2027 November 2027
+Sortieren Datum: früh bis spät Datum: spät bis früh
+Nur Conventions, bei denen das Rollenspiel-Kompass-Team vor Ort ist Größe (Gäste) Alle unter 200 200 bis 500 500 bis 2000 2000+
+Fokus Alle Pen & Paper Runden Brettspiele LARP Workshops Vorträge Händlerbereich Artist Alley Turniere Bring & Buy Cosplay Tabletop / Miniaturen
+Anzeigen
 48 Conventions · 38 mit Termin
-Liste Liste + Karte
-Januar 2027 3 Conventions
-8
-Jan.
+Liste Liste und Karte
+Karte mit 48 Conventions
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden
+Januar 2027
+3 Conventions
+8.–10. 8.–10. Januar 2027 Fr–So
 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/]
-Hackenheim · 8.–10. Januar 2027
-<200
-Tabletop
-Workshops
-Händler
+Hackenheim · Rheinland-Pfalz
 Tabletop- und Wargaming-Convention im Bonnheimer Hof in Hackenheim bei Bad Kreuznach, mit Präsentationstischen, Workshops und Händlern.
-Rheinland-Pfalz
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-9
-Jan.
+unter 200 Gäste · Tabletop, Workshops, Händler
+9.–10. 9.–10. Januar 2027 Sa–So
 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/]
-Freiburg · 9.–10. Januar 2027
-200-500
-Pen & Paper
-Brettspiele
-Workshops
-+2
+Freiburg · Baden-Württemberg
 Kleine, community-getriebene Pen-&-Paper-Convention mit Fokus auf Spielrunden und Austausch
-Baden-Württemberg
-WO Von euch mitgebaut · 1
-15
-Jan.
-FR
+200 bis 500 Gäste · Pen & Paper, Brettspiele, Workshops, Turniere, Tabletop
+Von euch mitgebaut: WWC Orga
+15.–17. 15.–17. Januar 2027 Fr–So
 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/]
-Freudenstadt · 15.–17. Januar 2027
-<200
-Pen & Paper
-Brettspiele
-Tabletop
-+1
+Angekündigt
+Freudenstadt · Baden-Württemberg
 Der F.R.O.S.T. ist das Rollenspieltreffen der Runde der Ringgeister in der Turn- und Festhalle Freudenstadt.
-Baden-Württemberg
-V Von euch mitgebaut · 1
-Februar 2027 4 Conventions
-6
-Feb.
+unter 200 Gäste · Pen & Paper, Brettspiele, Tabletop, Turniere
+Von euch mitgebaut: Verdammnis
+FR
+Februar 2027
+4 Conventions
+6.–7. 6.–7. Februar 2027 Sa–So
 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/]
-Germering · 6.–7. Februar 2027
-200-500
-Pen & Paper
-Brettspiele
-Workshops
-+4
+Germering · Bayern
 Zweitägige Rollenspiel-Convention bei München mit Pen-&-Paper-Runden, Brettspielen, Tabletop sowie Marktplatz mit Händler:innen und Künstler:innen.
-Bayern
-C Von euch mitgebaut · 1
-12
-Feb.
+200 bis 500 Gäste · Pen & Paper, Brettspiele, Workshops, Vorträge, Händler, Artist Alley, Tabletop
+Von euch mitgebaut: Cookie
+12.–14. 12.–14. Februar 2027 Fr–So
 Cave-Con [https://rollenspiel-kompass.de/conventions/cave-con/]
-Aschaffenburg · 12.–14. Februar 2027
-<200
-Pen & Paper
-Brettspiele
-Tabletop
+Aschaffenburg · Bayern
 Die Cave-Con ist eine Rollenspiel-Convention des Cave-Con e.V. im Aschaffenburger Jugendkulturzentrum.
-Bayern
-V Von euch mitgebaut · 1
-20
-Feb.
+unter 200 Gäste · Pen & Paper, Brettspiele, Tabletop
+Von euch mitgebaut: Verdammnis
+20. 20. Februar 2027 Sa
 TempleCon of Darkness [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/]
-Gießen · 20. Februar 2027
-<200
-Pen & Paper
+Gießen · Hessen
 Die TempleCon of Darkness ist eine kleine, atmosphärische Pen-&-Paper-Convention mit dem Schwerpunkt auf der World of Darkness und verwandten düsteren Rollenspielwelten.
-Hessen
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-26
-Feb.
+unter 200 Gäste · Pen & Paper
+26.–28. 26.–28. Februar 2027 Fr–So
 AdventureCon Hamburg [https://rollenspiel-kompass.de/conventions/adventurecon-hamburg/]
-Hamburg · 26.–28. Februar 2027
-<200
-Pen & Paper
-Händler
+Hamburg
 Rollenspiel-Convention des SDNV e.V. im Kulturhaus Eidelstedt, von Freitagabend bis Sonntagabend mit Pen-&-Paper-Runden im Mittelpunkt.
-Hamburg
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-März 2027 4 Conventions
-6
-März
-LI
+unter 200 Gäste · Pen & Paper, Händler
+März 2027
+4 Conventions
+6.–7. 6.–7. März 2027 Sa–So
 LinzSpielt! [https://rollenspiel-kompass.de/conventions/linzspielt/]
-Linz · 6.–7. März 2027
-<200
-Pen & Paper
-Brettspiele
-Vorträge
-+2
+Linz
 LinzSpielt! sind die Spieletage des Vereins Spieleversum im Neuen Rathaus Linz.
-V Von euch mitgebaut · 1
-13
-März
-KI
+unter 200 Gäste · Pen & Paper, Brettspiele, Vorträge, Turniere, Cosplay
+Von euch mitgebaut: Verdammnis
+LI
+13. 13. März 2027 Sa
 KinzigTALE [https://rollenspiel-kompass.de/conventions/kinzigtale/]
-Schlüchtern · 13. März 2027
-<200
-Pen & Paper
+Schlüchtern · Hessen
 KinzigTALE ist ein kostenloser Rollenspieltag der Würfelinitiative in der Stadthalle Schlüchtern.
-Hessen
-V Von euch mitgebaut · 1
-19
-März
+unter 200 Gäste · Pen & Paper
+Von euch mitgebaut: Verdammnis
+KI
+19.–21. 19.–21. März 2027 Fr–So
 V-Con [https://rollenspiel-kompass.de/conventions/v-con/]
-Villingen-Schwenningen · 19.–21. März 2027
-<200
-Pen & Paper
-Turniere
-Tabletop
+Angekündigt
+Villingen-Schwenningen · Baden-Württemberg
 Die V-Con ist ein Rollenspieltreffen des Vereins Fallende Würfel im Kulturzentrum Klosterhof in Villingen-Schwenningen.
-Baden-Württemberg
-V Von euch mitgebaut · 1
-20
-März
+unter 200 Gäste · Pen & Paper, Turniere, Tabletop
+Von euch mitgebaut: Verdammnis
+20.–21. 20.–21. März 2027 Sa–So
 KeksCon Hannover [https://rollenspiel-kompass.de/conventions/kekscon-hannover/]
-Hannover · 20.–21. März 2027
-<200
-Pen & Paper
-Brettspiele
-Bring & Buy
+Hannover · Niedersachsen
 Pen-&-Paper-Rollenspiel-Convention mit Spielrunden, Bring-&-Buy und Community-Austausch in Hannover.
-Niedersachsen
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-April 2027 10 Conventions
-2
-Apr.
+unter 200 Gäste · Pen & Paper, Brettspiele, Bring & Buy
+April 2027
+10 Conventions
+2.–4. 2.–4. April 2027 Fr–So
 CrossCon Tulln [https://rollenspiel-kompass.de/conventions/crosscon-tulln/]
-Tulln an der Donau · 2.–4. April 2027
-<200
-Pen & Paper
-Brettspiele
-LARP
-+6
+Tulln an der Donau
 Die CrossCon ist eine Popkultur-Messe in Tulln; neben Cosplay, Gaming, LARP und Sammelkarten sind offene Pen-&-Paper-Runden angekündigt.
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-3
-Apr.
-CO
+unter 200 Gäste · Pen & Paper, Brettspiele, LARP, Workshops, Händler, Artist Alley, Turniere, Cosplay, Tabletop
+3. 3. April 2027 Sa
 ConTeck [https://rollenspiel-kompass.de/conventions/conteck/]
-Kirchheim unter Teck · 3. April 2027
-<200
+Kirchheim unter Teck · Baden-Württemberg
 Die ConTeck ist ein Brett- und Rollenspieltag des RSCT im Kirchheimer Mehrgenerationenhaus Linde.
-Baden-Württemberg
-V Von euch mitgebaut · 1
-3
-Apr.
+unter 200 Gäste
+Von euch mitgebaut: Verdammnis
+CO
+3.–4. 3.–4. April 2027 Sa–So
 Fantasy-Con Wien [https://rollenspiel-kompass.de/conventions/fantasy-con-wien/]
-Wien · 3.–4. April 2027
-<200
-Brettspiele
-Workshops
-Vorträge
-+3
+Wien
 Zweitägige Fantasy-Convention in Wien mit Bühnenprogramm, Lesungen, Workshops, Artist Alley und Ständen aus der Rollenspiel- und Spieleszene.
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-3
-Apr.
-DD
+unter 200 Gäste · Brettspiele, Workshops, Vorträge, Händler, Artist Alley, Tabletop
+3. 3. April 2027 Sa
 Dungeon, Decks und Drachenblut [https://rollenspiel-kompass.de/conventions/dungeon-decks-und-drachenblut/]
-Unterföhring · 3. April 2027
-<200
-Pen & Paper
-Workshops
-Händler
-+1
+Unterföhring · Bayern
 Eintägige Convention im Bürgerhaus Unterföhring mit Pen-&-Paper-Runden, Magic-Commander-Tischen, Händlerständen und Abendprogramm.
-Bayern
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-9
-Apr.
+unter 200 Gäste · Pen & Paper, Workshops, Händler, Turniere
+DD
+9.–11. 9.–11. April 2027 Fr–So
 Prinz Brin Konvent [https://rollenspiel-kompass.de/conventions/prinz-brin-konvent/]
-Staufenberg · 9.–11. April 2027
-<200
-Pen & Paper
+Staufenberg · Hessen
 Der Prinz Brin Konvent ist eine Pauschal-Convention für Das Schwarze Auge im Burghotel Staufenberg.
-Hessen
-V Von euch mitgebaut · 1
-10
-Apr.
+unter 200 Gäste · Pen & Paper
+Von euch mitgebaut: Verdammnis
+10.–11. 10.–11. April 2027 Sa–So
 Altdorfer Brett- & Rollenspiel-Con [https://rollenspiel-kompass.de/conventions/altdorfer-brett-rollenspiel-con/]
-Altdorf (Pfalz) · 10.–11. April 2027
-<200
+Altdorf (Pfalz) · Rheinland-Pfalz
 Die Altdorfer Brett- & Rollenspiel-Con ist ein zweitägiges Spieletreffen in der Gäuhalle von Altdorf in der Pfalz.
-Rheinland-Pfalz
-V Von euch mitgebaut · 1
-21
-Apr.
-CD
+unter 200 Gäste
+Von euch mitgebaut: Verdammnis
+21.–25. 21.–25. April 2027 Mi–So
 Con der langen Schatten [https://rollenspiel-kompass.de/conventions/con-der-langen-schatten/]
-Weiltingen · 21.–25. April 2027
-<200
-Pen & Paper
-Brettspiele
-Turniere
-+1
+Weiltingen · Bayern
 Der Con der langen Schatten ist eine mehrtägige Spiele-Convention der SpieleSchmiede in Veitsweiler.
-Bayern
-V Von euch mitgebaut · 1
-23
-Apr.
-CA
+unter 200 Gäste · Pen & Paper, Brettspiele, Turniere, Tabletop
+Von euch mitgebaut: Verdammnis
+CD
+23.–25. 23.–25. April 2027 Fr–So
 CATCon [https://rollenspiel-kompass.de/conventions/catcon/]
-Ulm · 23.–25. April 2027
-200-500
-Pen & Paper
-Brettspiele
-Artist Alley
-+1
+Angekündigt
+Ulm · Baden-Württemberg
 Die CATCon ist eine Spiele-Convention im CAT, einem Bau der ehemaligen Bundesfestung Ulm.
-Baden-Württemberg
-V Von euch mitgebaut · 1
-24
-Apr.
-IN
+200 bis 500 Gäste · Pen & Paper, Brettspiele, Artist Alley, Tabletop
+Von euch mitgebaut: Verdammnis
+CA
+24. 24. April 2027 Sa
 InnCon [https://rollenspiel-kompass.de/conventions/inncon/]
-Innsbruck · 24. April 2027
-<200
-Pen & Paper
-Brettspiele
-Workshops
-+3
+Angekündigt
+Innsbruck
 Die InnCon ist die Rollenspiel-Convention des Vereins RIuT im novum Innsbruck Ost.
-V Von euch mitgebaut · 1
-30
-Apr.
-PG
+unter 200 Gäste · Pen & Paper, Brettspiele, Workshops, Vorträge, Händler, Tabletop
+Von euch mitgebaut: Verdammnis
+IN
+30.–2. 30. April – 2. Mai 2027 Fr–So
 Poly-Games [https://rollenspiel-kompass.de/conventions/poly-games/]
-Sierre · 30. April – 2. Mai 2027
-<200
-Pen & Paper
-Brettspiele
-Turniere
+Sierre
 Poly-Games ist eine kostenlose Spiele-Convention des Clubs Le Génie de la Lampe in den Räumen der ASLEC in Sierre.
-V Von euch mitgebaut · 1
-Mai 2027 6 Conventions
-8
-Mai
-MC
+unter 200 Gäste · Pen & Paper, Brettspiele, Turniere
+Von euch mitgebaut: Verdammnis
+PG
+Mai 2027
+6 Conventions
+8. 8. Mai 2027 Sa
 Marburg-Con [https://rollenspiel-kompass.de/conventions/marburg-con/]
-Weimar (Lahn) · 8. Mai 2027
-<200
-Pen & Paper
-Vorträge
-Händler
+Weimar (Lahn) · Hessen
 Die Marburg-Con ist ein Treffen für phantastische Literatur im Bürgerhaus Niederweimar mit einigen Rollenspielrunden.
-Hessen
-V Von euch mitgebaut · 1
-8
-Mai
+unter 200 Gäste · Pen & Paper, Vorträge, Händler
+Von euch mitgebaut: Verdammnis
+MC
+8.–9. 8.–9. Mai 2027 Sa–So
 HügelCon [https://rollenspiel-kompass.de/conventions/huegelcon/]
-Tübingen · 8.–9. Mai 2027
-500-2000
-Pen & Paper
-Brettspiele
-LARP
-+5
+Tübingen · Baden-Württemberg
 Die HügelCon ist eine Spiele-Convention von TROLL e.V. und Elysium Gaming in der Tübinger Hans-Küng-Gemeinschaftsschule.
-Baden-Württemberg
-V Von euch mitgebaut · 1
-14
-Mai
+500 bis 2000 Gäste · Pen & Paper, Brettspiele, LARP, Workshops, Vorträge, Händler, Turniere, Tabletop
+Von euch mitgebaut: Verdammnis
+14.–17. 14.–17. Mai 2027 Fr–Mo
 Eternal Convention [https://rollenspiel-kompass.de/conventions/eternal-convention/]
-Bacharach · 14.–17. Mai 2027
-<200
-Pen & Paper
+Bacharach · Rheinland-Pfalz
 Die Eternal Convention ist eine familienfreundliche Rollenspiel-Convention des Eternal Convention e.V. auf Burg Stahleck in Bacharach.
-Rheinland-Pfalz
-V Von euch mitgebaut · 1
-22
-Mai
+unter 200 Gäste · Pen & Paper
+Von euch mitgebaut: Verdammnis
+22.–23. 22.–23. Mai 2027 Sa–So
 NiederrheinCon [https://rollenspiel-kompass.de/conventions/niederrheincon/]
-Dinslaken · 22.–23. Mai 2027
-500-2000
-Pen & Paper
-Brettspiele
-Workshops
-+2
+Dinslaken · Nordrhein-Westfalen
 Rollenspiel- und Spiele-Convention am Niederrhein mit Pen-&-Paper, Brett- und Kartenspielen, Turnieren und Workshops.
-Nordrhein-Westfalen
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-22
-Mai
-ZE
+500 bis 2000 Gäste · Pen & Paper, Brettspiele, Workshops, Turniere, Bring & Buy
+22.–30. 22.–30. Mai 2027 Sa–So
 ZeltCON [https://rollenspiel-kompass.de/conventions/zeltcon/]
-Herbstein · 22.–30. Mai 2027
-<200
-Pen & Paper
-Brettspiele
+Herbstein · Hessen
 Der ZeltCON ist ein einwöchiges Rollenspiel-Zeltlager des VFBS e.V. im CVJM Feriendorf Herbstein.
-Hessen
-V Von euch mitgebaut · 1
-29
-Mai
+unter 200 Gäste · Pen & Paper, Brettspiele
+Von euch mitgebaut: Verdammnis
+ZE
+29.–30. 29.–30. Mai 2027 Sa–So
 EulenCon [https://rollenspiel-kompass.de/conventions/eulencon/]
-Köln · 29.–30. Mai 2027
-500-2000
-Pen & Paper
-Workshops
-Vorträge
-+1
+Köln · Nordrhein-Westfalen
 Die EulenCon ist eine mehrtägige Pen-&-Paper-Rollenspiel-Convention in Köln mit Spielrunden, Workshops, Händlerständen und Community-Programm.
-Nordrhein-Westfalen
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-Juni 2027 4 Conventions
-4
-Juni
-WO
+500 bis 2000 Gäste · Pen & Paper, Workshops, Vorträge, Bring & Buy
+Juni 2027
+4 Conventions
+4.–6. 4.–6. Juni 2027 Fr–So
 WolperCon [https://rollenspiel-kompass.de/conventions/wolpercon/]
-Kirchen (Sieg) · 4.–6. Juni 2027
-<200
-Pen & Paper
+Kirchen (Sieg) · Rheinland-Pfalz
 Die WolperCon ist eine Pen-&-Paper-Convention des K.E.K.S. e.V. mit Übernachtung und Vollpension in der Jugendherberge Freusburg.
-Rheinland-Pfalz
-V Von euch mitgebaut · 1
-4
-Juni
+unter 200 Gäste · Pen & Paper
+Von euch mitgebaut: Verdammnis
+WO
+4.–6. 4.–6. Juni 2027 Fr–So
 NordCon [https://rollenspiel-kompass.de/conventions/nordcon/]
-Hamburg · 4.–6. Juni 2027
-2000+
-Pen & Paper
-Brettspiele
-LARP
-+7
+Hamburg
 Die NordCon ist Deutschlands größte unabhängige Fantasy- und Rollenspiel-Convention mit Fokus auf Pen & Paper, Brettspiele, LARP und Community-Erlebnisse.
-Hamburg
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-17
-Juni
+2000+ Gäste · Pen & Paper, Brettspiele, LARP, Workshops, Vorträge, Händler, Artist Alley, Turniere, Bring & Buy, Tabletop
+17.–20. 17.–20. Juni 2027 Do–So
 ZollernCon [https://rollenspiel-kompass.de/conventions/zollerncon/]
-Burladingen · 17.–20. Juni 2027
-<200
-Pen & Paper
-Brettspiele
-Tabletop
+Burladingen · Baden-Württemberg
 Die ZollernCon ist eine kleine Übernachtungs-Con für Brett-, Karten- und Rollenspiele im Wir-Projekt-Haus in Burladingen-Gauselfingen.
-Baden-Württemberg
-V Von euch mitgebaut · 1
-18
-Juni
+unter 200 Gäste · Pen & Paper, Brettspiele, Tabletop
+Von euch mitgebaut: Verdammnis
+18.–20. 18.–20. Juni 2027 Fr–So
 LindenCon [https://rollenspiel-kompass.de/conventions/lindencon/]
-Leipzig · 18.–20. Juni 2027
-<200
-Pen & Paper
-Brettspiele
-Workshops
-+2
+Leipzig · Sachsen
 Die LindenCon in Leipzig zählt zu den etablierten Pen-&-Paper-Conventions Mitteldeutschlands und verbindet Rollenspiel mit weiteren Brettspielhobbys.
-Sachsen
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-Juli 2027 2 Conventions
-24
-Juli
+unter 200 Gäste · Pen & Paper, Brettspiele, Workshops, Bring & Buy, Tabletop
+Juli 2027
+2 Conventions
+24.–25. 24.–25. Juli 2027 Sa–So
 Krönchen Con [https://rollenspiel-kompass.de/conventions/kroenchen-con/]
-Siegen · 24.–25. Juli 2027
-2000+
-Pen & Paper
-Brettspiele
-Workshops
-+4
+Siegen · Nordrhein-Westfalen
 Convention in Siegen mit Fokus auf Pen & Paper, Gaming, Tabletop und Popkultur.
-Nordrhein-Westfalen
-4,9 · 7
-A MD M +4 Von euch mitgebaut · 7
-28
-Juli
-BC
+2000+ Gäste · Pen & Paper, Brettspiele, Workshops, Händler, Artist Alley, Cosplay, Tabletop
+4,9 von 5 · 7 Bewertungen
+Von euch mitgebaut: Daniel, Maximilian Schwez, Eddy und 4 weitere
+28.–1. 28. Juli – 1. August 2027 Mi–So
 Breuberg-Con [https://rollenspiel-kompass.de/conventions/breuberg-con/]
-Breuberg · 28. Juli – 1. August 2027
-<200
-Pen & Paper
+Breuberg · Hessen
 Die Breuberg-Con ist eine mehrtägige Midgard-Convention in der Jugendherberge Burg Breuberg im Odenwald.
-Hessen
-V Von euch mitgebaut · 1
-August 2027 3 Conventions
-6
-Aug.
+unter 200 Gäste · Pen & Paper
+Von euch mitgebaut: Verdammnis
+BC
+August 2027
+3 Conventions
+6.–8. 6.–8. August 2027 Fr–So
 RatCon [https://rollenspiel-kompass.de/conventions/ratcon/]
-Langen · 6.–8. August 2027
-500-2000
-Pen & Paper
-Vorträge
-Händler
+Langen · Hessen
 Pen-&-Paper-Convention von Ulisses Spiele mit Spielrunden, Bühnenprogramm sowie Ausstellern und Projekten aus der Rollenspielszene.
-Hessen
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-7
-Aug.
+500 bis 2000 Gäste · Pen & Paper, Vorträge, Händler
+7.–8. 7.–8. August 2027 Sa–So
 KrähenFee [https://rollenspiel-kompass.de/conventions/kraehenfee/]
-Krefeld · 7.–8. August 2027
-2000+
-Pen & Paper
-Brettspiele
-Workshops
-+6
+Krefeld · Nordrhein-Westfalen
 Fantasy-Festival und Rollenspiel-Convention auf Burg Linn in Krefeld mit Spielrunden, Lesungen, Cosplay, Händlern und frei zugänglichem Außengelände.
-Nordrhein-Westfalen
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-21
-Aug.
+2000+ Gäste · Pen & Paper, Brettspiele, Workshops, Vorträge, Händler, Artist Alley, Bring & Buy, Cosplay, Tabletop
+21. 21. August 2027 Sa
 OctoCon Rheine [https://rollenspiel-kompass.de/conventions/octocon-rheine/]
-Rheine · 21. August 2027
-200-500
-Pen & Paper
-Workshops
-Händler
-+3
+Rheine · Nordrhein-Westfalen
 Die Octo'Con in Rheine verbindet Pen & Paper, Trading Card Games, Gaming, Cosplay und weitere Bereiche der Nerdkultur unter einem Dach.
-Nordrhein-Westfalen
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-Oktober 2027 1 Convention
-8
-Okt.
+200 bis 500 Gäste · Pen & Paper, Workshops, Händler, Artist Alley, Turniere, Cosplay
+Oktober 2027
+1 Convention
+8.–10. 8.–10. Oktober 2027 Fr–So
 Polaris Hamburg [https://rollenspiel-kompass.de/conventions/polaris-hamburg/]
-Hamburg · 8.–10. Oktober 2027
-2000+
-Pen & Paper
-Workshops
-Vorträge
-+5
-Hybrid-Convention aus Gaming, Creator-Programm und Tabletop mit starkem Community-Fokus
 Hamburg
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-November 2027 1 Convention
-13
-Nov.
-Team vor Ort
+Hybrid-Convention aus Gaming, Creator-Programm und Tabletop mit starkem Community-Fokus
+2000+ Gäste · Pen & Paper, Workshops, Vorträge, Händler, Artist Alley, Turniere, Cosplay, Tabletop
+November 2027
+1 Convention
+13.–14. 13.–14. November 2027 Sa–So
 Dreieichcon [https://rollenspiel-kompass.de/conventions/dreieichcon/]
-Dreieich · 13.–14. November 2027
-2000+
-Pen & Paper
-Brettspiele
-Workshops
-+6
+Dreieich · Hessen
 Deutschlands größte Pen-&-Paper-Rollenspiel-Convention im deutschsprachigen Raum, ehrenamtlich organisiert und seit 1995 in Dreieich bei Frankfurt verankert.
-Hessen
-Infos ergänzen & mitbauen [https://rollenspiel-kompass.de/mitmachen/]
-Termin folgt 10 Conventions
-Kennst du den nächsten Termin? Trag ihn ein [https://rollenspiel-kompass.de/mitmachen/] und hilf allen bei der Planung.
-Aschentage Ludwigshafen am Rhein Mitbauen [https://rollenspiel-kompass.de/conventions/aschentage/] Council of Dragons Göttingen Mitbauen [https://rollenspiel-kompass.de/conventions/council-of-dragons/] FeenCon Bonn (Beuel) Mitbauen [https://rollenspiel-kompass.de/conventions/feencon/] HamsterCon Mörfelden-Walldorf Mitbauen [https://rollenspiel-kompass.de/conventions/hamstercon/] Kamin-CON Münster Mitbauen [https://rollenspiel-kompass.de/conventions/kamin-con/] Pen & Paper Con Karben Karben Mitbauen [https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/] SagaCon Osnabrück Osnabrück Mitbauen [https://rollenspiel-kompass.de/conventions/sagacon-osnabrueck/] SommerCon Osnabrück Osnabrück Mitbauen [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/] Vienna Fantasy Gaming & Roleplay Convention Wien Mitbauen [https://rollenspiel-kompass.de/conventions/vienna-fantasy-gaming-roleplay-convention/] WinterCon Osnabrück Osnabrück Mitbauen [https://rollenspiel-kompass.de/conventions/wintercon-osnabrueck/]
-Fragen & Antworten
-Wann finden Pen-&-Paper-Conventions in diesem Bundesland statt?
-[https://rollenspiel-kompass.de/conventions/#collapse-1-1001963]
-Die meisten Veranstaltungen verteilen sich über das gesamte Jahr. Viele größere Conventions finden an Wochenenden statt.
-Wie finde ich neue Conventions in diesem Bundesland?
-[https://rollenspiel-kompass.de/conventions/#collapse-1-1001969]
-Diese Übersichtsseite wird regelmäßig erweitert. Ein Blick lohnt sich daher auch vor der nächsten Rollenspiel-Saison.
-Was kostet eine Pen-&-Paper-Convention?
-[https://rollenspiel-kompass.de/conventions/#collapse-1-1001967]
-Das hängt vom Veranstalter ab. Neben kostenlosen Vereinstreffen gibt es auch mehrtägige Veranstaltungen mit Eintritt.
-Gibt es auch Conventions für Einsteiger?
-[https://rollenspiel-kompass.de/conventions/#collapse-1-1001965]
-Ja. Viele Veranstaltungen bieten offene Spielrunden und unterstützen Besucher ohne Vorkenntnisse.
-Mitmachen
+2000+ Gäste · Pen & Paper, Brettspiele, Workshops, Vorträge, Händler, Artist Alley, Turniere, Cosplay, Tabletop
+Team vor Ort: An allen Tagen
+Termin folgt
+10 Conventions. Kennst du den nächsten Termin? Trag ihn ein [https://rollenspiel-kompass.de/mitmachen/] und hilf allen bei der Planung.
+Aschentage [https://rollenspiel-kompass.de/conventions/aschentage/]
+Ludwigshafen am Rhein
+Council of Dragons [https://rollenspiel-kompass.de/conventions/council-of-dragons/]
+Göttingen
+FeenCon [https://rollenspiel-kompass.de/conventions/feencon/]
+Bonn (Beuel)
+HamsterCon [https://rollenspiel-kompass.de/conventions/hamstercon/]
+Mörfelden-Walldorf
+Kamin-CON [https://rollenspiel-kompass.de/conventions/kamin-con/]
+Münster
+Pen & Paper Con Karben [https://rollenspiel-kompass.de/conventions/pen-paper-con-karben/]
+Karben
+SagaCon Osnabrück [https://rollenspiel-kompass.de/conventions/sagacon-osnabrueck/]
+Osnabrück
+SommerCon Osnabrück [https://rollenspiel-kompass.de/conventions/sommercon-osnabrueck/]
+Osnabrück
+Vienna Fantasy Gaming & Roleplay Convention [https://rollenspiel-kompass.de/conventions/vienna-fantasy-gaming-roleplay-convention/]
+Wien
+WinterCon Osnabrück [https://rollenspiel-kompass.de/conventions/wintercon-osnabrueck/]
+Osnabrück
 Mitmachen beim Rollenspiel-Kompass
-Rollenspiel-Kompass ist ein redaktionell gepflegtes Wiki rund um Pen-&-Paper-Rollenspiele: Regelwerke, Schnellstarter, Conventions und Verlage – strukturiert erfasst, eingeordnet und verständlich aufbereitet. Kein fertiges Produkt, sondern ein wachsendes Projekt, das von Menschen lebt, die das Hobby kennen und mögen.
+Der Rollenspiel-Kompass ist ein redaktionell gepflegtes Wiki rund um Pen & Paper: Regelwerke, Schnellstarter, Conventions und Verlage. Er ist kein fertiges Produkt, sondern wächst durch Menschen, die das Hobby kennen und mögen.
+Jetzt Kontakt aufnehmen [https://rollenspiel-kompass.de/mitmachen/]Regelwerk einreichen [https://rollenspiel-kompass.de/grundregelwerk-einreichen/]
 Wer gesucht wird
-Kein Vollzeitjob, keine Bewerbung, keine Vorkenntnisse in Technik oder Redaktion nötig. Wichtig sind Sorgfalt, Offenheit und echtes Interesse am Rollenspiel.
+Kein Vollzeitjob, keine Bewerbung, keine Vorkenntnisse in Technik oder Redaktion. Wichtig sind Sorgfalt, Offenheit und echtes Interesse am Rollenspiel.
 Konkret helfen kann, wer Lust hat auf …
 Regelwerke pflegen, beschreiben, einordnen
-Schnellstarter & Ressourcen recherchieren
+Schnellstarter und Ressourcen recherchieren
 Texte schreiben oder gegenlesen
 Struktur, Datenpflege oder Technik
 So funktioniert es
-Einfach melden. Wir schauen gemeinsam, was passt – ohne Druck, ohne feste Anforderungen. Der Einstieg läuft unkompliziert über ein kurzes Kennenlernen.
-Jetz Kontakt aufnehmen [https://rollenspiel-kompass.de/mitmachen/]
+Einfach melden. Wir schauen gemeinsam, was passt, ohne Druck und ohne feste Anforderungen. Am Anfang steht ein kurzes Kennenlernen.
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/#]
 Newsletter
 Kompass-Newsletter

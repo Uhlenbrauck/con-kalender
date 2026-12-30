@@ -1,155 +1,73 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/kinzigtale/
-ABGERUFEN: 2026-12-29T12:20:08.256Z
+ABGERUFEN: 2026-12-30T11:46:26.432Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/kinzigtale/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› KinzigTALE
+Conventions [https://rollenspiel-kompass.de/conventions/]
 KinzigTALE
-Die eintägige Veranstaltung ist ein regionales Einstiegsangebot ins Pen-&-Paper-Rollenspiel im Main-Kinzig-Kreis.
-Von Janosch mit Verdammnis · Zuletzt aktualisiert am 25. November 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/kinzigtale/#bewertungen] V Von euch mitgebaut · 1 Beitrag [https://rollenspiel-kompass.de/conventions/kinzigtale/#mitgebaut]
-Nächster Termin
-13
-März
-13. März 2027
-Sa · in 74 Tagen
-Bestätigt
-Anreise [https://rollenspiel-kompass.de/conventions/kinzigtale/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+KinzigTALE
+Bestätigter Termin
+13. März 2027 13. März 2027
+Sa · in 73 Tagen
+Stadthalle Schlüchtern, Schlüchtern · Alle Conventions in Hessen [https://rollenspiel-kompass.de/conventions/bundesland/hessen/]
+Webseite (externe Seite, neuer Tab) [https://wuerfelinitiative.de/event/kinzigtale-2/]Anreise [https://rollenspiel-kompass.de/conventions/kinzigtale/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=KinzigTALE&dates=20270313/20270314&details=KinzigTALE%20ist%20ein%20kostenloser%20Rollenspieltag%20der%20W%C3%BCrfelinitiative%20in%20der%20Stadthalle%20Schl%C3%BCchtern.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fkinzigtale%2F&location=Stadthalle%20Schl%C3%BCchtern%2C%20Schlo%C3%9Fstra%C3%9Fe%2013%2C%2036381%20Schl%C3%BCchtern%2C%20Schl%C3%BCchtern]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=KinzigTALE&startdt=2027-03-12T23%3A00%3A00Z&enddt=2027-03-13T23%3A00%3A00Z&body=KinzigTALE%20ist%20ein%20kostenloser%20Rollenspieltag%20der%20W%C3%BCrfelinitiative%20in%20der%20Stadthalle%20Schl%C3%BCchtern.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fkinzigtale%2F&location=Stadthalle%20Schl%C3%BCchtern%2C%20Schlo%C3%9Fstra%C3%9Fe%2013%2C%2036381%20Schl%C3%BCchtern%2C%20Schl%C3%BCchtern]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=KinzigTALE&st=20270312T230000Z&et=20270313T230000Z&desc=KinzigTALE%20ist%20ein%20kostenloser%20Rollenspieltag%20der%20W%C3%BCrfelinitiative%20in%20der%20Stadthalle%20Schl%C3%BCchtern.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fkinzigtale%2F&in_loc=Stadthalle%20Schl%C3%BCchtern%2C%20Schlo%C3%9Fstra%C3%9Fe%2013%2C%2036381%20Schl%C3%BCchtern%2C%20Schl%C3%BCchtern]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/kinzigtale/?rspk_convention_ics=1010106]
+KinzigTALE ist ein kostenloser Rollenspieltag der Würfelinitiative in der Stadthalle Schlüchtern.
+Von Janosch und Verdammnis
+Zuletzt aktualisiert am 25. November 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/kinzigtale/#bewertungen]
+1 Beitrag zur Seite [https://rollenspiel-kompass.de/conventions/kinzigtale/#mitgebaut]
+Eintritt frei
+Größe unter 200 Gäste
+Zielgruppe Einsteiger
 Einordnung [https://rollenspiel-kompass.de/conventions/kinzigtale/#einordnung]
-Gut zu wissen [https://rollenspiel-kompass.de/conventions/kinzigtale/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/kinzigtale/#programm]
 Anreise & Karte [https://rollenspiel-kompass.de/conventions/kinzigtale/#anreise]
 Historie [https://rollenspiel-kompass.de/conventions/kinzigtale/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/kinzigtale/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/kinzigtale/#bewertungen]
 Einordnung
+Die eintägige Veranstaltung ist ein regionales Einstiegsangebot ins Pen-&-Paper-Rollenspiel im Main-Kinzig-Kreis.
 Veranstalter ist die Würfelinitiative e.V. aus Schlüchtern, die montags offene Spielabende anbietet.
 Im Mittelpunkt stehen Pen-&-Paper-Runden. Der Eintritt ist frei, daher eignet sich der Tag besonders für Neugierige ohne Vorerfahrung.
-Gut zu wissen
-Eintritt
-Eintritt frei
-Programm
-Pen & Paper Runden
-Spielrunden-Organisation: spontan vor Ort
-Organisator: Würfelinitiative e.V.
-Anreise & Karte
-Stadthalle Schlüchtern, Schlüchtern
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.34731&mlon=9.522837#map=14/50.34731/9.522837]
-Historie
-KinzigTALE fand 2025 und 2026 in der Stadthalle Schlüchtern statt.
-Impressionen
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei KinzigTALE? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-KinzigTALE bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-13.03.2027
-Typ / Fokus
-Pen & Paper
-Größe
-<200
-Zielgruppe
-Einsteiger
-Häufigkeit
-Jährlich
-Rhythmus
-März, eintägig samstags
-Ort
-Schlüchtern, Hessen
-Eintritt
-Eintritt frei
-Orga
-spontan vor Ort
-Aktualisiert
-25.11.2026
-Webseite ↗ [https://wuerfelinitiative.de/event/kinzigtale-2/]
-Instagram ↗ [https://www.instagram.com/wuerfelinitiative_ev/]
-Facebook ↗ [https://www.facebook.com/wuerfelinitiative]
-V 1 mitgebaut · Wer? [https://rollenspiel-kompass.de/conventions/kinzigtale/#mitgebaut] · mithelfen → [https://rollenspiel-kompass.de/mitmachen/]
+Auf einen Blick
+Typ / Fokus Pen & Paper
+Häufigkeit Jährlich
+Rhythmus März, eintägig samstags
+Orga spontan vor Ort
+Webseite (externe Seite, neuer Tab) [https://wuerfelinitiative.de/event/kinzigtale-2/]
+Instagram (externe Seite, neuer Tab) [https://www.instagram.com/wuerfelinitiative_ev/]
+Facebook (externe Seite, neuer Tab) [https://www.facebook.com/wuerfelinitiative]
 Von euch mitgebaut
 V 1 Beitrag
 Ergänzt von Verdammnis · geprüft vom Team
@@ -158,21 +76,78 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/kinzigtale/#bewertungen]
 Mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Pen & Paper Runden
+Organisator: Würfelinitiative e.V.
+Anreise & Karte
+Schloßstraße 13, 36381 Schlüchtern
+Stadthalle Schlüchtern, Schlüchtern
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=50.34731&mlon=9.522837#map=14/50.34731/9.522837]
+Historie
+KinzigTALE fand 2025 und 2026 in der Stadthalle Schlüchtern statt.
+Passend dazu
+Weitere Conventions in Hessen
+20. Februar 2027 TempleCon of Darkness [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/] Gießen · Hessen
+9.–11. April 2027 Prinz Brin Konvent [https://rollenspiel-kompass.de/conventions/prinz-brin-konvent/] Staufenberg · Hessen
+8. Mai 2027 Marburg-Con [https://rollenspiel-kompass.de/conventions/marburg-con/] Weimar (Lahn) · Hessen
+22.–30. Mai 2027 ZeltCON [https://rollenspiel-kompass.de/conventions/zeltcon/] Herbstein · Hessen
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei KinzigTALE? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/kinzigtale/#rk2-bw-neu-1010106]
+KinzigTALE bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/kinzigtale/#]
 Newsletter
 Kompass-Newsletter

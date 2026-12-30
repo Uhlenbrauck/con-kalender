@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events/cauldron-2027-243
-ABGERUFEN: 2026-12-29T12:22:43.175Z
+ABGERUFEN: 2026-12-30T11:48:57.850Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events/cauldron#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -48,6 +48,9 @@ Veranstalterlinks
 Webseite : cauldron.pesa-nexus.de [https://cauldron.pesa-nexus.de/de/]
 Dein Besuch
 Programm Die Old-School-Rollenspielrunden beginnen und enden an allen Tischen gleichzeitig. Zwischen den Runden gibt es gemeinsame Pausen.
+Erfahrungsberichte
+Warst du schon einmal dabei? Erzähl, wie du an einen Platz gekommen bist und was du vor dem Besuch gern gewusst hättest.
+Einloggen und eigenen Bericht schreiben [https://www.we20.de/login]
 Bisherige Termine
 Cauldron 2026
 8.–11. Oktober 2026 · Rosenthal
@@ -56,7 +59,7 @@ Cauldron - The OSR Euro Con 2025
 Auf WE20
 Einloggen [https://www.we20.de/login], um der Convention zu folgen oder deine Teilnahme anzukündigen.
 Weitere Conventions
-Deutschland [https://www.we20.de/events/deutschland]Hessen [https://www.we20.de/events/hessen] Alle Termine ab 2027 [https://www.we20.de/events]
+Conventions von A bis Z [https://www.we20.de/events/a-z] Deutschland [https://www.we20.de/events/deutschland]Hessen [https://www.we20.de/events/hessen] Alle Termine ab 2027 [https://www.we20.de/events]
 Spielrunden auf WE20
 Bisher hat hier niemand eine Runde für diese Convention veröffentlicht. Schau auch ins Programm der Veranstalter.
 So bietest du eine Runde an [https://www.we20.de/pen-and-paper-spielleiten] Alle Spielrunden finden [https://www.we20.de/gruppe-finden]

@@ -1,38 +1,54 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/crosscon-tulln/
-ABGERUFEN: 2026-12-29T12:20:11.730Z
+ABGERUFEN: 2026-12-30T11:46:29.986Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› CrossCon Tulln
+Conventions [https://rollenspiel-kompass.de/conventions/]
 CrossCon Tulln
-Die CrossCon ist eine Publikumsmesse der Messe Wieselburg, auf der Rollenspiel ein Bereich unter vielen ist.
-Von Janosch · Zuletzt aktualisiert am 1. Dezember 2026 · 2 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#mitgebaut]
-Nächster Termin
-2
-Apr.
-2.–4. April 2027
-Fr–So · in 94 Tagen
-Bestätigt
-Anreise [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+CrossCon Tulln
+Bestätigter Termin
+2.–4. April 2027 2.–4. April 2027
+Fr–So · in 93 Tagen
+Messe Tulln, Hallen 1 und 2, Tulln an der Donau
+Webseite (externe Seite, neuer Tab) [https://www.crosscon.at/]Anreise [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=CrossCon%20Tulln&dates=20270402T070000Z/20270404T150000Z&details=Die%20CrossCon%20ist%20eine%20Popkultur-Messe%20in%20Tulln%3B%20neben%20Cosplay%2C%20Gaming%2C%20LARP%20und%20Sammelkarten%20sind%20offene%20Pen-%26-Paper-Runden%20angek%C3%BCndigt.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fcrosscon-tulln%2F&location=Messe%20Tulln%2C%20Hallen%201%20und%202%2C%20Messegel%C3%A4nde%201%2C%203430%20Tulln%20an%20der%20Donau%2C%20Tulln%20an%20der%20Donau]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=CrossCon%20Tulln&startdt=2027-04-02T07%3A00%3A00Z&enddt=2027-04-04T15%3A00%3A00Z&body=Die%20CrossCon%20ist%20eine%20Popkultur-Messe%20in%20Tulln%3B%20neben%20Cosplay%2C%20Gaming%2C%20LARP%20und%20Sammelkarten%20sind%20offene%20Pen-%26-Paper-Runden%20angek%C3%BCndigt.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fcrosscon-tulln%2F&location=Messe%20Tulln%2C%20Hallen%201%20und%202%2C%20Messegel%C3%A4nde%201%2C%203430%20Tulln%20an%20der%20Donau%2C%20Tulln%20an%20der%20Donau]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=CrossCon%20Tulln&st=20270402T070000Z&et=20270404T150000Z&desc=Die%20CrossCon%20ist%20eine%20Popkultur-Messe%20in%20Tulln%3B%20neben%20Cosplay%2C%20Gaming%2C%20LARP%20und%20Sammelkarten%20sind%20offene%20Pen-%26-Paper-Runden%20angek%C3%BCndigt.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fcrosscon-tulln%2F&in_loc=Messe%20Tulln%2C%20Hallen%201%20und%202%2C%20Messegel%C3%A4nde%201%2C%203430%20Tulln%20an%20der%20Donau%2C%20Tulln%20an%20der%20Donau]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/crosscon-tulln/?rspk_convention_ics=1010601]
+Die CrossCon ist eine Popkultur-Messe in Tulln; neben Cosplay, Gaming, LARP [https://rollenspiel-kompass.de/glossar/larp/] und Sammelkarten sind offene Pen-&-Paper-Runden angekündigt.
+Von Janosch
+Zuletzt aktualisiert am 1. Dezember 2026
+2 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#mitgebaut]
+Größe unter 200 Gäste
+Zielgruppe Einsteiger, Familien, Kinderfreundlich, Aussteller-Freundlich
 Einordnung [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#programm]
@@ -41,17 +57,29 @@ Historie [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#bewertungen]
 Einordnung
+Die CrossCon ist eine Publikumsmesse der Messe Wieselburg, auf der Rollenspiel ein Bereich unter vielen ist.
 Die CrossCon bringt Fangruppen aus vielen Hobbys in zwei Hallen der Messe Tulln zusammen. Cosplay, Videospiele, Manga, Comics und eine Artist Alley teilen sich die Fläche mit Tabletop, Brettspielen und Sammelkarten. Daher erinnert die Veranstaltung eher an eine Comic-Con als an ein klassisches Rollenspieltreffen.
-Für Pen & Paper hat der Veranstalter offene Spielrunden angekündigt, unter anderem mit Das Schwarze Auge [https://rollenspiel-kompass.de/regelwerk/das-schwarze-auge/] und Dungeons & Dragons. Wer die Runden leitet und wie viele Tische bereitstehen, ist allerdings noch offen. Zudem lädt ein LARP [https://rollenspiel-kompass.de/glossar/larp/]-Bereich dazu ein, Liverollenspiel zum ersten Mal auszuprobieren.
+Für Pen & Paper hat der Veranstalter offene Spielrunden angekündigt, unter anderem mit Das Schwarze Auge [https://rollenspiel-kompass.de/regelwerk/das-schwarze-auge/] und Dungeons & Dragons. Wer die Runden leitet und wie viele Tische bereitstehen, ist allerdings noch offen. Zudem lädt ein LARP-Bereich dazu ein, Liverollenspiel zum ersten Mal auszuprobieren.
 Interessant ist der Besuch vor allem für Gruppen mit gemischten Interessen. Während ein Teil würfelt, zieht der andere zu Kartenturnieren, Cosplay-Wettbewerben oder Retro-Konsolen weiter. Wer Rollenspiel als Hauptprogramm sucht, wird dagegen eher auf kleineren Rollenspiel-Cons fündig.
+Auf einen Blick
+Typ / Fokus Gemischt
+Häufigkeit Jährlich
+Orga spontan vor Ort
+Webseite (externe Seite, neuer Tab) [https://www.crosscon.at/]
+Instagram (externe Seite, neuer Tab) [https://www.instagram.com/crossconaustria/]
+Facebook (externe Seite, neuer Tab) [https://www.facebook.com/crossconaustria]
+E-Mail [mailto:crosscon@messewieselburg.at]
 Gut zu wissen
-Rundenanmeldung
-Angekündigt sind offene Pen-&-Paper-Runden, unter anderem mit DSA und D&D. Rundenplan, Spielleitungen und Reservierung sind noch nicht veröffentlicht.
-Verpflegung
-Imbiss, Grill, Kiosk oder Automaten
-Der Veranstalter nennt Essensstände, Einzelheiten fehlen noch.
-Barrierefreiheit
-Das Portal messen.de nennt die Messe barrierefrei zugänglich. Eine eigene Angabe des Veranstalters fehlt noch.
+Rundenanmeldung Angekündigt sind offene Pen-&-Paper-Runden, unter anderem mit DSA und D&D. Rundenplan, Spielleitungen und Reservierung sind noch nicht veröffentlicht.
+Verpflegung Imbiss, Grill, Kiosk oder Automaten Der Veranstalter nennt Essensstände, Einzelheiten fehlen noch.
+Barrierefreiheit Das Portal messen.de nennt die Messe barrierefrei zugänglich. Eine eigene Angabe des Veranstalters fehlt noch.
+Von euch mitgebaut
+Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
+Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
+Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
+Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
+Erfahrung teilen [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
 Programm
 Pen & Paper Runden
 Brettspiele
@@ -62,142 +90,77 @@ Artist Alley
 Turniere
 Cosplay
 Tabletop / Miniaturen
-Spielrunden-Organisation: spontan vor Ort
 Organisator: Messe Wieselburg GmbH
 Anreise & Karte
-Die Messe liegt rund 30 Kilometer nordwestlich von Wien, die Anfahrt führt über die A22 und die Rosenbrücke.
-Ein kostenloser Shuttle pendelt etwa alle 20 Minuten zwischen der Messe und den Bahnhöfen Tulln Hauptbahnhof und Tullnerfeld. Zwischen 12:30 und 13:15 Uhr pausiert er.
-Parkplätze liegen südlich des Geländes (Süd 1 und Süd 2).
 Anreise
 Die Messe liegt rund 30 Kilometer nordwestlich von Wien, die Anfahrt führt über die A22 und die Rosenbrücke.
 Ein kostenloser Shuttle pendelt etwa alle 20 Minuten zwischen der Messe und den Bahnhöfen Tulln Hauptbahnhof und Tullnerfeld. Zwischen 12:30 und 13:15 Uhr pausiert er.
 Parkplätze liegen südlich des Geländes (Süd 1 und Süd 2).
+Messegelände 1, 3430 Tulln an der Donau
 Messe Tulln, Hallen 1 und 2, Tulln an der Donau
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=48.327993&mlon=16.038538#map=14/48.327993/16.038538]
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=48.327993&mlon=16.038538#map=14/48.327993/16.038538]
 Historie
 Die CrossCon im April 2027 ist die erste vollständige Ausgabe. Im Oktober 2026 lief in der Messe Tulln eine Preview, gekoppelt an die Familienmesse FAMILY+ und die Modellbautage. Für dieses gemeinsame Wochenende meldete die Lokalpresse gut 28.000 Gäste, eine eigene Zahl für die CrossCon fehlt.
-Impressionen
 Passend dazu
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
 Regelwerke
 Das Schwarze Auge [https://rollenspiel-kompass.de/regelwerk/das-schwarze-auge/]
-Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
 Bewertungen
+Was Leute sagen, die dort waren.
 Noch nicht bewertet
 Warst du schon bei CrossCon Tulln? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#rk2-bw-neu-1010601]
 CrossCon Tulln bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
 Was sollten andere Runden wissen?
 Name (wird angezeigt)
 E-Mail (nicht öffentlich)
 Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-02.–04.04.2027
-Typ / Fokus
-Gemischt
-Größe
-<200
-Zielgruppe
-Einsteiger · Familien · Kinderfreundlich · Aussteller-Freundlich
-Häufigkeit
-Jährlich
-Ort
-Tulln an der Donau
-Eintritt
-Eintrittspreise für 2027 sind noch nicht veröffentlicht (Stand 30.11.2026).
-Orga
-spontan vor Ort
-Verpflegung
-Imbiss
-Aktualisiert
-01.12.2026
-Webseite ↗ [https://www.crosscon.at/]
-Instagram ↗ [https://www.instagram.com/crossconaustria/]
-Facebook ↗ [https://www.facebook.com/crossconaustria]
-E-Mail [mailto:crosscon@messewieselburg.at]
-Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
-Von euch mitgebaut
-Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
-Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
-Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
-Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
-Erfahrung teilen [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#bewertungen]
-Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/crosscon-tulln/#]
 Newsletter
 Kompass-Newsletter

@@ -1,39 +1,55 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/szenario-con/
-ABGERUFEN: 2026-12-29T12:19:58.954Z
+ABGERUFEN: 2026-12-30T11:46:17.165Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/szenario-con/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› Szenario Con
+Conventions [https://rollenspiel-kompass.de/conventions/]
 Szenario Con
-Langjähriges Tabletop-Treffen zu Jahresbeginn mit Szenario-Spielen aus Fantasy, Science-Fiction und Historie.
-Von Janosch · Zuletzt aktualisiert am 8. Dezember 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/szenario-con/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/szenario-con/#mitgebaut]
-Nächster Termin
-8
-Jan.
-8.–10. Januar 2027
-Fr–So · in 10 Tagen
-Bestätigt
-Ticket-Shop ↗ [https://pretix.eu/szenariocon/2027/]
-Anreise [https://rollenspiel-kompass.de/conventions/szenario-con/#anreise]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Szenario Con
+Bestätigter Termin
+8.–10. Januar 2027 8.–10. Januar 2027
+Fr–So · in 9 Tagen
+Bonnheimer Hof, Hackenheim · Alle Conventions in Rheinland-Pfalz [https://rollenspiel-kompass.de/conventions/bundesland/rheinland-pfalz/]
+Ticket-Shop (externe Seite, neuer Tab) [https://pretix.eu/szenariocon/2027/]Anreise [https://rollenspiel-kompass.de/conventions/szenario-con/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=Szenario%20Con&dates=20270108T153000Z/20270110T150000Z&details=Tabletop-%20und%20Wargaming-Convention%20im%20Bonnheimer%20Hof%20in%20Hackenheim%20bei%20Bad%20Kreuznach%2C%20mit%20Pr%C3%A4sentationstischen%2C%20Workshops%20und%20H%C3%A4ndlern.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fszenario-con%2F&location=Bonnheimer%20Hof%2C%20Binger%20Weg%2C%2055546%20Hackenheim%2C%20Hackenheim]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=Szenario%20Con&startdt=2027-01-08T15%3A30%3A00Z&enddt=2027-01-10T15%3A00%3A00Z&body=Tabletop-%20und%20Wargaming-Convention%20im%20Bonnheimer%20Hof%20in%20Hackenheim%20bei%20Bad%20Kreuznach%2C%20mit%20Pr%C3%A4sentationstischen%2C%20Workshops%20und%20H%C3%A4ndlern.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fszenario-con%2F&location=Bonnheimer%20Hof%2C%20Binger%20Weg%2C%2055546%20Hackenheim%2C%20Hackenheim]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=Szenario%20Con&st=20270108T153000Z&et=20270110T150000Z&desc=Tabletop-%20und%20Wargaming-Convention%20im%20Bonnheimer%20Hof%20in%20Hackenheim%20bei%20Bad%20Kreuznach%2C%20mit%20Pr%C3%A4sentationstischen%2C%20Workshops%20und%20H%C3%A4ndlern.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fszenario-con%2F&in_loc=Bonnheimer%20Hof%2C%20Binger%20Weg%2C%2055546%20Hackenheim%2C%20Hackenheim]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/szenario-con/?rspk_convention_ics=1003404]
+Tabletop- und Wargaming-Convention im Bonnheimer Hof in Hackenheim bei Bad Kreuznach, mit Präsentationstischen, Workshops und Händlern.
+Von Janosch
+Zuletzt aktualisiert am 8. Dezember 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/szenario-con/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/conventions/szenario-con/#mitgebaut]
+Eintritt frei
+Größe unter 200 Gäste
+Zielgruppe Aussteller-Freundlich
 Einordnung [https://rollenspiel-kompass.de/conventions/szenario-con/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/szenario-con/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/szenario-con/#programm]
@@ -42,138 +58,23 @@ Historie [https://rollenspiel-kompass.de/conventions/szenario-con/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/szenario-con/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/szenario-con/#bewertungen]
 Einordnung
+Langjähriges Tabletop-Treffen zu Jahresbeginn mit Szenario-Spielen aus Fantasy, Science-Fiction und Historie.
 Die Szenario ist keine Rollenspiel-Con im engeren Sinn, sondern ein Treffen für Tabletop und Wargaming. Gespielt wird an vorab angemeldeten Präsentationstischen, an denen Gruppen ausgearbeitete Szenarien aufbauen und Besucher mitspielen lassen. Die Systeme reichen von Fantasy über Science-Fiction bis zu historischen Schlachten.
 Die Herr-der-Ringe-Tabletop-Community aus dem früheren Forum tabletop-hdr.de nutzt die Con als jährlichen Treffpunkt. Jede Ausgabe steht unter einem Motto. Bemalworkshops, eine Miniaturen-Ausstellung und Händler für Gelände und Figuren ergänzen die Tische.
 Der Eintritt ist frei, eine kostenlose Anmeldung über pretix aber nötig. Weil der Bonnheimer Hof die Räume stellt, bitten die Veranstalter darum, vor Ort zu essen und zu trinken.
-Gut zu wissen
-Rundenanmeldung
-Besucher melden sich kostenlos über pretix an. Präsentations- und Händlerplätze vergibt das Team gesondert; für 2027 sind sie ausgebucht, es gibt eine Warteliste.
-Zur Anmeldung ↗ [https://pretix.eu/szenariocon/2027/]
-Eintritt
-Eintritt frei
-Eintritt frei; kostenlose Anmeldung über pretix nötig.
-Übernachtung
-Zimmer am Veranstaltungsort buchbar
-Der Bonnheimer Hof bietet Gästezimmer und Wohnmobilstellplätze. Die Veranstalter listen weitere Unterkünfte in Hackenheim und Bad Kreuznach; ein Kontingent gibt es nicht.
-Verpflegung
-Gastronomie / Catering vor Ort
-Restaurantbetrieb im Bonnheimer Hof; die Veranstalter bitten ausdrücklich darum, dort zu essen und zu trinken.
-Programm
-Tabletop / Miniaturen
-Workshops
-Händlerbereich
-Spielrunden-Organisation: unbekannt
-Organisator: Szenario-Team
-Anreise & Karte
-Bonnheimer Hof, Hackenheim
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=49.8293&mlon=7.90819#map=14/49.8293/7.90819]
-Historie
-2027 läuft die 21. Ausgabe unter dem Motto Gefährten. Die Chronik der Veranstalter reicht mit Jahresmottos bis 2016 zurück; 2021 und 2022 fiel die Con aus. Zuletzt fand sie am zweiten Januarwochenende im Bonnheimer Hof statt, ausgelegt auf rund 200 Teilnehmende.
-2026
-09.–11.01.2026 · Bonnheimer Hof, Hackenheim
-2025
-10.–12.01.2025 · Bonnheimer Hof, Hackenheim
-Impressionen
-Bewertungen
-Noch nicht bewertet
-Warst du schon bei Szenario Con? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
-Szenario Con bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
-Was sollten andere Runden wissen?
-Name (wird angezeigt)
-E-Mail (nicht öffentlich)
-Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Nächster Termin
-08.–10.01.2027
-Typ / Fokus
-Tabletop / Miniaturen
-Größe
-<200
-Zielgruppe
-Aussteller-Freundlich
-Häufigkeit
-Jährlich
-Rhythmus
-Zweites Januarwochenende, Freitag bis Sonntag
-Ort
-Hackenheim, Rheinland-Pfalz
-Eintritt
-Eintritt frei · Eintritt frei; kostenlose Anmeldung über pretix nötig.
-Orga
-unbekannt
-Übernachtung
-Zimmer
-Verpflegung
-Vor Ort
-Aktualisiert
-08.12.2026
-Ticket-Shop [https://pretix.eu/szenariocon/2027/]
-Webseite ↗ [https://www.szenario-con.de/]
-Instagram ↗ [https://www.instagram.com/szenariocon/]
-Facebook ↗ [https://www.facebook.com/SzenarioCon]
+Auf einen Blick
+Typ / Fokus Tabletop / Miniaturen
+Häufigkeit Jährlich
+Rhythmus Zweites Januarwochenende, Freitag bis Sonntag
+Webseite (externe Seite, neuer Tab) [https://www.szenario-con.de/]
+Instagram (externe Seite, neuer Tab) [https://www.instagram.com/szenariocon/]
+Facebook (externe Seite, neuer Tab) [https://www.facebook.com/SzenarioCon]
 E-Mail [mailto:frank@szenario-con.de]
-Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
+Gut zu wissen
+Rundenanmeldung Besucher melden sich kostenlos über pretix an. Präsentations- und Händlerplätze vergibt das Team gesondert; für 2027 sind sie ausgebucht, es gibt eine Warteliste. Zur Anmeldung [https://pretix.eu/szenariocon/2027/]
+Eintritt Eintritt frei; kostenlose Anmeldung über pretix nötig.
+Übernachtung Zimmer am Veranstaltungsort buchbar Der Bonnheimer Hof bietet Gästezimmer und Wohnmobilstellplätze. Die Veranstalter listen weitere Unterkünfte in Hackenheim und Bad Kreuznach; ein Kontingent gibt es nicht.
+Verpflegung Gastronomie / Catering vor Ort Restaurantbetrieb im Bonnheimer Hof; die Veranstalter bitten ausdrücklich darum, dort zu essen und zu trinken.
 Von euch mitgebaut
 Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
 Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
@@ -181,21 +82,81 @@ Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
 Erfahrung teilen [https://rollenspiel-kompass.de/conventions/szenario-con/#bewertungen]
 Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Programm
+Tabletop / Miniaturen
+Workshops
+Händlerbereich
+Organisator: Szenario-Team
+Anreise & Karte
+Binger Weg, 55546 Hackenheim
+Bonnheimer Hof, Hackenheim
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=49.8293&mlon=7.90819#map=14/49.8293/7.90819]
+Historie
+2027 läuft die 21. Ausgabe unter dem Motto Gefährten. Die Chronik der Veranstalter reicht mit Jahresmottos bis 2016 zurück; 2021 und 2022 fiel die Con aus. Zuletzt fand sie am zweiten Januarwochenende im Bonnheimer Hof statt, ausgelegt auf rund 200 Teilnehmende.
+2026 09.–11.01.2026 · Bonnheimer Hof, Hackenheim
+2025 10.–12.01.2025 · Bonnheimer Hof, Hackenheim
+Passend dazu
+Weitere Conventions in Rheinland-Pfalz
+10.–11. April 2027 Altdorfer Brett- & Rollenspiel-Con [https://rollenspiel-kompass.de/conventions/altdorfer-brett-rollenspiel-con/] Altdorf (Pfalz) · Rheinland-Pfalz
+14.–17. Mai 2027 Eternal Convention [https://rollenspiel-kompass.de/conventions/eternal-convention/] Bacharach · Rheinland-Pfalz
+4.–6. Juni 2027 WolperCon [https://rollenspiel-kompass.de/conventions/wolpercon/] Kirchen (Sieg) · Rheinland-Pfalz
+Als Nächstes
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
+12.–14. Februar 2027 Cave-Con [https://rollenspiel-kompass.de/conventions/cave-con/] Aschaffenburg · Bayern
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Bewertungen
+Was Leute sagen, die dort waren.
+Noch nicht bewertet
+Warst du schon bei Szenario Con? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/szenario-con/#rk2-bw-neu-1003404]
+Szenario Con bewerten
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
+Was sollten andere Runden wissen?
+Name (wird angezeigt)
+E-Mail (nicht öffentlich)
+Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/szenario-con/#]
 Newsletter
 Kompass-Newsletter

@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events/40-erlanger-spieletage-2027-256
-ABGERUFEN: 2026-12-29T12:22:26.684Z
+ABGERUFEN: 2026-12-30T11:48:41.693Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events/erlanger-spieletage#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -40,7 +40,8 @@ Conventions [https://www.we20.de/events]
 40. Erlanger Spieletage 2027
 30.–31. Januar 2027 · Erlangen
 Beginn am 30.01. um 12:00 Uhr, Ende am 31.01. um 20:00 Uhr
-Pen & Paper Vor Ort
+Eintrag aktualisiert am 29.12.2026
+Brettspiele Pen & Paper Vor Ort
 Veranstaltet von Spielegruppe E-Werk
 Adresse
 E-Werk Kulturzentrum
@@ -54,7 +55,7 @@ Dein Besuch
 Auf WE20
 Einloggen [https://www.we20.de/login], um der Convention zu folgen oder deine Teilnahme anzukündigen.
 Weitere Conventions
-Deutschland [https://www.we20.de/events/deutschland]Bayern [https://www.we20.de/events/bayern] Alle Termine ab 2027 [https://www.we20.de/events]
+Conventions von A bis Z [https://www.we20.de/events/a-z] Deutschland [https://www.we20.de/events/deutschland]Bayern [https://www.we20.de/events/bayern] Alle Termine ab 2027 [https://www.we20.de/events]
 Spielrunden auf WE20
 Bisher hat hier niemand eine Runde für diese Convention veröffentlicht. Schau auch ins Programm der Veranstalter.
 So bietest du eine Runde an [https://www.we20.de/pen-and-paper-spielleiten] Alle Spielrunden finden [https://www.we20.de/gruppe-finden]

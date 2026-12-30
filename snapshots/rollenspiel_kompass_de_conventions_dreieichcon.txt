@@ -1,42 +1,56 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/dreieichcon/
-ABGERUFEN: 2026-12-29T12:20:44.771Z
+ABGERUFEN: 2026-12-30T11:47:00.305Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/dreieichcon/#content]
-[https://rollenspiel-kompass.de/]
-Regelwerke Entdecken Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage [https://rollenspiel-kompass.de/verlage]
 Conventions [https://rollenspiel-kompass.de/conventions]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Entdecken Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Entdecken Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
+Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Discord Server [https://rollenspiel-kompass.de/discord-server/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Suchen
-[https://rollenspiel-kompass.de/]
-✕
-Regelwerke Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]Glossar [https://rollenspiel-kompass.de/glossar] Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]Terminfinder [https://rollenspiel-kompass.de/terminfinder/]Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Wir [https://rollenspiel-kompass.de/ueber-uns/]Updates [https://rollenspiel-kompass.de/updates/]Blog [https://rollenspiel-kompass.de/blog/]Mitglieder [https://rollenspiel-kompass.de/members/]Discord Server [https://rollenspiel-kompass.de/discord-server/]
-Anmelden [https://rollenspiel-kompass.de/login/]
-Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
-› Conventions [https://rollenspiel-kompass.de/conventions/]
-› Dreieichcon
+Conventions [https://rollenspiel-kompass.de/conventions/]
 Dreieichcon
-Eine große, jährlich stattfindende Rollenspiel-Convention im Rhein-Main-Gebiet mit Schwerpunkt Pen & Paper und breitem Rahmenprogramm.
-Von Janosch · Zuletzt aktualisiert am 16. November 2026 · 1 Min. Lesezeit
-Noch nicht bewertet · Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/dreieichcon/#bewertungen] Noch keine Beiträge · Mitbauen [https://rollenspiel-kompass.de/conventions/dreieichcon/#mitgebaut]
-Nächster Termin
-13
-Nov.
-13.–14. November 2027
-Sa–So · in 319 Tagen
-Bestätigt · Team vor Ort
-Ticket-Shop ↗ [https://pretix.eu/wiric-online/dreieichcon26/]
-Anreise [https://rollenspiel-kompass.de/conventions/dreieichcon/#anreise]
-Wir sind dabei
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
+Dreieichcon
+Bestätigter Termin
+13.–14. November 2027 13.–14. November 2027
+Sa–So · in 318 Tagen
+Bürgerhaus Dreieich Sprendlingen, Dreieich · Alle Conventions in Hessen [https://rollenspiel-kompass.de/conventions/bundesland/hessen/]
+Ticket-Shop (externe Seite, neuer Tab) [https://pretix.eu/wiric-online/dreieichcon26/]Anreise [https://rollenspiel-kompass.de/conventions/dreieichcon/#anreise]
+Merken
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dreieichcon&dates=20271113T090000Z/20271114T170000Z&details=Deutschlands%20gr%C3%B6%C3%9Fte%20Pen-%26-Paper-Rollenspiel-Convention%20im%20deutschsprachigen%20Raum%2C%20ehrenamtlich%20organisiert%20und%20seit%201995%20in%20Dreieich%20bei%20Frankfurt%20verankert.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fdreieichcon%2F&location=B%C3%BCrgerhaus%20Dreieich%20Sprendlingen%2C%20Fichtestra%C3%9Fe%2050%2C%2063303%20Dreieich%2C%20Dreieich]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=Dreieichcon&startdt=2027-11-13T09%3A00%3A00Z&enddt=2027-11-14T17%3A00%3A00Z&body=Deutschlands%20gr%C3%B6%C3%9Fte%20Pen-%26-Paper-Rollenspiel-Convention%20im%20deutschsprachigen%20Raum%2C%20ehrenamtlich%20organisiert%20und%20seit%201995%20in%20Dreieich%20bei%20Frankfurt%20verankert.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fdreieichcon%2F&location=B%C3%BCrgerhaus%20Dreieich%20Sprendlingen%2C%20Fichtestra%C3%9Fe%2050%2C%2063303%20Dreieich%2C%20Dreieich]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=Dreieichcon&st=20271113T090000Z&et=20271114T170000Z&desc=Deutschlands%20gr%C3%B6%C3%9Fte%20Pen-%26-Paper-Rollenspiel-Convention%20im%20deutschsprachigen%20Raum%2C%20ehrenamtlich%20organisiert%20und%20seit%201995%20in%20Dreieich%20bei%20Frankfurt%20verankert.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Fdreieichcon%2F&in_loc=B%C3%BCrgerhaus%20Dreieich%20Sprendlingen%2C%20Fichtestra%C3%9Fe%2050%2C%2063303%20Dreieich%2C%20Dreieich]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/dreieichcon/?rspk_convention_ics=30094]
+Deutschlands größte Pen-&-Paper-Rollenspiel-Convention im deutschsprachigen Raum, ehrenamtlich organisiert und seit 1995 in Dreieich bei Frankfurt verankert.
+Von Janosch
+Zuletzt aktualisiert am 16. November 2026
+1 Min. Lesezeit
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/dreieichcon/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/conventions/dreieichcon/#mitgebaut]
+Eintritt 13,33 €
+Größe 2000+
+Zielgruppe Einsteiger, Familien, Veteranen, Kinderfreundlich, Wettbewerbsorientiert, Aussteller-Freundlich
 Das Rollenspiel-Kompass-Team ist An allen Tagen vor Ort.
-Findet uns auf Instagram [https://www.instagram.com/rollenspiel.kompass/]
 Einordnung [https://rollenspiel-kompass.de/conventions/dreieichcon/#einordnung]
 Gut zu wissen [https://rollenspiel-kompass.de/conventions/dreieichcon/#gut-zu-wissen]
 Programm [https://rollenspiel-kompass.de/conventions/dreieichcon/#programm]
@@ -45,17 +59,28 @@ Historie [https://rollenspiel-kompass.de/conventions/dreieichcon/#historie]
 Passend dazu [https://rollenspiel-kompass.de/conventions/dreieichcon/#passend-dazu]
 Bewertungen [https://rollenspiel-kompass.de/conventions/dreieichcon/#bewertungen]
 Einordnung
+Eine große, jährlich stattfindende Rollenspiel-Convention im Rhein-Main-Gebiet mit Schwerpunkt Pen & Paper und breitem Rahmenprogramm.
 Die DreieichCon ist im deutschsprachigen Raum ein zentraler Treffpunkt für Pen-&-Paper-Runden, Verlage, Autor*innen, Künstler*innen und Vereine. Entsprechend stehen Spielrunden und das direkte Ausprobieren neuer Systeme klar im Vordergrund, gleichzeitig ergänzt durch Panels, Workshops und Lesungen.
 Organisatorisch wirkt die Con wie eine Mischung aus großem Community-Event und klassischer Messe: Tickets sind limitiert, der Andrang auf Spielrunden ist hoch, und ein Teil des Erlebnisses entsteht durch das „Stöbern“ im Aussteller- und Künstler*innenbereich.
+Auf einen Blick
+Typ / Fokus Gemischt
+Rhythmus Jährlich im November, Samstag und Sonntag
+Orga gemischt
+Webseite (externe Seite, neuer Tab) [https://dreieichcon.de/]
+Discord (externe Seite, neuer Tab) [https://discord.gg/xJVEeRgqJp]
+Instagram (externe Seite, neuer Tab) [https://www.instagram.com/dreieichcon/]
+Facebook (externe Seite, neuer Tab) [https://www.facebook.com/dreieichcon/]
+E-Mail [mailto:webmaster@buergerverein-buchschlag.de]
 Gut zu wissen
-Rundenanmeldung
-Spielrunden werden über Conservices eingetragen, Account erforderlich. Spielleitende erhalten freien Eintritt für das Wochenende.
-Zur Anmeldung ↗ [https://conservices.de/event/1aa9a5ca-aab3-41ec-8891-e09749992275]
-Eintritt
-13,33 €
-Übernachtung
-Hotel-Kontingent / Rabattcode · Kein Schlafplatz am Veranstaltungsort
-Übernachtung auf dem Con-Gelände nicht möglich. Sonderkonditionen bei drei Partnerhotels – Anfrage direkt beim Hotel mit Stichwort „DreieichCon“.
+Rundenanmeldung Spielrunden werden über Conservices eingetragen, Account erforderlich. Spielleitende erhalten freien Eintritt für das Wochenende. Zur Anmeldung [https://conservices.de/event/1aa9a5ca-aab3-41ec-8891-e09749992275]
+Übernachtung Hotel-Kontingent / Rabattcode · Kein Schlafplatz am Veranstaltungsort Übernachtung auf dem Con-Gelände nicht möglich. Sonderkonditionen bei drei Partnerhotels – Anfrage direkt beim Hotel mit Stichwort „DreieichCon“.
+Von euch mitgebaut
+Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
+Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
+Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
+Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
+Erfahrung teilen [https://rollenspiel-kompass.de/conventions/dreieichcon/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
 Programm
 Pen & Paper Runden
 Brettspiele
@@ -66,28 +91,38 @@ Artist Alley
 Turniere
 Cosplay
 Tabletop / Miniaturen
-Spielrunden-Organisation: gemischt
 Organisator: Jugendclub WIRIC im Bürgerverein Buchschlag e.V.
 Anreise & Karte
-ÖPNV: Mit der S-Bahn S3 oder S4 bis Bahnhof Dreieich-Buchschlag. Von dort weiter mit Buslinie 64 bis Haltestelle „Bürgerhaus“. Die Buslinie 64 fährt laut offizieller Info auch vom Flughafen sowie aus Dreieich-Offenthal zur genannten Haltestelle.
-Auto: Anfahrt wird auf der Seite über A5 / A3 / A661 / B46 / B3 beschrieben; vor Ort sind Parkplätze ausgeschildert.
-Parken: Öffentlicher Parkplatz August-Bebel-Straße 75, 63303 Dreieich (direkt hinter dem Bürgerhaus bzw. vor dem Hallenbad). Zusätzlich ein größerer, unbefestigter Sandparkplatz am Anglerteich: Seegewann 1, 63303 Dreieich; außerdem meist Parkmöglichkeiten in umliegenden Seitenstraßen.
 ÖPNV
 Mit der S-Bahn S3 oder S4 bis Bahnhof Dreieich-Buchschlag. Von dort weiter mit Buslinie 64 bis Haltestelle „Bürgerhaus“. Die Buslinie 64 fährt laut offizieller Info auch vom Flughafen sowie aus Dreieich-Offenthal zur genannten Haltestelle.
 Auto
 Anfahrt wird auf der Seite über A5 / A3 / A661 / B46 / B3 beschrieben; vor Ort sind Parkplätze ausgeschildert.
 Parken
 Öffentlicher Parkplatz August-Bebel-Straße 75, 63303 Dreieich (direkt hinter dem Bürgerhaus bzw. vor dem Hallenbad). Zusätzlich ein größerer, unbefestigter Sandparkplatz am Anglerteich: Seegewann 1, 63303 Dreieich; außerdem meist Parkmöglichkeiten in umliegenden Seitenstraßen.
+Fichtestraße 50, 63303 Dreieich
 Bürgerhaus Dreieich Sprendlingen, Dreieich
-In OpenStreetMap öffnen [https://www.openstreetmap.org/?mlat=50.023305&mlon=8.688081#map=14/50.023305/8.688081]
+Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
+Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=50.023305&mlon=8.688081#map=14/50.023305/8.688081]
+Impressionen
+[https://rollenspiel-kompass.de/wp-content/uploads/2025/11/DreiEichCon-Impression-1.webp]
+[https://rollenspiel-kompass.de/wp-content/uploads/2025/11/DreiEichCon-Impression-2.webp]
+[https://rollenspiel-kompass.de/wp-content/uploads/2025/11/DreiEichCon-Impression-3.webp]
+[https://rollenspiel-kompass.de/wp-content/uploads/2025/11/DreiEichCon-Impression-4.webp]
 Historie
 Seit 1995 (als reines Pen-&-Paper-Treffen gestartet; später um weitere Programmbereiche erweitert).
-2025
-15.–16.11.2025 · Bürgerhaus Sprendlingen, Dreieich
-2024
-16.–17.11.2024 · Bürgerhaus Sprendlingen, Dreieich
-Impressionen
+2025 15.–16.11.2025 · Bürgerhaus Sprendlingen, Dreieich
+2024 16.–17.11.2024 · Bürgerhaus Sprendlingen, Dreieich
 Passend dazu
+Weitere Conventions in Hessen
+20. Februar 2027 TempleCon of Darkness [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/] Gießen · Hessen
+13. März 2027 KinzigTALE [https://rollenspiel-kompass.de/conventions/kinzigtale/] Schlüchtern · Hessen
+9.–11. April 2027 Prinz Brin Konvent [https://rollenspiel-kompass.de/conventions/prinz-brin-konvent/] Staufenberg · Hessen
+8. Mai 2027 Marburg-Con [https://rollenspiel-kompass.de/conventions/marburg-con/] Weimar (Lahn) · Hessen
+Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
+9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
+15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
+6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
 Verlage vor Ort
 Green Gorilla [https://rollenspiel-kompass.de/verlage/green-gorilla/]
 Storypunks [https://rollenspiel-kompass.de/verlage/storypunks/]
@@ -121,130 +156,57 @@ Nephilion [https://rollenspiel-kompass.de/regelwerk/nephilion/]
 Fallout: Das Rollenspiel [https://rollenspiel-kompass.de/regelwerk/fallout-das-rollenspiel/]
 Midgard [https://rollenspiel-kompass.de/regelwerk/midgard/]
 RHON [https://rollenspiel-kompass.de/regelwerk/rhon/]
-Alle Regelwerke &rarr; [https://rollenspiel-kompass.de/regelwerke/]
+Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
 Bewertungen
+Was Leute sagen, die dort waren.
 Noch nicht bewertet
 Warst du schon bei Dreieichcon? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/dreieichcon/#rk2-bw-neu-30094]
 Dreieichcon bewerten
-Deine Würfel · halbe Würfel per Tipp auf die linke Hälfte
-Organisation
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Programmangebot
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Atmosphäre
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Location & Erreichbarkeit
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Preis-Leistung
-1,0 Würfel
-1,5 Würfel
-2,0 Würfel
-2,5 Würfel
-3,0 Würfel
-3,5 Würfel
-4,0 Würfel
-4,5 Würfel
-5,0 Würfel
-–
-Gesamtwertung (Durchschnitt): – · noch 5 Kategorien offen
+Linke Hälfte eines Würfels gibt einen halben.
+Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
 Was sollten andere Runden wissen?
 Name (wird angezeigt)
 E-Mail (nicht öffentlich)
 Wir prüfen jede Bewertung vor der Freigabe. Datenschutz [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Abbrechen
-Bewertung senden
-Diese Convention bewerten
-Auf einen Blick Bestätigt
-Team vor Ort
-Ja · An allen Tagen
-Nächster Termin
-13.–14.11.2027
-Typ / Fokus
-Gemischt
-Größe
-2000+
-Zielgruppe
-Einsteiger · Familien · Veteranen · Kinderfreundlich · Wettbewerbsorientiert · Aussteller-Freundlich
-Häufigkeit
-Jährlich
-Rhythmus
-Jährlich im November, Samstag und Sonntag
-Ort
-Dreieich, Hessen
-Eintritt
-13,33 €
-Orga
-gemischt
-Übernachtung
-Hotel · Keine
-Aktualisiert
-16.11.2026
-Ticket-Shop [https://pretix.eu/wiric-online/dreieichcon26/]
-Webseite ↗ [https://dreieichcon.de/]
-Discord ↗ [https://discord.gg/xJVEeRgqJp]
-Instagram ↗ [https://www.instagram.com/dreieichcon/]
-Facebook ↗ [https://www.facebook.com/dreieichcon/]
-E-Mail [mailto:webmaster@buergerverein-buchschlag.de]
-Noch keine Beiträge · als Erste:r mitbauen → [https://rollenspiel-kompass.de/mitmachen/]
-Von euch mitgebaut
-Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
-Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
-Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
-Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
-Erfahrung teilen [https://rollenspiel-kompass.de/conventions/dreieichcon/#bewertungen]
-Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
+Abbrechen Bewertung senden
 Orientierung statt Hype – das Pen-&-Paper-Wiki für den deutschsprachigen Raum.
-[https://www.instagram.com/rollenspiel.kompass/]
-Datenbank
-Regelwerke [https://rollenspiel-kompass.de/regelwerke]
+Instagram [https://www.instagram.com/rollenspiel.kompass/]
+Entdecken
+Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage [https://rollenspiel-kompass.de/verlage/]
-Glossar [https://rollenspiel-kompass.de/glossar]
-Community
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Discord [https://rollenspiel-kompass.de/discord-server/]
+Glossar [https://rollenspiel-kompass.de/glossar/]
+Tools
+Regelwerk-Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
+Community
+Wir [https://rollenspiel-kompass.de/ueber-uns/]
+Updates [https://rollenspiel-kompass.de/updates/]
 Blog [https://rollenspiel-kompass.de/blog/]
+Mitglieder [https://rollenspiel-kompass.de/members/]
+Anmelden [https://rollenspiel-kompass.de/login/]
+Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Rechtliches
 Cookie-Richtlinie (EU) [https://rollenspiel-kompass.de/cookie-richtlinie-eu/]
-Datenschutzerklärung (EU) [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Impressum [https://rollenspiel-kompass.de/impressum/]
-Mitmachen [https://rollenspiel-kompass.de/mitmachen/]
+Newsletter
+Kompass-Newsletter
+Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
+Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
+Newsletter abonnieren
+Eintragen
+© 2026 Rollenspiel Kompass
+Impressum [https://rollenspiel-kompass.de/impressum/]
+Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/dreieichcon/#]
 Newsletter
 Kompass-Newsletter

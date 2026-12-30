@@ -1,5 +1,5 @@
 QUELLE: https://www.we20.de/events/bremer-spiele-tage-2027-249
-ABGERUFEN: 2026-12-29T12:23:47.556Z
+ABGERUFEN: 2026-12-30T11:50:01.128Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Zum Inhalt springen [https://www.we20.de/events/bremer-spiele-tage#we20-main-content] [https://www.we20.de/] i Hilfe Melden
@@ -40,7 +40,8 @@ Conventions [https://www.we20.de/events]
 16. Bremer Spiele-Tage 2027
 13.–14. März 2027 · Bremen
 Beginn am 13.03. um 10:00 Uhr, Ende am 14.03. um 18:00 Uhr
-Pen & Paper Vor Ort
+Eintrag aktualisiert am 29.12.2026
+Brettspiele Pen & Paper Vor Ort
 Veranstaltet von Bremer Volkshochschule und Bremer Spiele-Tage e.V. (i.G.)
 Adresse
 Congress Centrum Bremen
@@ -54,7 +55,7 @@ Dein Besuch
 Auf WE20
 Einloggen [https://www.we20.de/login], um der Convention zu folgen oder deine Teilnahme anzukündigen.
 Weitere Conventions
-Deutschland [https://www.we20.de/events/deutschland] Alle Termine ab 2027 [https://www.we20.de/events]
+Conventions von A bis Z [https://www.we20.de/events/a-z] Deutschland [https://www.we20.de/events/deutschland] Alle Termine ab 2027 [https://www.we20.de/events]
 Spielrunden auf WE20
 Bisher hat hier niemand eine Runde für diese Convention veröffentlicht. Schau auch ins Programm der Veranstalter.
 So bietest du eine Runde an [https://www.we20.de/pen-and-paper-spielleiten] Alle Spielrunden finden [https://www.we20.de/gruppe-finden]
