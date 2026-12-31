@@ -863,7 +863,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-27"
+    "checked_at": "2026-12-31"
   },
   {
     "slug": "niederrheincon-2027",
@@ -930,7 +930,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-28"
+    "checked_at": "2026-12-31"
   },
   {
     "slug": "sommercon-osnabrueck-2027",
@@ -1180,7 +1180,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-26"
+    "checked_at": "2026-12-31"
   },
   {
     "slug": "sirowe-2027",
@@ -1341,7 +1341,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-27"
+    "checked_at": "2026-12-31"
   },
   {
     "slug": "reu-con-2027",
@@ -1363,7 +1363,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-27"
+    "checked_at": "2026-12-31"
   },
   {
     "slug": "auryn-2027",
@@ -1700,7 +1700,7 @@
     "lodging": null,
     "deadlines": [],
     "status": "angekündigt",
-    "checked_at": "2026-12-29",
+    "checked_at": "2026-12-31",
     "slug": "pelmke-rollenspielabend-naechster",
     "name": "Der Rollenspielabend (Pelmke)",
     "start_date": null,
