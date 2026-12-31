@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/wolpercon/
-ABGERUFEN: 2026-12-30T11:46:48.672Z
+ABGERUFEN: 2026-12-31T12:10:02.021Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/wolpercon/#content]
@@ -33,7 +33,7 @@ Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 WolperCon
 Bestätigter Termin
 4.–6. Juni 2027 4.–6. Juni 2027
-Fr–So · in 156 Tagen
+Fr–So · in 155 Tagen
 Jugendherberge Freusburg, Kirchen (Sieg) · Alle Conventions in Rheinland-Pfalz [https://rollenspiel-kompass.de/conventions/bundesland/rheinland-pfalz/]
 Webseite (externe Seite, neuer Tab) [https://keks.social/wolpercon/]Anreise [https://rollenspiel-kompass.de/conventions/wolpercon/#anreise]
 Merken
@@ -149,15 +149,6 @@ Eintragen
 Impressum [https://rollenspiel-kompass.de/impressum/]
 Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/wolpercon/#]
-Newsletter
-Kompass-Newsletter
-Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
-Deine E-Mail-Adresse
-Eintragen
-Website
-Du bekommst gleich eine Mail mit Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv. Schau notfalls im Spamordner nach.
-Kein Spam. Abmelden geht jederzeit mit einem Klick. Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Fast geschafft: Bestätigung nötig
 [javascript:void(0);]
 Einwilligung verwalten
 Um dir ein optimales Erlebnis zu bieten, verwenden wir Technologien wie Cookies, um Geräteinformationen zu speichern und/oder darauf zuzugreifen. Wenn du diesen Technologien zustimmst, können wir Daten wie das Surfverhalten oder eindeutige IDs auf dieser Website verarbeiten. Wenn du deine Einwilligung nicht erteilst oder zurückziehst, können bestimmte Merkmale und Funktionen beeinträchtigt werden.

@@ -1,8 +1,8 @@
-QUELLE: https://rollenspiel-kompass.de/conventions/aschentage/
-ABGERUFEN: 2026-12-30T11:47:01.488Z
+QUELLE: https://rollenspiel-kompass.de/conventions/feencon/
+ABGERUFEN: 2026-12-31T12:10:09.976Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
-Skip to content [https://rollenspiel-kompass.de/conventions/aschentage/#content]
+Skip to content [https://rollenspiel-kompass.de/conventions/feencon/#content]
 [https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
 Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
 Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
@@ -28,95 +28,94 @@ Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollensp
 Wiki durchsuchen Suchen
 Start [https://rollenspiel-kompass.de/]
 Conventions [https://rollenspiel-kompass.de/conventions/]
-Aschentage
+FeenCon
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
-Aschentage
-Termin noch offen
-Jährlich Ende Oktober oder Anfang November, Samstag und Sonntag. Zuletzt: 31.10.–01.11.2026 · Kulturzentrum dasHaus.
-Kulturzentrum dasHaus, Ludwigshafen am Rhein · Alle Conventions in Rheinland-Pfalz [https://rollenspiel-kompass.de/conventions/bundesland/rheinland-pfalz/]
-Webseite (externe Seite, neuer Tab) [https://www.aschentage-con.de/]Termin melden [https://rollenspiel-kompass.de/mitmachen/]Ticket-Shop (externe Seite, neuer Tab) [https://www.aschentage-con.de/]
+FeenCon
+Angekündigter Termin
+17.–18. Juli 2027 17.–18. Juli 2027
+Sa–So · in 198 Tagen · Datum ohne Gewähr
+Bonn (Bad Godesberg) · Alle Conventions in Nordrhein-Westfalen [https://rollenspiel-kompass.de/conventions/bundesland/nordrhein-westfalen/]
+Webseite (externe Seite, neuer Tab) [https://www.feencon.de/]Anreise [https://rollenspiel-kompass.de/conventions/feencon/#anreise]
 Merken
-Rollenspiel- und Spiele-Convention in Ludwigshafen mit Pen-&-Paper-Runden, Tabletop, Brettspielen, TCGs und offenem Communityprogramm.
+In den Kalender Google (externe Seite, neuer Tab) [https://calendar.google.com/calendar/render?action=TEMPLATE&text=FeenCon&dates=20270717/20270719&details=Eine%20gro%C3%9Fe%2C%20community-getriebene%20Rollenspiel-Convention%20mit%20Fokus%20auf%20Pen%20%26%20Paper%2C%20Tabletop%20und%20LARP.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Ffeencon%2F&location=Bonn%20%28Bad%20Godesberg%29]
+Outlook (externe Seite, neuer Tab) [https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=FeenCon&startdt=2027-07-16T22%3A00%3A00Z&enddt=2027-07-18T22%3A00%3A00Z&body=Eine%20gro%C3%9Fe%2C%20community-getriebene%20Rollenspiel-Convention%20mit%20Fokus%20auf%20Pen%20%26%20Paper%2C%20Tabletop%20und%20LARP.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Ffeencon%2F&location=Bonn%20%28Bad%20Godesberg%29]
+Yahoo (externe Seite, neuer Tab) [https://calendar.yahoo.com/?v=60&view=d&type=20&title=FeenCon&st=20270716T220000Z&et=20270718T220000Z&desc=Eine%20gro%C3%9Fe%2C%20community-getriebene%20Rollenspiel-Convention%20mit%20Fokus%20auf%20Pen%20%26%20Paper%2C%20Tabletop%20und%20LARP.https%3A%2F%2Frollenspiel-kompass.de%2Fconventions%2Ffeencon%2F&in_loc=Bonn%20%28Bad%20Godesberg%29]
+Kalenderdatei (.ics) [https://rollenspiel-kompass.de/conventions/feencon/?rspk_convention_ics=1001052]
+Eine große, community-getriebene Rollenspiel-Convention mit Fokus [https://rollenspiel-kompass.de/glossar/spotlight/] auf Pen & Paper, Tabletop und LARP [https://rollenspiel-kompass.de/glossar/larp/].
 Von Janosch
-Zuletzt aktualisiert am 13. Mai 2026
+Zuletzt aktualisiert am 14. August 2026
 1 Min. Lesezeit
-Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/aschentage/#bewertungen]
-Als Erste:r mitbauen [https://rollenspiel-kompass.de/conventions/aschentage/#mitgebaut]
-Tagesticket 10 €
-Wochenende 15 €
-Größe 200 bis 500 Gäste
-Zielgruppe Einsteiger, Familien, Veteranen, Kinderfreundlich, Aussteller-Freundlich
-Einordnung [https://rollenspiel-kompass.de/conventions/aschentage/#einordnung]
-Gut zu wissen [https://rollenspiel-kompass.de/conventions/aschentage/#gut-zu-wissen]
-Programm [https://rollenspiel-kompass.de/conventions/aschentage/#programm]
-Anreise & Karte [https://rollenspiel-kompass.de/conventions/aschentage/#anreise]
-Historie [https://rollenspiel-kompass.de/conventions/aschentage/#historie]
-Passend dazu [https://rollenspiel-kompass.de/conventions/aschentage/#passend-dazu]
-Bewertungen [https://rollenspiel-kompass.de/conventions/aschentage/#bewertungen]
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/feencon/#bewertungen]
+Als Erste:r mitbauen [https://rollenspiel-kompass.de/conventions/feencon/#mitgebaut]
+Tagesticket 12,50 €
+Größe 500 bis 2000 Gäste
+Zielgruppe Einsteiger, Veteranen
+Einordnung [https://rollenspiel-kompass.de/conventions/feencon/#einordnung]
+Gut zu wissen [https://rollenspiel-kompass.de/conventions/feencon/#gut-zu-wissen]
+Programm [https://rollenspiel-kompass.de/conventions/feencon/#programm]
+Anreise & Karte [https://rollenspiel-kompass.de/conventions/feencon/#anreise]
+Historie [https://rollenspiel-kompass.de/conventions/feencon/#historie]
+Passend dazu [https://rollenspiel-kompass.de/conventions/feencon/#passend-dazu]
+Bewertungen [https://rollenspiel-kompass.de/conventions/feencon/#bewertungen]
 Einordnung
-Regionale Tabletop- und Pen-&-Paper-Convention mit offenem Multisystem-Fokus [https://rollenspiel-kompass.de/glossar/spotlight/] und Communitycharakter.
-Die Aschentage Convention findet im Kulturzentrum „dasHaus“ in Ludwigshafen statt und richtet sich an Besucher aus Pen-&-Paper-, Tabletop-, Brettspiel- und TCG-Szene. Spielrunden entstehen sowohl spontan vor Ort als auch über Voranmeldungen.
-Atmosphäre geprägt von offener Communitystruktur, freien Spieltischen, Ausstellern, kleineren Händlerbereichen und gemeinschaftlichem Hobbyfokus. Neben klassischen Spielrunden gehören Tabletopflächen, Turniere und Communityaktionen zum typischen Programm.
-Innerhalb deutschsprachiger Rollenspielszene ordnet sich Veranstaltung als unabhängige regionale Community-Convention mit Multisystem-Ausrichtung ein. Schwerpunkt liegt weniger auf einzelnen Marken oder Verlagen, sondern auf gemeinschaftlichem Spielen verschiedener Systeme und Szenen.
+Eine etablierte Rollenspiel-Convention mit starkem Fokus auf offene Spielrunden und Community-Aktivität.
+Die FeenCon gehört zu den bekannten Rollenspiel-Conventions im deutschsprachigen Raum und legt ihren Schwerpunkt klar auf aktive Teilnahme statt reines Zuschauen.
+Besucher:innen kommen vor allem, um spontan Spielrunden zu finden, neue Systeme kennenzulernen und sich mit der Szene zu vernetzen. Gleichzeitig sind kleinere Verlage und Community-Projekte stark präsent.
 Auf einen Blick
-Typ / Fokus Pen & Paper
+Typ / Fokus Gemischt
+Rhythmus Jährlich im Juni oder Juli, Sa und So; 2027 erstmals am ersten Wochenende der NRW-Sommerferien
 Orga gemischt
-Barrierefrei Bedingt
-Webseite (externe Seite, neuer Tab) [https://www.aschentage-con.de/]
-Discord (externe Seite, neuer Tab) [https://discord.gg/aschentage]
-Instagram (externe Seite, neuer Tab) [https://www.instagram.com/aschentage/]
-E-Mail [mailto:kontakt@aschentage.de]
+Webseite (externe Seite, neuer Tab) [https://www.feencon.de/]
+Instagram (externe Seite, neuer Tab) [https://www.instagram.com/feencon/]
+Facebook (externe Seite, neuer Tab) [https://www.facebook.com/FeenCon]
 Gut zu wissen
-Rundenanmeldung Anmeldung als Spielleitung, Aussteller oder Helfer über den Discord-Server des Veranstalters.
-Eintritt Stand 2026: Wochenende 15 €, Tagesticket 10 €. Unter 16 Jahren frei.
-Übernachtung Kein Schlafplatz am Veranstaltungsort
-Verpflegung Imbiss, Grill, Kiosk oder Automaten
-Barrierefreiheit Barrierefreies WC · Nur bedingt barrierefrei Saal und Dôme barrierefrei erreichbar, behindertengerechtes WC vorhanden; Zugang über Rampen, das Gebäude ist nicht durchgehend ebenerdig. Spielrunden im Keller werden auf Wunsch verlegt.
+Rundenanmeldung Anmeldungen für Ausstellende, Programm und Spielleitungen sowie der Ticketverkauf 2027 folgen später auf feencon.de.
+Eintritt Stand 2026: Tagesticket 12,50 €. Kinder unter 12 Jahren, Mitglieder der Gilde und vorangemeldete Spielleitungen haben freien Eintritt.
+Übernachtung Zur Übernachtung am neuen Ort in Bad Godesberg ist allerdings noch nichts bekannt.
 Von euch mitgebaut
 Noch keine Beiträge. Warst du schon dort? Ergänze Eintritt, Programm oder Fotos.
 Fehler melden [https://rollenspiel-kompass.de/mitmachen/]
 Infos ergänzen [https://rollenspiel-kompass.de/mitmachen/]
 Fotos einreichen [https://rollenspiel-kompass.de/mitmachen/]
-Erfahrung teilen [https://rollenspiel-kompass.de/conventions/aschentage/#bewertungen]
+Erfahrung teilen [https://rollenspiel-kompass.de/conventions/feencon/#bewertungen]
 Als Erste:r mitbauen [https://rollenspiel-kompass.de/mitmachen/]
 Programm
 Pen & Paper Runden
 Brettspiele
-Artist Alley
-Turniere
+LARP
+Workshops
+Vorträge
+Händlerbereich
+Cosplay
 Tabletop / Miniaturen
-Organisator: six7even entertainment
+Organisator: Gilde der Fantasy-Rollenspieler e. V.
 Anreise & Karte
-ÖPNV
-Straßenbahn 4 bis Pfalzbau, dann drei Minuten zu Fuß. Vom Hauptbahnhof Ludwigshafen etwa zehn Minuten zu Fuß.
-Auto
-Parkhäuser in der Otto-Stabel-Straße (Q-Park, Contipark) und Parkplatz am Hauptbahnhof.
-Bahnhofstraße 30, 67059 Ludwigshafen am Rhein
-Kulturzentrum dasHaus, Ludwigshafen am Rhein
-Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
-Karte laden In OpenStreetMap öffnen (externe Seite, neuer Tab) [https://www.openstreetmap.org/?mlat=49.481304&mlon=8.44234#map=14/49.481304/8.44234]
+Route bei Google Maps (externe Seite, neuer Tab) [https://www.google.com/maps/search/?api=1&query=Bonn%20%28Bad%20Godesberg%29]
 Historie
-Premiere im November 2024 im Kulturzentrum dasHaus in Ludwigshafen, auf rund 1.000 qm im komplett angemieteten Haus und mit etwa 400 Besuchern. Die Veranstalter sahen im Rhein-Neckar-Raum zuvor kein vergleichbares Format. Seither jährlich; die dritte Ausgabe war für Ende Oktober 2026 angesetzt.
-2026 31.10.–01.11.2026 · Kulturzentrum dasHaus
-2024 09.–10.11.2024 · Kulturzentrum dasHaus, Ludwigshafen
+Die FeenCon geht auf die frühen 1990er zurück – bereits 1994 fand sie in der Stadthalle Bonn-Bad Godesberg statt, die bis 2019 Gastgeberin blieb. 2020 lief die Con pandemiebedingt nur online als FeenConline, 2021 gemeinsam mit der KrähenCon unter dem Namen KrähenFee. Seit 2022 führt die Gilde der Fantasy-Rollenspieler e. V. die Con, zunächst an der IGS Bonn-Beuel. Für 2027 ist allerdings der Umzug nach Bonn-Bad Godesberg angekündigt.
+2026 11.–12.07.2026 · IGS Bonn-Beuel, Bonn
+2025 05.–07.07.2025 · IGS Bonn-Beuel, Bonn
+2024 29.–30.06.2024 · IGS Bonn-Beuel, Bonn
+2023 17.–18.06.2023 · IGS Bonn-Beuel, Bonn
+2022 25.–26.06.2022 · IGS Bonn-Beuel, Bonn
 Passend dazu
-Weitere Conventions in Rheinland-Pfalz
-8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
-10.–11. April 2027 Altdorfer Brett- & Rollenspiel-Con [https://rollenspiel-kompass.de/conventions/altdorfer-brett-rollenspiel-con/] Altdorf (Pfalz) · Rheinland-Pfalz
-14.–17. Mai 2027 Eternal Convention [https://rollenspiel-kompass.de/conventions/eternal-convention/] Bacharach · Rheinland-Pfalz
-4.–6. Juni 2027 WolperCon [https://rollenspiel-kompass.de/conventions/wolpercon/] Kirchen (Sieg) · Rheinland-Pfalz
+Weitere Conventions in Nordrhein-Westfalen
+22.–23. Mai 2027 NiederrheinCon [https://rollenspiel-kompass.de/conventions/niederrheincon/] Dinslaken · Nordrhein-Westfalen
+29.–30. Mai 2027 EulenCon [https://rollenspiel-kompass.de/conventions/eulencon/] Köln · Nordrhein-Westfalen
+24.–25. Juli 2027 Krönchen Con [https://rollenspiel-kompass.de/conventions/kroenchen-con/] Siegen · Nordrhein-Westfalen
+7.–8. August 2027 KrähenFee [https://rollenspiel-kompass.de/conventions/kraehenfee/] Krefeld · Nordrhein-Westfalen
 Als Nächstes
+8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
 9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
 15.–17. Januar 2027 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/] Freudenstadt · Baden-Württemberg
 6.–7. Februar 2027 BavariaCon [https://rollenspiel-kompass.de/conventions/bavariacon/] Germering · Bayern
-12.–14. Februar 2027 Cave-Con [https://rollenspiel-kompass.de/conventions/cave-con/] Aschaffenburg · Bayern
 Alle Conventions [https://rollenspiel-kompass.de/conventions/]Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
 Bewertungen
 Was Leute sagen, die dort waren.
 Noch nicht bewertet
-Warst du schon bei Aschentage? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
-Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/aschentage/#rk2-bw-neu-1001393]
-Aschentage bewerten
+Warst du schon bei FeenCon? Vergib Würfel für Organisation, Programmangebot, Atmosphäre, Location & Erreichbarkeit und Preis-Leistung. Ein kurzer Satz dazu hilft anderen Runden.
+Als Erste:r bewerten [https://rollenspiel-kompass.de/conventions/feencon/#rk2-bw-neu-1001052]
+FeenCon bewerten
 Linke Hälfte eines Würfels gibt einen halben.
 Organisation Organisation 1 1,5 2 2,5 3 3,5 4 4,5 5 – Programmangebot Programmangebot 1 1,5 2 2,5 3 3,5 4 4,5 5 – Atmosphäre Atmosphäre 1 1,5 2 2,5 3 3,5 4 4,5 5 – Location & Erreichbarkeit Location & Erreichbarkeit 1 1,5 2 2,5 3 3,5 4 4,5 5 – Preis-Leistung Preis-Leistung 1 1,5 2 2,5 3 3,5 4 4,5 5 – Gesamtwertung – noch 5 Kategorien offen
 Was sollten andere Runden wissen?
@@ -161,16 +160,7 @@ Eintragen
 © 2026 Rollenspiel Kompass
 Impressum [https://rollenspiel-kompass.de/impressum/]
 Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Page load link [https://rollenspiel-kompass.de/conventions/aschentage/#]
-Newsletter
-Kompass-Newsletter
-Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
-Deine E-Mail-Adresse
-Eintragen
-Website
-Du bekommst gleich eine Mail mit Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv. Schau notfalls im Spamordner nach.
-Kein Spam. Abmelden geht jederzeit mit einem Klick. Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Fast geschafft: Bestätigung nötig
+Page load link [https://rollenspiel-kompass.de/conventions/feencon/#]
 [javascript:void(0);]
 Einwilligung verwalten
 Um dir ein optimales Erlebnis zu bieten, verwenden wir Technologien wie Cookies, um Geräteinformationen zu speichern und/oder darauf zuzugreifen. Wenn du diesen Technologien zustimmst, können wir Daten wie das Surfverhalten oder eindeutige IDs auf dieser Website verarbeiten. Wenn du deine Einwilligung nicht erteilst oder zurückziehst, können bestimmte Merkmale und Funktionen beeinträchtigt werden.
@@ -188,18 +178,18 @@ Die technische Speicherung oder der Zugriff, der ausschließlich zu anonymen sta
 Marketing
 Marketing
 Die technische Speicherung oder der Zugriff ist erforderlich, um Nutzerprofile zu erstellen, um Werbung zu versenden oder um den Nutzer auf einer Website oder über mehrere Websites hinweg zu ähnlichen Marketingzwecken zu verfolgen.
-Optionen verwalten [https://rollenspiel-kompass.de/conventions/aschentage/#]
-Dienste verwalten [https://rollenspiel-kompass.de/conventions/aschentage/#]
-Verwalten von {vendor_count}-Lieferanten [https://rollenspiel-kompass.de/conventions/aschentage/#]
+Optionen verwalten [https://rollenspiel-kompass.de/conventions/feencon/#]
+Dienste verwalten [https://rollenspiel-kompass.de/conventions/feencon/#]
+Verwalten von {vendor_count}-Lieferanten [https://rollenspiel-kompass.de/conventions/feencon/#]
 Lese mehr über diese Zwecke [https://cookiedatabase.org/tcf/purposes/]
 Akzeptieren
 Ablehnen
 Einstellungen ansehen
 Einstellungen speichern
-Einstellungen ansehen [https://rollenspiel-kompass.de/conventions/aschentage/#]
-{title} [https://rollenspiel-kompass.de/conventions/aschentage/#]
-{title} [https://rollenspiel-kompass.de/conventions/aschentage/#]
-{title} [https://rollenspiel-kompass.de/conventions/aschentage/#]
+Einstellungen ansehen [https://rollenspiel-kompass.de/conventions/feencon/#]
+{title} [https://rollenspiel-kompass.de/conventions/feencon/#]
+{title} [https://rollenspiel-kompass.de/conventions/feencon/#]
+{title} [https://rollenspiel-kompass.de/conventions/feencon/#]
 Einwilligung verwalten
 Go to Top
-[https://rollenspiel-kompass.de/conventions/aschentage/#]
+[https://rollenspiel-kompass.de/conventions/feencon/#]

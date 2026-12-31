@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/
-ABGERUFEN: 2026-12-30T11:46:15.606Z
+ABGERUFEN: 2026-12-31T12:09:17.394Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/#content]
@@ -30,18 +30,18 @@ Start [https://rollenspiel-kompass.de/]
 Conventions
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Pen-&-Paper-Conventions 2027
-Alle Rollenspiel-Conventions im deutschsprachigen Raum mit Termin, Ort, Größe und Fokus. 48 sind in 8 Bundesländern gelistet, 38 davon mit Termin.
+Alle Rollenspiel-Conventions im deutschsprachigen Raum mit Termin, Ort, Größe und Fokus. 49 sind in 8 Bundesländern gelistet, 40 davon mit Termin.
 8.–10. Januar 2027 8.–10. Januar 2027
 Als Nächstes: Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/]
 Hackenheim · Rheinland-Pfalz
 Tabletop- und Wargaming-Convention im Bonnheimer Hof in Hackenheim bei Bad Kreuznach, mit Präsentationstischen, Workshops und Händlern.
 Jan. Januar 2027: 3 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-01]
 Feb. Februar 2027: 4 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-02]
-März März 2027: 4 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-03]
+März März 2027: 5 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-03]
 Apr. April 2027: 10 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-04]
 Mai Mai 2027: 6 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-05]
 Juni Juni 2027: 4 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-06]
-Juli Juli 2027: 2 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-07]
+Juli Juli 2027: 3 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-07]
 Aug. August 2027: 3 Conventions [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-08]
 Sept. September 2027: 0 Conventions
 Okt. Oktober 2027: 1 Convention [https://rollenspiel-kompass.de/conventions/#rk2-cona-2-2027-10]
@@ -55,7 +55,7 @@ Sortieren Datum: früh bis spät Datum: spät bis früh
 Nur Conventions, bei denen das Rollenspiel-Kompass-Team vor Ort ist Größe (Gäste) Alle unter 200 200 bis 500 500 bis 2000 2000+
 Fokus Alle Pen & Paper Runden Brettspiele LARP Workshops Vorträge Händlerbereich Artist Alley Turniere Bring & Buy Cosplay Tabletop / Miniaturen
 Anzeigen
-48 Conventions · 38 mit Termin
+49 Conventions · 40 mit Termin
 Liste Liste und Karte
 Karte mit 48 Conventions
 Die Karte lädt erst nach deinem Klick oder deiner Zustimmung zu Karten, dabei werden Daten an OpenStreetMap übertragen.
@@ -75,7 +75,6 @@ Kleine, community-getriebene Pen-&-Paper-Convention mit Fokus auf Spielrunden un
 Von euch mitgebaut: WWC Orga
 15.–17. 15.–17. Januar 2027 Fr–So
 F.R.O.S.T. – Freudenstädter Rollenspieltreffen [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/]
-Angekündigt
 Freudenstadt · Baden-Württemberg
 Der F.R.O.S.T. ist das Rollenspieltreffen der Runde der Ringgeister in der Turn- und Festhalle Freudenstadt.
 unter 200 Gäste · Pen & Paper, Brettspiele, Tabletop, Turniere
@@ -106,7 +105,7 @@ Hamburg
 Rollenspiel-Convention des SDNV e.V. im Kulturhaus Eidelstedt, von Freitagabend bis Sonntagabend mit Pen-&-Paper-Runden im Mittelpunkt.
 unter 200 Gäste · Pen & Paper, Händler
 März 2027
-4 Conventions
+5 Conventions
 6.–7. 6.–7. März 2027 Sa–So
 LinzSpielt! [https://rollenspiel-kompass.de/conventions/linzspielt/]
 Linz
@@ -121,6 +120,12 @@ KinzigTALE ist ein kostenloser Rollenspieltag der Würfelinitiative in der Stadt
 unter 200 Gäste · Pen & Paper
 Von euch mitgebaut: Verdammnis
 KI
+19.–21. 19.–21. März 2027 Fr–So
+Namenlose Tage [https://rollenspiel-kompass.de/conventions/namenlose-tage/]
+Syke · Niedersachsen
+Spiele-Wochenende in der Realschule Syke bei Bremen: 48 Stunden am Stück mit selbst organisierten Pen-&-Paper-Runden, Brettspielen, Tabletop und TCGs.
+500 bis 2000 Gäste · Pen & Paper, Brettspiele, Händler, Turniere, Tabletop
+Von euch mitgebaut: Jonas
 19.–21. 19.–21. März 2027 Fr–So
 V-Con [https://rollenspiel-kompass.de/conventions/v-con/]
 Angekündigt
@@ -264,7 +269,13 @@ Leipzig · Sachsen
 Die LindenCon in Leipzig zählt zu den etablierten Pen-&-Paper-Conventions Mitteldeutschlands und verbindet Rollenspiel mit weiteren Brettspielhobbys.
 unter 200 Gäste · Pen & Paper, Brettspiele, Workshops, Bring & Buy, Tabletop
 Juli 2027
-2 Conventions
+3 Conventions
+17.–18. 17.–18. Juli 2027 Sa–So
+FeenCon [https://rollenspiel-kompass.de/conventions/feencon/]
+Angekündigt
+Bonn (Bad Godesberg) · Nordrhein-Westfalen
+Eine große, community-getriebene Rollenspiel-Convention mit Fokus auf Pen & Paper, Tabletop und LARP.
+500 bis 2000 Gäste · Pen & Paper, Brettspiele, LARP, Workshops, Vorträge, Händler, Cosplay, Tabletop
 24.–25. 24.–25. Juli 2027 Sa–So
 Krönchen Con [https://rollenspiel-kompass.de/conventions/kroenchen-con/]
 Siegen · Nordrhein-Westfalen
@@ -312,13 +323,11 @@ Deutschlands größte Pen-&-Paper-Rollenspiel-Convention im deutschsprachigen Ra
 2000+ Gäste · Pen & Paper, Brettspiele, Workshops, Vorträge, Händler, Artist Alley, Turniere, Cosplay, Tabletop
 Team vor Ort: An allen Tagen
 Termin folgt
-10 Conventions. Kennst du den nächsten Termin? Trag ihn ein [https://rollenspiel-kompass.de/mitmachen/] und hilf allen bei der Planung.
+9 Conventions. Kennst du den nächsten Termin? Trag ihn ein [https://rollenspiel-kompass.de/mitmachen/] und hilf allen bei der Planung.
 Aschentage [https://rollenspiel-kompass.de/conventions/aschentage/]
 Ludwigshafen am Rhein
 Council of Dragons [https://rollenspiel-kompass.de/conventions/council-of-dragons/]
 Göttingen
-FeenCon [https://rollenspiel-kompass.de/conventions/feencon/]
-Bonn (Beuel)
 HamsterCon [https://rollenspiel-kompass.de/conventions/hamstercon/]
 Mörfelden-Walldorf
 Kamin-CON [https://rollenspiel-kompass.de/conventions/kamin-con/]
@@ -383,15 +392,6 @@ Eintragen
 Impressum [https://rollenspiel-kompass.de/impressum/]
 Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/#]
-Newsletter
-Kompass-Newsletter
-Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
-Deine E-Mail-Adresse
-Eintragen
-Website
-Du bekommst gleich eine Mail mit Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv. Schau notfalls im Spamordner nach.
-Kein Spam. Abmelden geht jederzeit mit einem Klick. Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Fast geschafft: Bestätigung nötig
 [javascript:void(0);]
 Einwilligung verwalten
 Um dir ein optimales Erlebnis zu bieten, verwenden wir Technologien wie Cookies, um Geräteinformationen zu speichern und/oder darauf zuzugreifen. Wenn du diesen Technologien zustimmst, können wir Daten wie das Surfverhalten oder eindeutige IDs auf dieser Website verarbeiten. Wenn du deine Einwilligung nicht erteilst oder zurückziehst, können bestimmte Merkmale und Funktionen beeinträchtigt werden.

@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/wintercon-osnabrueck/
-ABGERUFEN: 2026-12-30T11:48:24.369Z
+ABGERUFEN: 2026-12-31T12:11:43.521Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/wintercon-osnabrueck/#content]
@@ -99,6 +99,7 @@ Wiederkehrende Winter-Ausgabe innerhalb der Rubicon-Con-Reihe; keine offizielle 
 2023 25.–26.11.2023 · Haus der Jugend Osnabrück, Osnabrück
 Passend dazu
 Weitere Conventions in Niedersachsen
+19.–21. März 2027 Namenlose Tage [https://rollenspiel-kompass.de/conventions/namenlose-tage/] Syke · Niedersachsen
 20.–21. März 2027 KeksCon Hannover [https://rollenspiel-kompass.de/conventions/kekscon-hannover/] Hannover · Niedersachsen
 Als Nächstes
 8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
@@ -164,15 +165,6 @@ Eintragen
 Impressum [https://rollenspiel-kompass.de/impressum/]
 Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/wintercon-osnabrueck/#]
-Newsletter
-Kompass-Newsletter
-Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
-Deine E-Mail-Adresse
-Eintragen
-Website
-Du bekommst gleich eine Mail mit Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv. Schau notfalls im Spamordner nach.
-Kein Spam. Abmelden geht jederzeit mit einem Klick. Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Fast geschafft: Bestätigung nötig
 [javascript:void(0);]
 Einwilligung verwalten
 Um dir ein optimales Erlebnis zu bieten, verwenden wir Technologien wie Cookies, um Geräteinformationen zu speichern und/oder darauf zuzugreifen. Wenn du diesen Technologien zustimmst, können wir Daten wie das Surfverhalten oder eindeutige IDs auf dieser Website verarbeiten. Wenn du deine Einwilligung nicht erteilst oder zurückziehst, können bestimmte Merkmale und Funktionen beeinträchtigt werden.

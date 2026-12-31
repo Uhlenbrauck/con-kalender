@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/kekscon-hannover/
-ABGERUFEN: 2026-12-30T11:46:28.801Z
+ABGERUFEN: 2026-12-31T12:09:34.103Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/kekscon-hannover/#content]
@@ -33,7 +33,7 @@ Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 KeksCon Hannover
 Bestätigter Termin
 20.–21. März 2027 20.–21. März 2027
-Sa–So · in 80 Tagen
+Sa–So · in 79 Tagen
 Kulturtreff Hainholz, Hannover · Alle Conventions in Niedersachsen [https://rollenspiel-kompass.de/conventions/bundesland/niedersachsen/]
 Webseite (externe Seite, neuer Tab) [https://keks-con.de/]Anreise [https://rollenspiel-kompass.de/conventions/kekscon-hannover/#anreise]
 Merken
@@ -93,6 +93,8 @@ Historie
 Als 9. KeksCon angekündigt für 2026 (laut Website-Text)
 2026 28.–29.03.2026 · Kulturtreff Hainholz, Hannover
 Passend dazu
+Weitere Conventions in Niedersachsen
+19.–21. März 2027 Namenlose Tage [https://rollenspiel-kompass.de/conventions/namenlose-tage/] Syke · Niedersachsen
 Als Nächstes
 8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
 9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
@@ -150,15 +152,6 @@ Eintragen
 Impressum [https://rollenspiel-kompass.de/impressum/]
 Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/kekscon-hannover/#]
-Newsletter
-Kompass-Newsletter
-Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
-Deine E-Mail-Adresse
-Eintragen
-Website
-Du bekommst gleich eine Mail mit Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv. Schau notfalls im Spamordner nach.
-Kein Spam. Abmelden geht jederzeit mit einem Klick. Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Fast geschafft: Bestätigung nötig
 [javascript:void(0);]
 Einwilligung verwalten
 Um dir ein optimales Erlebnis zu bieten, verwenden wir Technologien wie Cookies, um Geräteinformationen zu speichern und/oder darauf zuzugreifen. Wenn du diesen Technologien zustimmst, können wir Daten wie das Surfverhalten oder eindeutige IDs auf dieser Website verarbeiten. Wenn du deine Einwilligung nicht erteilst oder zurückziehst, können bestimmte Merkmale und Funktionen beeinträchtigt werden.

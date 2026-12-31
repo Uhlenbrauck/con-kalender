@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/eulencon/
-ABGERUFEN: 2026-12-30T11:46:47.486Z
+ABGERUFEN: 2026-12-31T12:10:00.901Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/eulencon/#content]
@@ -33,7 +33,7 @@ Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 EulenCon
 Bestätigter Termin
 29.–30. Mai 2027 29.–30. Mai 2027
-Sa–So · in 150 Tagen
+Sa–So · in 149 Tagen
 Bürger- und Kulturzentrum Engelshof, Köln · Alle Conventions in Nordrhein-Westfalen [https://rollenspiel-kompass.de/conventions/bundesland/nordrhein-westfalen/]
 Ticket-Shop (externe Seite, neuer Tab) [https://pretix.eu/Eulencon/Eulencon2027/]Anreise [https://rollenspiel-kompass.de/conventions/eulencon/#anreise]
 Merken
@@ -102,9 +102,9 @@ Hervorgegangen aus der HeinzCon des Uhrwerk Verlags und später in EulenCon umbe
 Passend dazu
 Weitere Conventions in Nordrhein-Westfalen
 22.–23. Mai 2027 NiederrheinCon [https://rollenspiel-kompass.de/conventions/niederrheincon/] Dinslaken · Nordrhein-Westfalen
+17.–18. Juli 2027 FeenCon [https://rollenspiel-kompass.de/conventions/feencon/] Bonn (Bad Godesberg) · Nordrhein-Westfalen
 24.–25. Juli 2027 Krönchen Con [https://rollenspiel-kompass.de/conventions/kroenchen-con/] Siegen · Nordrhein-Westfalen
 7.–8. August 2027 KrähenFee [https://rollenspiel-kompass.de/conventions/kraehenfee/] Krefeld · Nordrhein-Westfalen
-21. August 2027 OctoCon Rheine [https://rollenspiel-kompass.de/conventions/octocon-rheine/] Rheine · Nordrhein-Westfalen
 Als Nächstes
 8.–10. Januar 2027 Szenario Con [https://rollenspiel-kompass.de/conventions/szenario-con/] Hackenheim · Rheinland-Pfalz
 9.–10. Januar 2027 Weltenwanderer Con [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/] Freiburg · Baden-Württemberg
@@ -164,15 +164,6 @@ Eintragen
 Impressum [https://rollenspiel-kompass.de/impressum/]
 Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/eulencon/#]
-Newsletter
-Kompass-Newsletter
-Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
-Deine E-Mail-Adresse
-Eintragen
-Website
-Du bekommst gleich eine Mail mit Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv. Schau notfalls im Spamordner nach.
-Kein Spam. Abmelden geht jederzeit mit einem Klick. Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
-Fast geschafft: Bestätigung nötig
 [javascript:void(0);]
 Einwilligung verwalten
 Um dir ein optimales Erlebnis zu bieten, verwenden wir Technologien wie Cookies, um Geräteinformationen zu speichern und/oder darauf zuzugreifen. Wenn du diesen Technologien zustimmst, können wir Daten wie das Surfverhalten oder eindeutige IDs auf dieser Website verarbeiten. Wenn du deine Einwilligung nicht erteilst oder zurückziehst, können bestimmte Merkmale und Funktionen beeinträchtigt werden.
