@@ -1,27 +1,56 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/templecon-of-darkness/
-ABGERUFEN: 2026-12-31T12:09:27.159Z
+ABGERUFEN: 2027-01-01T12:38:31.447Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/#content]
-[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Alle Regelwerke [https://rollenspiel-kompass.de/regelwerke/]
-Schnellstarter [https://rollenspiel-kompass.de/schnellstarter/]
-Crowdfunding [https://rollenspiel-kompass.de/crowdfunding/]
-Erweiterungen [https://rollenspiel-kompass.de/erweiterungen/]
-Verlage [https://rollenspiel-kompass.de/verlage]
-Conventions [https://rollenspiel-kompass.de/conventions]
+[https://rollenspiel-kompass.de/] Regelwerke [https://rollenspiel-kompass.de/regelwerke/] Systeme entdecken
+Alle Regelwerke Alle Systeme mit Suche und Filter [https://rollenspiel-kompass.de/regelwerke/]
+Schnellstarter Kostenlos ausprobieren [https://rollenspiel-kompass.de/schnellstarter/]
+Crowdfunding Kampagnen, die gerade laufen [https://rollenspiel-kompass.de/crowdfunding/]
+Erweiterungen Zusatzbände zu bekannten Systemen [https://rollenspiel-kompass.de/erweiterungen/]
+Verlage Wer hinter den Spielen steckt [https://rollenspiel-kompass.de/verlage]
+Neu im Kompass
+Warhammer Fantasy Rollenspiel Dark Fantasy · Deutsch [https://rollenspiel-kompass.de/regelwerk/warhammer-fantasy-rollenspiel/]
+Toon Comic Action · Englisch [https://rollenspiel-kompass.de/regelwerk/toon/]
+Pumpkin Spice Cozy Fantasy · Englisch [https://rollenspiel-kompass.de/regelwerk/pumpkin-spice/]
+Masks Comic Action · Englisch [https://rollenspiel-kompass.de/regelwerk/masks/]
+Conventions [https://rollenspiel-kompass.de/conventions] Con-Kalender
+Alle Conventions Termine, Filter und Karte [https://rollenspiel-kompass.de/conventions/]
+Convention eintragen Kostenlos in den Kalender [https://rollenspiel-kompass.de/convention-einreichen/]
+Nächste Termine
+8. Jan. Szenario Con Hackenheim · 8.–10. Januar 2027 [https://rollenspiel-kompass.de/conventions/szenario-con/]
+9. Jan. Weltenwanderer Con Freiburg · 9.–10. Januar 2027 [https://rollenspiel-kompass.de/conventions/weltenwanderer-con/]
+15. Jan. F.R.O.S.T. – Freudenstädter Rollenspieltreffen Freudenstadt · 15.–17. Januar 2027 [https://rollenspiel-kompass.de/conventions/frost-freudenstadt/]
+6. Feb. BavariaCon Germering · 6.–7. Februar 2027 [https://rollenspiel-kompass.de/conventions/bavariacon/]
+12. Feb. Cave-Con Aschaffenburg · 12.–14. Februar 2027 [https://rollenspiel-kompass.de/conventions/cave-con/]
+20. Feb. TempleCon of Darkness Gießen · 20. Februar 2027 [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/]
 Glossar [https://rollenspiel-kompass.de/glossar]
-Tools Regelwerk Kompass [https://rollenspiel-kompass.de/rollenspiel-kompass/]
-Terminfinder [https://rollenspiel-kompass.de/terminfinder/]
-Lines & Veils Tool [https://rollenspiel-kompass.de/lines-veils/]
-KI-Charaktergenerator [https://rollenspiel-kompass.de/ki-charakter-generator/]
-Twitch Extension [https://rollenspiel-kompass.de/twitch-extension/]
-Kartendeck [https://rollenspiel-kompass.de/kartendeck/]
-Community Schwarzes Brett [https://rollenspiel-kompass.de/schwarzes-brett/]
-Wir [https://rollenspiel-kompass.de/ueber-uns/]
-Updates [https://rollenspiel-kompass.de/updates/]
-Blog [https://rollenspiel-kompass.de/blog/]
-Mitglieder [https://rollenspiel-kompass.de/members/]
-Discord Server [https://rollenspiel-kompass.de/discord-server/]
+Tools Werkzeuge für eure Runde
+Regelwerk Kompass Findet Systeme für eure Runde [https://rollenspiel-kompass.de/rollenspiel-kompass/]
+Terminfinder Spieltermine gemeinsam abstimmen [https://rollenspiel-kompass.de/terminfinder/]
+Lines & Veils Tool Grenzen vor dem Spiel klären [https://rollenspiel-kompass.de/lines-veils/]
+KI-Charaktergenerator Figuren mit KI-Hilfe entwerfen [https://rollenspiel-kompass.de/ki-charakter-generator/]
+Twitch Extension Charaktere im Stream zeigen [https://rollenspiel-kompass.de/twitch-extension/]
+Kartendeck Karten online ziehen [https://rollenspiel-kompass.de/kartendeck/]
+Verzeichnis nach Thema
+Virtueller Spieltisch 82 Tools [https://rollenspiel-kompass.de/tool-kategorie/virtueller-spieltisch/]
+Kampagnen- & Charakterverwaltung 77 Tools [https://rollenspiel-kompass.de/tool-kategorie/kampagnen-charakterverwaltung/]
+Generatoren 48 Tools [https://rollenspiel-kompass.de/tool-kategorie/generatoren/]
+Karten & Dungeons 42 Tools [https://rollenspiel-kompass.de/tool-kategorie/karten-dungeons/]
+Würfel 35 Tools [https://rollenspiel-kompass.de/tool-kategorie/wuerfel/]
+Planung & Organisation 29 Tools [https://rollenspiel-kompass.de/tool-kategorie/planung-organisation/]
+Sound & Musik 28 Tools [https://rollenspiel-kompass.de/tool-kategorie/sound-musik/]
+Safety & Session Zero 11 Tools [https://rollenspiel-kompass.de/tool-kategorie/safety-session-zero/]
+Community Mitreden und mitspielen
+Schwarzes Brett Mitspielende und Runden finden [https://rollenspiel-kompass.de/schwarzes-brett/]
+Wir Das Team hinter dem Kompass [https://rollenspiel-kompass.de/ueber-uns/]
+Updates Was sich im Kompass ändert [https://rollenspiel-kompass.de/updates/]
+Blog Ratgeber rund ums Rollenspiel [https://rollenspiel-kompass.de/blog/]
+Mitglieder Profile aus der Community [https://rollenspiel-kompass.de/members/]
+Discord Server Communitys im Überblick [https://rollenspiel-kompass.de/discord-server/]
+Neu im Blog
+Winterabenteuer für Pen & Paper: 15 Abenteuer für lange Winterabende [https://rollenspiel-kompass.de/winterabenteuer-pen-and-paper/]
+Geschenke für Rollenspieler:innen: So findest du das passende Pen-and-Paper-Geschenk [https://rollenspiel-kompass.de/geschenke-fuer-rollenspieler/]
 Anmelden [https://rollenspiel-kompass.de/login/]
 Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Suche [https://rollenspiel-kompass.de/?s=]Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
@@ -33,7 +62,7 @@ Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 TempleCon of Darkness
 Bestätigter Termin
 20. Februar 2027 20. Februar 2027
-Sa · in 51 Tagen
+Sa · in 50 Tagen
 C-Werk, Gießen · Alle Conventions in Hessen [https://rollenspiel-kompass.de/conventions/bundesland/hessen/]
 Ticket-Shop (externe Seite, neuer Tab) [https://templecon.de/tcod/]Anreise [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/#anreise]
 Merken
@@ -144,7 +173,7 @@ Neue Beiträge, Seiten, Tools und Fundstücke direkt in dein Postfach.
 Nach dem Eintragen bekommst du eine Bestätigungsmail. Bitte klicke dort auf den Link, sonst wird die Anmeldung nicht aktiv. Prüfe auch den Spamordner, falls die Mail nicht direkt ankommt.
 Newsletter abonnieren
 Eintragen
-© 2026 Rollenspiel Kompass
+© 2027 Rollenspiel Kompass
 Impressum [https://rollenspiel-kompass.de/impressum/]
 Datenschutzerklärung [https://rollenspiel-kompass.de/datenschutzerklaerung-eu/]
 Page load link [https://rollenspiel-kompass.de/conventions/templecon-of-darkness/#]
