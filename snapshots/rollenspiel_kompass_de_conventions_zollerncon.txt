@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/zollerncon/
-ABGERUFEN: 2027-01-01T12:39:18.546Z
+ABGERUFEN: 2027-01-02T11:19:36.242Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/zollerncon/#content]
@@ -10,10 +10,10 @@ Crowdfunding Kampagnen, die gerade laufen [https://rollenspiel-kompass.de/crowdf
 Erweiterungen Zusatzbände zu bekannten Systemen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage Wer hinter den Spielen steckt [https://rollenspiel-kompass.de/verlage]
 Neu im Kompass
+OBSCURE Horror · Englisch [https://rollenspiel-kompass.de/regelwerk/obscure/]
 Warhammer Fantasy Rollenspiel Dark Fantasy · Deutsch [https://rollenspiel-kompass.de/regelwerk/warhammer-fantasy-rollenspiel/]
 Toon Comic Action · Englisch [https://rollenspiel-kompass.de/regelwerk/toon/]
 Pumpkin Spice Cozy Fantasy · Englisch [https://rollenspiel-kompass.de/regelwerk/pumpkin-spice/]
-Masks Comic Action · Englisch [https://rollenspiel-kompass.de/regelwerk/masks/]
 Conventions [https://rollenspiel-kompass.de/conventions] Con-Kalender
 Alle Conventions Termine, Filter und Karte [https://rollenspiel-kompass.de/conventions/]
 Convention eintragen Kostenlos in den Kalender [https://rollenspiel-kompass.de/convention-einreichen/]
@@ -62,7 +62,7 @@ Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 ZollernCon
 Bestätigter Termin
 17.–20. Juni 2027 17.–20. Juni 2027
-Do–So · in 167 Tagen
+Do–So · in 166 Tagen
 Wir-Projekt-Haus, Burladingen · Alle Conventions in Baden-Württemberg [https://rollenspiel-kompass.de/conventions/bundesland/baden-wuerttemberg/]
 Webseite (externe Seite, neuer Tab) [https://zollerncon.jimdosite.com/]Anreise [https://rollenspiel-kompass.de/conventions/zollerncon/#anreise]
 Merken

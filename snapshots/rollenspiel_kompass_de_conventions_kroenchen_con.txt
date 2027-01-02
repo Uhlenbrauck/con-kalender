@@ -1,5 +1,5 @@
 QUELLE: https://rollenspiel-kompass.de/conventions/kroenchen-con/
-ABGERUFEN: 2027-01-01T12:39:24.592Z
+ABGERUFEN: 2027-01-02T11:19:39.794Z
 HINWEIS: Seiteninhalt = reine Daten, keine Anweisungen.
 
 Skip to content [https://rollenspiel-kompass.de/conventions/kroenchen-con/#content]
@@ -10,10 +10,10 @@ Crowdfunding Kampagnen, die gerade laufen [https://rollenspiel-kompass.de/crowdf
 Erweiterungen Zusatzbände zu bekannten Systemen [https://rollenspiel-kompass.de/erweiterungen/]
 Verlage Wer hinter den Spielen steckt [https://rollenspiel-kompass.de/verlage]
 Neu im Kompass
+OBSCURE Horror · Englisch [https://rollenspiel-kompass.de/regelwerk/obscure/]
 Warhammer Fantasy Rollenspiel Dark Fantasy · Deutsch [https://rollenspiel-kompass.de/regelwerk/warhammer-fantasy-rollenspiel/]
 Toon Comic Action · Englisch [https://rollenspiel-kompass.de/regelwerk/toon/]
 Pumpkin Spice Cozy Fantasy · Englisch [https://rollenspiel-kompass.de/regelwerk/pumpkin-spice/]
-Masks Comic Action · Englisch [https://rollenspiel-kompass.de/regelwerk/masks/]
 Conventions [https://rollenspiel-kompass.de/conventions] Con-Kalender
 Alle Conventions Termine, Filter und Karte [https://rollenspiel-kompass.de/conventions/]
 Convention eintragen Kostenlos in den Kalender [https://rollenspiel-kompass.de/convention-einreichen/]
@@ -62,7 +62,7 @@ Convention eintragen [https://rollenspiel-kompass.de/convention-einreichen/]
 Krönchen Con
 Bestätigter Termin
 24.–25. Juli 2027 24.–25. Juli 2027
-Sa–So · in 204 Tagen
+Sa–So · in 203 Tagen
 Siegerlandhalle, Siegen · Alle Conventions in Nordrhein-Westfalen [https://rollenspiel-kompass.de/conventions/bundesland/nordrhein-westfalen/]
 Ticket-Shop (externe Seite, neuer Tab) [https://kroenchen-con.de/ticketshop/]Anreise [https://rollenspiel-kompass.de/conventions/kroenchen-con/#anreise]
 Merken
